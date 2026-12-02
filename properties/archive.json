@@ -491,6 +491,20 @@
       },
       "listingUrl": "https://www.daft.ie/for-sale/ballinkillen-muine-bheag-co-carlow/6676559",
       "recheck": false
+    },
+    {
+      "id": "friars-hill-thomastown",
+      "name": "Friars Hill",
+      "left": "2026-12-02",
+      "reason": "sale agreed (Daft banner on the listing header, 2 Dec)",
+      "lastPrice": 290000,
+      "aiStars": 3.5,
+      "human": {
+        "n": 2,
+        "avg": 3.5
+      },
+      "listingUrl": "https://www.daft.ie/for-sale/friars-hill-thomastown-thomastown-co-kilkenny/6698964",
+      "recheck": true
     }
   ]
 }
