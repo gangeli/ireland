@@ -1,0 +1,714 @@
+{
+  "id": "featherbed-lane-oilgate",
+  "name": "Featherbed Lane",
+  "address": "Featherbed Lane, Millands, Oilgate (Oylegate), Co. Wexford",
+  "eircode": "Y21 CH7W",
+  "lat": 52.417281,
+  "lng": -6.486362,
+  "listingUrl": "https://www.daft.ie/for-sale/detached-house-featherbed-lane-millands-oilgate-co-wexford/6735808",
+  "status": "Considering",
+  "added": "2026-12-03",
+  "area": "Oylegate, Co. Wexford",
+  "agent": "Paula Treacy, Paula Treacy Estates, Wexford",
+  "agentPhone": "053 924 2140",
+  "price": 650000,
+  "type": "Detached two-storey house",
+  "beds": 4,
+  "bedsNote": "Two bedrooms on the ground floor (one fitted out as a home office) and two upstairs, including a principal suite with a walk-in wardrobe and an unfinished en-suite",
+  "baths": 2,
+  "floorM2": 275,
+  "landHa": 0.32,
+  "landAcres": 0.79,
+  "ber": "A",
+  "heating": "Underfloor central heating (source not stated; likely a heat pump given BER A), plus an Elco solid-fuel stove in a sandstone fireplace",
+  "listed": "2026-12-02",
+  "views": 2025,
+  "stampDuty": 6500,
+  "tagline": "A contemporary 275 m² stone-and-render house with a double-height living room on 0.79 acres, 750 m down a lane about 3 km east of Oylegate, between Wexford and Enniscorthy.",
+  "photos": [
+    {
+      "url": "https://photos-a.propertyimages.ie/media/1/1/7/5043711/cacc16ef-0c6f-4d50-bd11-064d842d62ae_x.jpg",
+      "role": "facade"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/1/1/7/5043711/2c04bb23-f6d0-4b6d-bff8-56455a35ffb6_x.jpg",
+      "role": "garden"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/1/1/7/5043711/f44bdc47-7c6f-414e-b216-a163ce6572c9_x.jpg",
+      "role": "interior"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/1/1/7/5043711/e788df0b-1602-4dc4-91bf-6ee729513073_x.png",
+      "role": "floorplan"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/1/1/7/5043711/82b601d6-3de7-4b2a-bcff-fad603a2d7b8_x.png",
+      "role": "floorplan"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/1/1/7/5043711/70aeb229-5f2b-4fdc-8c13-cc078c493290_x.jpg"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/1/1/7/5043711/33029ac4-c437-4cec-a82e-5df97e278bea_x.jpg"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/1/1/7/5043711/d487a874-a09e-4f48-9bfd-bac1345848b5_x.jpg"
+    }
+  ],
+  "groundFloorBedroom": {
+    "status": "ok",
+    "detail": "Two ground-floor bedrooms per the floor plan: Bedroom 2 at the front beside the main bathroom (bath + double shower), and Bedroom 1 (now an office) at the back off the utility/boot room with its rear door; they share the house's only finished bathroom, and no room sizes are published."
+  },
+  "services": {
+    "electricity": {
+      "status": "ok",
+      "detail": "Mains; 'Mains electricity' is in the listing's Services."
+    },
+    "water": {
+      "status": "check",
+      "detail": "Private well; stated in the listing's Services. Ask for a recent water test and the pump's age."
+    },
+    "sewer": {
+      "status": "check",
+      "detail": "Septic tank; 'Private septic tank' in the listing's Services. Ask its age, certification and percolation area."
+    },
+    "internet": {
+      "status": "check",
+      "detail": "Starlink; the listing's Services say 'Starlink broadband', which suggests no fibre at the gate yet. Oylegate townlands were surveyed for NBI fibre; check the Eircode on nbi.ie/map.",
+      "type": "Satellite",
+      "speed": "~100–200 Mb",
+      "provider": "Starlink"
+    }
+  },
+  "pros": [
+    {
+      "text": "275 m² with big, light common rooms",
+      "weight": 3,
+      "detail": "A double-height living room with exposed timber trusses, a sandstone chimney breast and stove, and French doors to a covered deck, plus an open-plan kitchen/dining room with a full-height gable window and an island; 95 photos show bright rooms throughout."
+    },
+    {
+      "text": "Real character: stone, timber and glass",
+      "weight": 2,
+      "detail": "A contemporary farmhouse form in Tipperary sandstone, white render and black Siberian larch, with a handcrafted turned staircase, a quartz shaker kitchen and a stone-and-cedar bathroom; not a plain estate house."
+    },
+    {
+      "text": "Two ground-floor bedrooms beside a full bathroom",
+      "weight": 3,
+      "detail": "Bedroom 2 sits beside the bathroom with a freestanding bath and rainfall double shower; Bedroom 1 (office) is off the boot room with a back door to the garden for the dogs."
+    },
+    {
+      "text": "A fenced 0.79 ac with a 97 m² workshop",
+      "weight": 2,
+      "detail": "Post-and-rail fencing on the field sides, lawns on three sides of the house, a 14 × 8 m insulated block workshop, a carport and a large timber shed; open fields to the south and east."
+    },
+    {
+      "text": "BER A with underfloor heating",
+      "weight": 1,
+      "detail": "A-rated (kWh figure not published) with underfloor heating throughout the ground floor; running costs should be low."
+    },
+    {
+      "text": "Wexford General's ED about 15 minutes",
+      "weight": 2,
+      "detail": "All-ages 24-hour ED about 9 km south in a straight line; Enniscorthy (10 km north) has GPs, pharmacies, supermarkets and a Dublin train."
+    },
+    {
+      "text": "Strong secondary 7 km away",
+      "weight": 1,
+      "detail": "Meanscoil Gharman, Enniscorthy (mixed, Irish-medium) and Coláiste Bríde top Wexford's third-level progression tables; St Peter's College in Wexford is about 9 km."
+    }
+  ],
+  "cons": [
+    {
+      "text": "€650k, €150k over the line",
+      "weight": 3,
+      "detail": "At the top of the ~€650k allowance for something special, about €2,364/m²; stamp duty about €6,500, plus the bathroom work below takes the total to roughly €670–690k."
+    },
+    {
+      "text": "Only one finished bathroom, none upstairs",
+      "weight": 3,
+      "detail": "Daft says 2 baths, but the second is the principal en-suite, plumbed but unfinished (bare walls, OSB floor) and sold 'as seen'; rough cost €10–15k to finish it and €15–25k more to add a third (e.g. an upstairs bathroom or an en-suite to a ground-floor bedroom)."
+    },
+    {
+      "text": "A neighbour about 30 m north behind a clipped hedge",
+      "weight": 2,
+      "detail": "The listing's aerial shows a two-storey house on the next plot about 30 m away, screened only by a trimmed 1.5–2 m hedge; another house sits across the lane about 60–80 m west. Fields lie to the south and east."
+    },
+    {
+      "text": "Starlink, private well and septic",
+      "weight": 1,
+      "detail": "No fibre stated (Starlink); water from a private well and drainage to a septic tank."
+    },
+    {
+      "text": "Slow, sparse Dublin trains",
+      "weight": 2,
+      "detail": "Enniscorthy station, about 10 km, has about 4 direct trains a weekday towards Connolly (NTA data: 06:20, 07:57, 13:36, 18:41), roughly 2 h 10–2 h 20."
+    },
+    {
+      "text": "A drive for everything",
+      "weight": 1,
+      "detail": "750 m down a narrow hedged lane, then about 2.9 km to Oylegate (school, shop, post office); no footpaths, so the school run and the shop are by car."
+    },
+    {
+      "text": "Stylised floor plan, no room sizes",
+      "weight": 1,
+      "detail": "The plans are illustrated renderings without dimensions, so the ground-floor bedroom sizes and the upstairs layout (a small landing room) need checking."
+    }
+  ],
+  "questions": [
+    "Can you send room dimensions? How big are the two ground-floor bedrooms, and could one take an en-suite?",
+    "What would it take to finish the principal en-suite? Is any quote available, and is there plumbing in place for a second upstairs bathroom?",
+    "What is the heating source for the underfloor system (heat pump or other), and the BER number with its kWh/m²/yr figure?",
+    "Who owns and maintains Featherbed Lane, and does the house have a registered right of way over it? How close is the neighbouring house to the north, and where is the boundary?",
+    "When was the well water last tested, and how old is the septic system? Is NBI fibre available at the Eircode?"
+  ],
+  "ai": {
+    "stars": 3,
+    "why": "A big, light, characterful A-rated house with two ground-floor bedrooms and 0.79 fenced acres, 15 minutes from Wexford General. Held back by €650k, only one finished bathroom (en-suite unfinished, none upstairs) and a neighbour about 30 m away behind a clipped hedge."
+  },
+  "trips": [
+    {
+      "id": "school",
+      "category": "Schools",
+      "kind": "Primary school",
+      "title": "Oylegate National School",
+      "label": "School run",
+      "candidates": [
+        "Oylegate National School, Oylegate, Co. Wexford",
+        "S.N. Bearna na hAille, Oylegate, Enniscorthy, Co. Wexford"
+      ],
+      "note": "Co-educational primary of about 145 pupils (71 boys, 74 girls per gov.ie), 2.7 km per the listing; Ballymurn NS is 2.8 km.",
+      "when": "08:20",
+      "group": "weekday",
+      "rating": {
+        "level": "Unknown",
+        "basis": "Co-ed village school of about 145 pupils; no DEIS status or inspection report found, as gov.ie's report search is behind a verification check."
+      },
+      "resolved": {
+        "at": "2026-12-03T14:06:06.466Z",
+        "dest": {
+          "name": "Oylgate National School",
+          "address": "Oylgate National School, Theoil, Oilgate, Co. Wexford",
+          "uri": "https://maps.google.com/?cid=3455367458438534142&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 52.4245692,
+          "lng": -6.524759200000001,
+          "how": "named",
+          "photo": null,
+          "credit": null,
+          "q": "Oylegate National School, Oylegate, Co. Wexford"
+        },
+        "duration": 243,
+        "distance": 3209,
+        "alts": [],
+        "walk": {
+          "duration": 2625,
+          "distance": 3209
+        },
+        "bike": {
+          "duration": 574,
+          "distance": 3209
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "poor",
+          "note": "3.2 km of narrow hedged country lanes with no footpath or verge; only the last stretch into Oylgate has houses alongside."
+        },
+        "bike": {
+          "level": "ok",
+          "note": "Quiet, low-traffic lanes nearly all the way, about 12–15 minutes; narrow with high hedges, fine for confident older kids."
+        }
+      }
+    },
+    {
+      "id": "secondary",
+      "category": "Schools",
+      "kind": "Secondary school",
+      "title": "Meanscoil Gharman, Enniscorthy",
+      "label": "School run",
+      "candidates": [
+        "Meanscoil Gharman, Enniscorthy, Co. Wexford"
+      ],
+      "note": "Mixed Irish-medium secondary, 7.1 km per the listing; St Mary's CBS Enniscorthy (boys, about 690 pupils) and St Peter's College, Wexford (boys, Good) are the English-medium options.",
+      "when": "08:05",
+      "group": "weekday",
+      "rating": {
+        "level": "Strong",
+        "basis": "South East Radio reports Meanscoil Gharman and Coláiste Bríde top Co. Wexford in the Irish Times third-level progression tables, with all Meanscoil students going on; teaching is through Irish."
+      },
+      "resolved": {
+        "at": "2026-12-03T14:06:06.466Z",
+        "dest": {
+          "name": "Meanscoil Gharman",
+          "address": "Brownswood House, Brownswood, Enniscorthy, Co. Wexford",
+          "uri": "https://maps.google.com/?cid=10682228304946123062&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 52.473337900000004,
+          "lng": -6.5580411,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJFeld6QMBaEgRNtHv5QvmPpQ/photos/AV-0GLfV9_r-WsrteTX7JmqXsDWVk83aMJcbskttnlvGvw1UzYpNmQWBWprke9MbUppprLwVN9Nw6_tAB5c1LHocEDtO3DRNDkgo_JnCLudY2xdW3tlrvx6_Y0Bx5MPv-y3amTyDs-Ta28YRRabyrWba_YepdEk0O525C4OVQ40mB6qdVOgRRNDZCa-sJx2m5s30OMzydihBzU5aJXhgBi_GWGCdhq_3kE5EM1LOOAFRy2tXkN1re_Wl_e_gvjeO4c0njupQRMJT9yv5VOh51KGC2mvAzQww9xTRG-vWGcCGLCD9-3zSQIw8aSTha9WKhMh69j7ZgiD1a8iII669q0C2sT6j_xzB_QFNyEL8tWz_WwHGnkGSPYiwz7ao5Bwk9vd_hcOEk176An46ZyyXlBO9LjFEK7Q/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Sonia Milbourne",
+            "uri": "https://maps.google.com/maps/contrib/101624075248555959463"
+          },
+          "q": "Meanscoil Gharman, Enniscorthy, Co. Wexford"
+        },
+        "duration": 768,
+        "distance": 11414,
+        "alts": [],
+        "walk": null,
+        "bike": {
+          "duration": 2366,
+          "distance": 12142
+        }
+      }
+    },
+    {
+      "id": "shop",
+      "category": "Groceries",
+      "kind": "Village shop",
+      "title": "Oylegate Post Office",
+      "label": "Milk and the paper",
+      "candidates": [
+        "Oylegate Post Office, Oylegate, Co. Wexford",
+        "Supermarket, Oylegate, Co. Wexford"
+      ],
+      "note": "The listing says Oylegate has a supermarket and post office, about 3.5 km by road; the shop's brand wasn't confirmed.",
+      "when": "09:15",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-03T14:06:06.466Z",
+        "dest": {
+          "name": "Post Office",
+          "address": "Mullinnagore Or Oilgate, Oylgate, Co. Wexford",
+          "uri": "https://maps.google.com/?cid=14971931126066887468&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.7,
+          "ratings": 6,
+          "lat": 52.423055299999994,
+          "lng": -6.530429,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJw4hADGVWXUgRLLvU0gj8xs8/photos/AV-0GLeTKz5ku6L4EtgZaocrTedO0JwzlkP7bGn4h1hbRt2-7mpj_buRxipaqAEQ3U5IaieMb_4CCpsGndogKvzfg2k_jzflxinPqhbxPiZzYObLEoC1ScoqSz1UeKN8oOz-aVjhxqMLWUnSKS-K3nCuxiq2MxkCIJV401DdSn7PJwst3hrfAV6w6SsJBxN_GP3-W8g_Zz8WCeHVc0ZvvpRWL8ZfY20oRwgRYk-tcjdxOvwLGw-JWeEZLPzgILUlPgOzDycrapzC5R4ULyFSFTfazJTB-MurKYAxjX_p_WLpVCA9v8eXNXd45mrS4-eJWph0NEOsRP1GCfDS8X2_E8imX__TOPUyhIz3YkSr04j6ce-AFLx7GfbniosRao7UgkFUOfaQ5_Hj4c8nmh2RMclpbBYRQKvCUHrlhkNGLBcCpUBaRQ/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Post Office",
+            "uri": "https://maps.google.com/maps/contrib/105794778673060839622"
+          },
+          "q": "Oylegate Post Office, Oylegate, Co. Wexford"
+        },
+        "duration": 354,
+        "distance": 3697,
+        "alts": [
+          {
+            "name": "Freeman's Supermarket",
+            "duration": 354,
+            "distance": 3697
+          }
+        ],
+        "walk": {
+          "duration": 3052,
+          "distance": 3698
+        },
+        "bike": {
+          "duration": 740,
+          "distance": 3697
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "poor",
+          "note": "Same lanes for about 3 km with no footpath; a footpath only starts on the village main street in the last few hundred metres."
+        },
+        "bike": {
+          "level": "ok",
+          "note": "Quiet lanes, about 15 minutes, then a short stretch of village street with traffic calming."
+        }
+      }
+    },
+    {
+      "id": "bigshop",
+      "category": "Groceries",
+      "kind": "Supermarket",
+      "title": "Aldi Enniscorthy",
+      "label": "The big shop",
+      "candidates": [
+        "Tesco, Enniscorthy, Co. Wexford",
+        "Aldi, Enniscorthy, Co. Wexford",
+        "Tesco Extra, Clonard Road, Wexford"
+      ],
+      "note": "Enniscorthy's supermarkets are about 10 km north; Wexford's Tesco Extra about 12 km south.",
+      "when": "10:30",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-03T14:06:06.466Z",
+        "dest": {
+          "name": "ALDI",
+          "address": "Bellefield, Enniscorthy, Co. Wexford, Y21 HF89",
+          "uri": "https://maps.google.com/?cid=15021036821090128502&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.4,
+          "ratings": 884,
+          "lat": 52.50736,
+          "lng": -6.582539199999999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJjx4EJ3sAaEgRdtIjZ2dxddA/photos/AV-0GLfcDUs3GZhNWsHkB8nv7kNo91vWQuJM-_S_DfQJi1TDXNgefzJhOFpgaFoY7FIcqqHdDIqwSFSNgF0wWJRaBueJbwRtM9wfxbxb7tNpKSD8ZBDR-x4LYQPmNjRTb8G9QT1EYKlL4S6uzRRazCeTStIcHEOkTKxF_7TK8HZsXitbV-eIzDWtW_TlgAb74fu_7g3hYa-v9q1H86WXPmA_h4yWQSjbjARTfD0ybK6uoSM--V6dPj2fq3R38dJRKEvcS4CC7jnjvLLHsS6TcQLc_zTIvvE4vy2kO9bM7HrL5ggUvNCz1jfhNViIjxNQv1fn8gvkv5SzfA1Tb6btfFbviz0FZdUGmfC1PwIyUNpXbtXE0eXSx5wI9qEps3ffATZmHvs4O3NRMdvQ_yUH6N2orQAT-zg/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Dorah",
+            "uri": "https://maps.google.com/maps/contrib/113214283084393867527"
+          },
+          "q": "Aldi, Enniscorthy, Co. Wexford"
+        },
+        "duration": 1117,
+        "distance": 14424,
+        "alts": [
+          {
+            "name": "Tesco Extra",
+            "duration": 1212,
+            "distance": 11739
+          },
+          {
+            "name": "Tesco Extra",
+            "duration": 1212,
+            "distance": 11739
+          }
+        ],
+        "walk": null,
+        "bike": {
+          "duration": 3436,
+          "distance": 16308
+        }
+      }
+    },
+    {
+      "id": "dinner",
+      "category": "Eating out",
+      "kind": "Restaurant",
+      "title": "La Côte Seafood Restaurant",
+      "label": "Dinner out",
+      "candidates": [
+        "La Côte Seafood Restaurant, Custom House Quay, Wexford"
+      ],
+      "note": "Best restaurant in Co. Wexford at the 2026 Restaurant Association Awards, on the quay in Wexford town.",
+      "when": "19:00",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-03T14:06:06.466Z",
+        "dest": {
+          "name": "La Côte Seafood Restaurant",
+          "address": "Church Ln, Townparks, Wexford",
+          "uri": "https://maps.google.com/?cid=1505038874505819357&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.7,
+          "ratings": 518,
+          "lat": 52.3388515,
+          "lng": -6.4597218,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ9arzjUMbaEgR3bQS4OH44hQ/photos/AV-0GLdqqUHpek4oZUvk1uqwYgdu3q-hiQPtCdNyyz4ijPAEygDJvgj1g9MkmCQbaRaz5lkv3L6vphCqsBHQHyNNBRgXspFfkkGCaOSUhpbmF7gucSn9IK93y38zIfqaZNoIp29KlfMUNTdejSYwXOApWKlPKojr6Ziu93q8ei4g1SOB5Elj9B_QOxpvhdD4-m10YwfkRv6TS3WC0R3yL2pouXfVH-vxL3fOxvZ3o0dfhohNxRhaDv7-mUiqFnDt2mY0TMOyRGNrRpOezPi5nIImjg17O4rvqvvx1wSQiuktAk4fDUy8hzuRzwWHLFNmOAYjbFK51ll29FcoaBKVGAP_vCMkWkIOtt3QI4St8JZy98eNo_Z_oAlsMErq3Q7C3YVDWMmlRE34SOWLimPXMuCHXq_7MoG8lIw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "La Côte Seafood Restaurant",
+            "uri": "https://maps.google.com/maps/contrib/115880974753039579345"
+          },
+          "q": "La Côte Seafood Restaurant, Custom House Quay, Wexford"
+        },
+        "duration": 891,
+        "distance": 10727,
+        "alts": [],
+        "walk": null,
+        "bike": {
+          "duration": 2004,
+          "distance": 10727
+        }
+      }
+    },
+    {
+      "id": "hospital",
+      "category": "Health",
+      "kind": "Emergency department",
+      "title": "Wexford General Hospital",
+      "label": "The 3 a.m. trip",
+      "candidates": [
+        "Wexford General Hospital, Newtown Road, Wexford"
+      ],
+      "note": "All-ages 24-hour ED, about 9 km south in a straight line; Enniscorthy has no ED.",
+      "when": "03:00",
+      "group": "night",
+      "resolved": {
+        "at": "2026-12-03T14:06:06.466Z",
+        "dest": {
+          "name": "Wexford General Hospital",
+          "address": "Newtown Rd, Carricklawn, Wexford, Y35 Y17D",
+          "uri": "https://maps.google.com/?cid=2703091205570474847&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 3.4,
+          "ratings": 214,
+          "lat": 52.343234300000006,
+          "lng": -6.4831372,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ1SE5gKgcaEgRX7OCPyFPgyU/photos/AV-0GLf6dyMIenODEq_eJfMpR8_adyKGl6SsMFfuknI1_nSWIMNBOLyeYEOV6O1dEUng2RqY54fLKFnZoH19oVuPB_QbDIMG_4qpIs5u5pcBNnlsEGKLJr7a9HRd0FA4ExuiiaadCr6Z3Abc4KS9X7Fezme1eeaLXFnH-T-f8lvJvxpWfrgz8F8AvQJignhXaV5TYsAwm388IQKm27RwGmyFrgR7ATjwiBGR-2o5W0VS8ZV_DMOSs8YIphyCOwnj0HnUC05OzGJWHobqOmiN_46TYmHISC-s1XehhQubx4uKDN5Uk2N4Oryurj6EK_eqd6mXwGzdPOpnspD1VpBfSmLdufLquRPByuhbkMkk6ZCpZL_jY6rPTHwXBhd3hg_yJqPtFzu6cjVgi6nfLhX8-viyBeH77o3gkq0/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Keith Kennedy",
+            "uri": "https://maps.google.com/maps/contrib/116833290017099661719"
+          },
+          "q": "Wexford General Hospital, Newtown Road, Wexford"
+        },
+        "duration": 916,
+        "distance": 15128,
+        "alts": [],
+        "walk": null,
+        "bike": {
+          "duration": 2636,
+          "distance": 12605
+        }
+      }
+    },
+    {
+      "id": "town",
+      "category": "Towns and cities",
+      "kind": "Small town",
+      "title": "Enniscorthy",
+      "label": "Errands in town",
+      "candidates": [
+        "Market Square, Enniscorthy, Co. Wexford",
+        "Enniscorthy Castle, Enniscorthy"
+      ],
+      "note": "Market town of about 12,000 people on the Slaney, about 10 km north via the N11; Wexford town is about 12 km south.",
+      "when": "12:30",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-03T14:06:06.466Z",
+        "dest": {
+          "name": "Enniscorthy Castle",
+          "address": "Castle Hill, Enniscorthy, Co. Wexford",
+          "uri": "https://maps.google.com/?cid=14667393576251257433&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.3,
+          "ratings": 1036,
+          "lat": 52.5014239,
+          "lng": -6.5672235,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJl2g-nosAaEgRWXJNFb8Mjcs/photos/AV-0GLctS_uKpiqodMzHiskMpSYch2pF22ImbzrU-m4J4bMjQ4_1AKRb8HLabs3_TEGeBBfqNYKx9DlMplXQnUEENUMvUiTH1UfKu3Hc8tL3B_xlzyqhAhh7MMofRiUgL6SnmjjGaMBMDeZogHHLzqpg9O58maFOAYuTmsxgo5yPvcfsIdVM2g3Kn9ri01HTd7u2cbhf7wRo7otn2S-0mgFW27J4ti2ik_iKQlIME2fBFOOfqz0Q4Ji8CNIDipBpaU5hztHbdll8ieT9wns8_NRMhX_ZmRA6CXXMCpuZ9jvFRMa640Dv-A643HCmSqoqiHxj_EK8KjqLdQ8LthRvKgZcJr23p70M9_R94gO98edDqtwxaGMu_PChtnWjr786sr-bzjWWN9DUrrNLz9xh8VsXX5P3kOew/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Kathy Ells",
+            "uri": "https://maps.google.com/maps/contrib/106037180178415531188"
+          },
+          "q": "Enniscorthy Castle, Enniscorthy"
+        },
+        "duration": 831,
+        "distance": 13038,
+        "alts": [
+          {
+            "name": "Market Square",
+            "duration": 1157,
+            "distance": 14808
+          }
+        ],
+        "walk": null,
+        "bike": {
+          "duration": 2975,
+          "distance": 14921
+        }
+      }
+    },
+    {
+      "id": "city",
+      "category": "Towns and cities",
+      "kind": "City",
+      "title": "Waterford",
+      "label": "Into the city",
+      "candidates": [
+        "Reginald's Tower, Waterford"
+      ],
+      "note": "Nearest city, roughly an hour west via New Ross.",
+      "when": "15:00",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-03T14:06:06.466Z",
+        "dest": {
+          "name": "Reginald’s Tower",
+          "address": "The Quay, Waterford",
+          "uri": "https://maps.google.com/?cid=17730792897430887032&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.6,
+          "ratings": 643,
+          "lat": 52.260445999999995,
+          "lng": -7.1054606,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ4_w6JTW_QkgReBpjzTJuEPY/photos/AV-0GLf87ECbDDvb3zbtcvwkYdpqeFQDKjEF24KDKbV2leSaqxt7nMgFjwS4d1qKVDMWH2fOuL8GgpzRAG8yj0UkO9dqDJNARmNdA4mJsGgerOHnhFZ5F4wpvD1tUAvSQFz-sDY0UvZUid5L9MSGBvLEWHRsgvVW66XBALQnqjHrD6KnGBurYOUOIuikaJmPwl-ffk1i_ib17cTNaSVzEvW55SkvVBkSbsXazQhPEhlGb_TwoU68xKgS3tU1eXfB57tGgZv6M3xgSP4yOMmVz-TA3lK5NjFHPaloGoECLmVWJWe3edouBTdzCRMq0BBG_CiKHi-lFSiWK6SkWeXPGxkM_fuh5mm6lFow_vgcPGQ74lfVc1HdHd4nX_rMycVolfC2DpQ504W3vI24XrU8LJTgQzE6snfT/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "THE EXPLORER",
+            "uri": "https://maps.google.com/maps/contrib/113768639315364178628"
+          },
+          "q": "Reginald's Tower, Waterford"
+        },
+        "duration": 3823,
+        "distance": 66556,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "dublin",
+      "category": "Towns and cities",
+      "kind": "Capital",
+      "title": "Dublin city centre",
+      "label": "Day in Dublin",
+      "candidates": [
+        "St Stephen's Green, Dublin"
+      ],
+      "note": "By car via the N11 and M11.",
+      "when": "09:30",
+      "group": "further",
+      "day": "saturday",
+      "resolved": {
+        "at": "2026-12-03T14:06:06.466Z",
+        "dest": {
+          "name": "Saint Stephen's Green",
+          "address": "St Stephen's Green, Dublin",
+          "uri": "https://maps.google.com/?cid=11548407293250000514&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 53.3369532,
+          "lng": -6.259999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLaxzLpkOZ0gRglayQz8vRKA/photos/AV-0GLe3L61lnP9SF64uELuylp6w2B_6I51x2H8jywS9QEj7o7IKB3x-HTJt24ow3RJ8JJByIHOJsOLzEMBjr4NsKLh1gWXrNPolIla7evY5ciCVpyUP1nJYud6uePiIjP4hLIQSMoOj8ZgRSe4JiuuNKp3spoFgKyYEt7UErlnabjlnjA55ipLcfjgFZIVsa4TcyelZ8_dXpm0Ue7qzwtTGxviguCTpaCVmVnYRwhJtOC--9iU1SYfPwOlOFVguXf1l2tNWQXNyXN8GWIO9_Buf19PpGOQdkRnNZqZjofhaGyk_C4nIwwPsxueGzmGqRQAQW1hRs88Zb_Ih7FJMc0xaxOLYFNyawcrbwKVBAoCfMJCYYFVkzb0t0kauPiT-uunI0J8XiBLOshHAZyFCF2lupS6DHA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "gary xing",
+            "uri": "https://maps.google.com/maps/contrib/110591973447521297773"
+          },
+          "q": "St Stephen's Green, Dublin"
+        },
+        "duration": 6005,
+        "distance": 127416,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "cork",
+      "category": "Towns and cities",
+      "kind": "City",
+      "title": "Cork city centre",
+      "label": "Weekend in Cork",
+      "candidates": [
+        "English Market, Cork"
+      ],
+      "note": "",
+      "when": "09:30",
+      "group": "further",
+      "day": "saturday",
+      "resolved": {
+        "at": "2026-12-03T14:06:06.466Z",
+        "dest": {
+          "name": "The English Market",
+          "address": "Grand Parade, Centre, Cork",
+          "uri": "https://maps.google.com/?cid=10249934499091137280&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.6,
+          "ratings": 11835,
+          "lat": 51.8976635,
+          "lng": -8.4750684,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJt0TfOD2QREgRAENZ1R4VP44/photos/AV-0GLfWCy6Vvdkuxx3VuSf7Z3as_7yi9WdWzpVpwYBWsZrGj6XYp12ezKP1rtBj1KFFh7D8OezWUHK0i_nPTveMM5lviu6UeXStUTSM61wxDipAzSv6255JoKHVtnKLS3YRWaggmvvu_M8WcyulxXviE73j2HQDJL4aMOKYPz5vZsFs-unWaiNEFp0g4CXg0vl4KNTh_K0mBpV_PBqIA0zXbjBPWt5koipU58qMXnj901_5-j14-rzIZPcpcxCuXiyG92IcinVkgmlpPb8AccAUVY6W9OK863omlZkfObi4ymibbaw4o43Hx9U0ZkqXXQ5J9m9JYKNiJBWt70jPQ8f6zJ7p2HeMtpDrDmw4vECrJReuYPb0t0byj77U2eUleiVy0nFTeQD8E0489zYbT5ek5e4fkdQMu8WyscLmE2YOFpZi9Q/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "helio paschoal",
+            "uri": "https://maps.google.com/maps/contrib/113462965105827515045"
+          },
+          "q": "English Market, Cork"
+        },
+        "duration": 9296,
+        "distance": 185296,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "train",
+      "category": "Getting away",
+      "kind": "Station",
+      "title": "Enniscorthy station",
+      "label": "Train to Dublin",
+      "candidates": [
+        "Enniscorthy Railway Station, Enniscorthy, Co. Wexford",
+        "Wexford O'Hanrahan Railway Station, Redmond Place, Wexford"
+      ],
+      "note": "Rosslare–Dublin Connolly line: about 4 direct trains a weekday (06:20, 07:57, 13:36, 18:41 per NTA data), roughly 2 h 10–2 h 20; about 10 km north.",
+      "when": "07:15",
+      "group": "further",
+      "day": "weekday",
+      "resolved": {
+        "at": "2026-12-03T14:06:06.466Z",
+        "dest": {
+          "name": "Enniscorthy Railway Station",
+          "address": "Enniscorthy Railway Station, Templeshannon, Enniscorthy, Co. Wexford",
+          "uri": "https://maps.google.com/?cid=13495549294415419764&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 52.504360999999996,
+          "lng": -6.5662384,
+          "how": "named",
+          "photo": null,
+          "credit": null,
+          "q": "Enniscorthy Railway Station, Enniscorthy, Co. Wexford"
+        },
+        "duration": 851,
+        "distance": 13348,
+        "alts": [
+          {
+            "name": "Wexford (O Hanrahan)",
+            "duration": 953,
+            "distance": 10757
+          }
+        ],
+        "walk": null,
+        "bike": {
+          "duration": 2756,
+          "distance": 14364
+        }
+      }
+    },
+    {
+      "id": "airport",
+      "category": "Getting away",
+      "kind": "Airport",
+      "title": "Dublin Airport",
+      "label": "Flight home",
+      "candidates": [
+        "Dublin Airport"
+      ],
+      "note": "The trip you and your parents will make most.",
+      "when": "06:00",
+      "group": "further",
+      "day": "friday",
+      "resolved": {
+        "at": "2026-12-03T14:06:06.466Z",
+        "dest": {
+          "name": "Dublin Airport",
+          "address": "Dublin",
+          "uri": "https://maps.google.com/?cid=6129992510080414549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.1,
+          "ratings": 43178,
+          "lat": 53.425632,
+          "lng": -6.257375499999999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLxmTab4RZ0gRVfMlt7UbElU/photos/AV-0GLftqo9tJ4S7iAwvi5Hgon6TL9_HZ1tZprSlI6-AGmSq8psttWLcW4lphvAJY-LyxcgkLeI4DZko-sJI7lXqzQ8yVgqSCdfW6yRF_6DIfqFUphWhfCe8G7DCiAymoeuhK4EJNuAhQsyu_kIRver9aAi7TmQq_67KolYJixIVQzIPySsP1Z1h5stwNhDfa_USEnwoWFewComvSnwW1cJWJXIGVYH1JAhoTwUGQrdBurixnK0e_MvegjbINGn5wcdcym3DKv2BoUrHGJUx37UrkVvCf5_k7fPIX3zu0RmUlwDbnRt0TqYlevcy_Avemgt_2YipfNQpeZWYKlXtGisJbKyE1ZxE9Hk_kT0pjlp82k8sqmzQzrnPBtoMOizLmJKi_4Xn92Kb7jrPDS3TYaqe-cSzhaGhvmk/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Stephen Cassidy",
+            "uri": "https://maps.google.com/maps/contrib/114013528308167523915"
+          },
+          "q": "Dublin Airport"
+        },
+        "duration": 6053,
+        "distance": 150711,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    }
+  ],
+  "categories": [
+    "Schools",
+    "Groceries",
+    "Eating out",
+    "Health",
+    "Towns and cities",
+    "Getting away"
+  ]
+}

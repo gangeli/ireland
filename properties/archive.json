@@ -491,6 +491,20 @@
       },
       "listingUrl": "https://www.daft.ie/for-sale/friars-hill-thomastown-thomastown-co-kilkenny/6698964",
       "recheck": true
+    },
+    {
+      "id": "leavalley-leixlip",
+      "name": "Leavalley",
+      "left": "2026-12-03",
+      "reason": "tied at 3.0 with a new find (Featherbed Lane, Oilgate; new wins ties); longest-standing rated incumbent at 3.0 (re-added 14 Nov)",
+      "lastPrice": 550000,
+      "aiStars": 2,
+      "human": {
+        "n": 2,
+        "avg": 3.5
+      },
+      "listingUrl": "https://www.daft.ie/for-sale/leavalley-confey-leixlip-co-kildare/6533852",
+      "recheck": false
     }
   ]
 }
