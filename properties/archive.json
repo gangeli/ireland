@@ -40,7 +40,8 @@
         "avg": null
       },
       "listingUrl": "https://www.daft.ie/for-sale/bluebell-lodge-old-dublin-road-carlow-town-co-carlow/6682845",
-      "recheck": true
+      "recheck": false,
+      "gone": true
     },
     {
       "id": "hillview-maddenstown",
