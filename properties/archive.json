@@ -506,6 +506,20 @@
       },
       "listingUrl": "https://www.daft.ie/for-sale/leavalley-confey-leixlip-co-kildare/6533852",
       "recheck": false
+    },
+    {
+      "id": "cappoge-lodge-barntown",
+      "name": "Cappoge Lodge",
+      "left": "2026-12-10",
+      "reason": "sale agreed (Daft banner on the listing header, 10 Dec; confirmed by a second fetch)",
+      "lastPrice": 550000,
+      "aiStars": 3,
+      "human": {
+        "n": 2,
+        "avg": 4.0
+      },
+      "listingUrl": "https://www.daft.ie/for-sale/-cappoge-lodge-ballygoman-barntown-co-wexford/6715872",
+      "recheck": true
     }
   ]
 }
