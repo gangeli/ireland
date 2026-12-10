@@ -1,0 +1,774 @@
+{
+  "id": "field-view-lodge-castlebellingham",
+  "name": "Field View Lodge",
+  "address": "Field View Lodge, Greenmount, Castlebellingham, Co. Louth",
+  "eircode": "A91 X499",
+  "lat": 53.878739,
+  "lng": -6.382518,
+  "listingUrl": "https://www.daft.ie/16739753",
+  "status": "Considering",
+  "added": "2026-12-10",
+  "area": "Castlebellingham, Co. Louth",
+  "agent": "Peter Begley, Sherry Property Consultants",
+  "agentPhone": "087 231 0218 / 041 984 1149",
+  "price": 575000,
+  "type": "Detached dormer house",
+  "beds": 4,
+  "bedsNote": "One bedroom (4.1 × 2.7 m) with a shower en-suite on the ground floor; three upstairs, two of them en-suite, plus a family bathroom. No floor plan is published.",
+  "baths": 5,
+  "floorM2": 210,
+  "landHa": 0.22,
+  "landAcres": 0.55,
+  "ber": "C3",
+  "heating": "Oil-fired central heating, plus a freestanding stove in a brick fireplace in the kitchen/dining room",
+  "listed": "2026-12-09",
+  "views": 743,
+  "stampDuty": 5750,
+  "tagline": "A 210 m² stone-faced four-bed dormer with five bathrooms and a 100 m² garage on 0.55 acres, at the end of a three-house lane among fields 1 km south-east of Kilsaran and about 2.5 km from Castlebellingham.",
+  "photos": [
+    {
+      "url": "https://photos-a.propertyimages.ie/media/3/0/6/5044603/e4d6773b-07c7-47b5-9598-b3e00e630ada_x.jpeg",
+      "role": "facade"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/3/0/6/5044603/1f1772fc-2cb7-449b-b80f-f381654d4522_x.jpeg",
+      "role": "garden"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/3/0/6/5044603/2e7e8999-8849-4fdb-a7e8-66f4a1b8e214_x.jpeg",
+      "role": "interior"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/3/0/6/5044603/bbff0ce3-5521-4192-8d4d-411e5f900a45_x.jpeg"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/3/0/6/5044603/fac0b793-cc57-4589-8419-7b8d161056f3_x.jpeg"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/3/0/6/5044603/9ca9eaa3-b637-43e7-9ba7-a7ab8d84d413_x.jpeg"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/3/0/6/5044603/c55f9450-c68f-428c-b6ad-7a3c74205297_x.jpeg"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/3/0/6/5044603/691b42aa-166a-41d0-abdb-44f775b548e5_x.jpeg"
+    }
+  ],
+  "groundFloorBedroom": {
+    "status": "check",
+    "detail": "Bedroom 1 on the ground floor is 4.1 × 2.7 m (about 11 m², a small double) with a 1.4 × 2.0 m en-suite that has a corner shower; workable for two but tight for wardrobes, and the only room that could add space is the 5.4 × 4.5 m living room, the house's one separate lounge."
+  },
+  "services": {
+    "electricity": {
+      "status": "ok",
+      "detail": "Mains; lived-in house with an overhead supply on the lane, and the listing says the garage has electricity."
+    },
+    "water": {
+      "status": "unknown",
+      "detail": "Unknown; not stated in the listing. Could be mains along the R132 or a private well; ask."
+    },
+    "sewer": {
+      "status": "likely",
+      "detail": "Likely septic; not stated, but a rural one-off house among fields. Ask its type, age and certification."
+    },
+    "internet": {
+      "status": "unknown",
+      "detail": "Unknown; the listing doesn't mention broadband and BuyerIQ's result is locked. Rural Louth is in NBI's fibre rollout area; check the Eircode on nbi.ie/map.",
+      "type": "Fibre",
+      "speed": "up to 1 Gb (if available)",
+      "provider": "NBI / open eir (unconfirmed)"
+    }
+  },
+  "pros": [
+    {
+      "text": "Five bathrooms, one on each sleeping floor and more",
+      "weight": 3,
+      "detail": "A shower en-suite to the ground-floor bedroom and a guest WC downstairs; upstairs, two en-suites (2.4 × 1.3 and 1.7 × 1.6 m) and a 2.1 × 4.0 m family bathroom with a freestanding bath and separate shower."
+    },
+    {
+      "text": "Big common rooms for six",
+      "weight": 2,
+      "detail": "A 9.5 × 4.5 m kitchen/dining room with an island and a brick fireplace and stove, a 5.4 × 4.5 m bay-windowed living room and a 3.9 × 3.3 m vaulted conservatory to a wraparound patio; 210 m² in all (room sizes add up to the same)."
+    },
+    {
+      "text": "Ground-floor bedroom with its own shower room",
+      "weight": 2,
+      "detail": "Bedroom 1 (4.1 × 2.7 m) has a 1.4 × 2.0 m en-suite with a corner shower, next to the guest WC and utility; small but complete."
+    },
+    {
+      "text": "100 m² garage/workshop and 0.55 ac",
+      "weight": 2,
+      "detail": "A detached, stone-faced garage of about 100 m² with power, a gated gravel drive, and lawns to the side and rear; post-and-rail fencing on the field sides, open tillage fields to the east and south."
+    },
+    {
+      "text": "Sound, clean and ready to move into",
+      "weight": 1,
+      "detail": "Tiled ground floor, laminate upstairs (no carpet), oak doors and timber double glazing; the photos show freshly painted, empty rooms with nothing obvious to fix."
+    },
+    {
+      "text": "Quiet, with the M1 about 3 km away",
+      "weight": 1,
+      "detail": "BuyerIQ flags no busy road or railway close by and no mapped flood zone; the R132 is about 400 m west and the M1 roughly 3 km west, close enough for quick access to Dundalk and Drogheda."
+    },
+    {
+      "text": "Dundalk about 15 minutes, Dublin train there",
+      "weight": 1,
+      "detail": "Dundalk (about 13 km) has supermarkets, GPs, secondaries and Dundalk Clarke station on the Dublin–Belfast line; Kilsaran NS is 1.0 km away per the listing."
+    }
+  ],
+  "cons": [
+    {
+      "text": "Neighbours about 45–65 m away with little screening",
+      "weight": 2,
+      "detail": "Aerial imagery shows the house at the end of a short private lane shared with two other houses, about 45 m north-west and 65 m south-west, and the lane-end photo shows a newer two-storey house with solar panels near the entrance; the boundaries are mostly post-and-rail with few trees or hedges, so neighbours are in view."
+    },
+    {
+      "text": "€575k, €75k over the line",
+      "weight": 2,
+      "detail": "About €2,738/m²; stamp duty about €5,750. Within the stretch allowance only because of the size and bathrooms."
+    },
+    {
+      "text": "Ground-floor bedroom is small",
+      "weight": 2,
+      "detail": "At about 11 m² (4.1 × 2.7 m) it takes a double bed but little else; a bigger parents' room would mean converting the living room or extending."
+    },
+    {
+      "text": "Nearest ED 20–25 minutes away",
+      "weight": 2,
+      "detail": "Our Lady of Lourdes, Drogheda (all ages, 24 h) is about 25 km south via the M1; Louth County Hospital in Dundalk has no 24-hour ED."
+    },
+    {
+      "text": "Plain 2000s dormer design",
+      "weight": 1,
+      "detail": "A reconstituted-stone dormer with bay windows, typical of one-off rural houses of its era; pleasant but not distinctive, and the upstairs rooms have sloping ceilings and roof-lights."
+    },
+    {
+      "text": "BER C3, oil heating",
+      "weight": 1,
+      "detail": "C3 means roughly 200–225 kWh/m²/yr (figure not published); oil boiler and a stove, so expect higher running costs and a possible heat-pump retrofit later."
+    },
+    {
+      "text": "Services and floor plan not stated",
+      "weight": 1,
+      "detail": "No floor plan is published, and the listing doesn't say whether water is mains or a well, what the drainage is, or what broadband reaches the house."
+    },
+    {
+      "text": "A drive for everything",
+      "weight": 1,
+      "detail": "Kilsaran NS is 1.0 km but along a rural lane and the R132; the nearest proper shops are in Castlebellingham (about 2.5 km) or Dundalk, and there's no station closer than Dundalk."
+    }
+  ],
+  "questions": [
+    "Is water mains or a private well, and is drainage a septic tank or treatment unit? How old is it and is it certified?",
+    "How many houses share the lane, who owns and maintains it, and are there any planning applications for more houses on it or the adjoining fields?",
+    "Can you send a floor plan and the BER certificate with its kWh/m²/yr figure? Is there room to enlarge the ground-floor bedroom?",
+    "Is fibre broadband connected or available at the Eircode?",
+    "When was the house built, and has the oil boiler been serviced recently? Is the garage door roll-up or up-and-over (the listing says both)?"
+  ],
+  "ai": {
+    "stars": 3,
+    "why": "A roomy 210 m² house with five bathrooms, a ground-floor en-suite bedroom and a big kitchen/dining room, on 0.55 ac with a 100 m² workshop, 15 minutes from Dundalk. Plain 2000s design, a small parents' bedroom, two neighbours 45–65 m away with little screening and €575k keep it at the line."
+  },
+  "trips": [
+    {
+      "id": "school",
+      "category": "Schools",
+      "kind": "Primary school",
+      "title": "Kilsaran National School",
+      "label": "School run",
+      "candidates": [
+        "Kilsaran National School, Kilsaran, Castlebellingham, Co. Louth",
+        "Scoil Mhuire gan Smál, Kilsaran, Co. Louth"
+      ],
+      "note": "Mixed Catholic primary (roll 14207B), about 161 pupils (91 boys, 70 girls per a third-party directory), 1.0 km per the listing; St Finian's NS, Dillonstown is 2.9 km.",
+      "when": "08:20",
+      "group": "weekday",
+      "rating": {
+        "level": "Unknown",
+        "basis": "Mixed school of about 160 pupils with four special classes; gov.ie returned 403, so no inspection report could be read."
+      },
+      "resolved": {
+        "at": "2026-12-10T14:07:32.724Z",
+        "dest": {
+          "name": "Scoil Mhuire gan Smál",
+          "address": "Kilsaran, Milestown, Castlebellingham, Co. Louth",
+          "uri": "https://maps.google.com/?cid=10966993620361461049&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 53.8868637,
+          "lng": -6.3891672999999995,
+          "how": "named",
+          "photo": null,
+          "credit": null,
+          "q": "Scoil Mhuire gan Smál, Kilsaran, Co. Louth"
+        },
+        "duration": 238,
+        "distance": 1406,
+        "alts": [
+          {
+            "name": "Kilsaran National School",
+            "duration": 246,
+            "distance": 1428
+          }
+        ],
+        "walk": {
+          "duration": 1145,
+          "distance": 1406
+        },
+        "bike": {
+          "duration": 358,
+          "distance": 1406
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "poor",
+          "note": "A short private lane, then about 1 km along the regional road with a grass verge only and no footpath until the village edge."
+        },
+        "bike": {
+          "level": "ok",
+          "note": "About 5 minutes, but on a fast two-lane regional road with no cycle lane; fine for adults, not for young kids alone."
+        }
+      }
+    },
+    {
+      "id": "secondary",
+      "category": "Schools",
+      "kind": "Secondary school",
+      "title": "Ardee Community School",
+      "label": "School run",
+      "candidates": [
+        "Ardee Community School, Ardee, Co. Louth"
+      ],
+      "note": "Mixed community school in Ardee, roughly 10–12 km west; Dundalk's schools are about 13–16 km north.",
+      "when": "08:05",
+      "group": "weekday",
+      "rating": {
+        "level": "Average",
+        "basis": "Dundalk Democrat reported 72% third-level progression in 2022, below the Dundalk schools."
+      },
+      "resolved": {
+        "at": "2026-12-10T14:07:32.724Z",
+        "dest": {
+          "name": "Ardee Community School",
+          "address": "Stonylane, Ardee, Co. Louth",
+          "uri": "https://maps.google.com/?cid=1107084974703813205&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 53.8515668,
+          "lng": -6.5463663,
+          "how": "named",
+          "photo": null,
+          "credit": null,
+          "q": "Ardee Community School, Ardee, Co. Louth"
+        },
+        "duration": 862,
+        "distance": 12831,
+        "alts": [],
+        "walk": null,
+        "bike": {
+          "duration": 2615,
+          "distance": 13333
+        }
+      }
+    },
+    {
+      "id": "secondary-good",
+      "category": "Schools",
+      "kind": "Good secondary school",
+      "title": "De La Salle College, Dundalk",
+      "label": "School run",
+      "candidates": [
+        "De La Salle College, Dundalk, Co. Louth",
+        "Dundalk Grammar School, Dundalk, Co. Louth"
+      ],
+      "note": "Boys' secondary in Dundalk; Dundalk Grammar (mixed, fee-paying, 92% progression in 2022) is the other option, 13–16 km per the listing.",
+      "when": "08:05",
+      "group": "weekday",
+      "rating": {
+        "level": "Good",
+        "basis": "Dundalk Democrat reported 86% third-level progression in 2022 (75% in 2021)."
+      },
+      "resolved": {
+        "at": "2026-12-10T14:07:32.724Z",
+        "dest": {
+          "name": "De La Salle College Dundalk",
+          "address": "Castleblayney Rd, Castletown, Dundalk, Co. Louth",
+          "uri": "https://maps.google.com/?cid=12204222296973887902&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 54.0167703,
+          "lng": -6.427664500000001,
+          "how": "named",
+          "photo": null,
+          "credit": null,
+          "q": "De La Salle College, Dundalk, Co. Louth"
+        },
+        "duration": 1128,
+        "distance": 19684,
+        "alts": [
+          {
+            "name": "Dundalk Grammar School",
+            "duration": 1449,
+            "distance": 14553
+          }
+        ],
+        "walk": null,
+        "bike": {
+          "duration": 3289,
+          "distance": 17278
+        }
+      }
+    },
+    {
+      "id": "shop",
+      "category": "Groceries",
+      "kind": "Village shop",
+      "title": "Castlebellingham shop",
+      "label": "Milk and the paper",
+      "candidates": [
+        "Mace, Dundalk Road, Castlebellingham, Co. Louth",
+        "Shop, Main Street, Castlebellingham, Co. Louth"
+      ],
+      "note": "Castlebellingham village, about 2.5 km north; a Mace forecourt on the Dundalk Road was reported in 2008 and its current brand wasn't confirmed.",
+      "when": "09:15",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-10T14:07:32.724Z",
+        "dest": {
+          "name": "Little Rocksalt, Castlebellingham",
+          "address": "Unit 1 Main St, Castlebellingham, Dundalk, Co. Louth, A91 WF50",
+          "uri": "https://maps.google.com/?cid=14026054832638121422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.4,
+          "ratings": 190,
+          "lat": 53.897283099999996,
+          "lng": -6.3887882,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJY0V31gwzZ0gRztWLm46OpsI/photos/Af18TIp6as36SqL07STSyp8BN1u8dHDUi8J88i9wSe8khMQUxFwtGNS0yJBstxeVwk8DKAlSyv0_Z-yk5ciLP28x_X9ItcjfoxdGtgSvnxB9qFGoMCgOcXw3_FIag5uwlaU-xPqrtNs-MSygI1Qq9uMzxlSv1yWy7KNHB1oEgx4npvtjPWc7IKJ6dkrCHGeCqifC6NCNxc9j79MMM2dv9O1OnfDax5aft_sv32K-s08hYKaNvwe8ddb2Dw6nN_VoI4Hbx0gbksUFIQNoHHLIwGieyfYWqgQyqyCa39D2sccqAk-34rxS90TZxeWfFAIQ4v6olp_V7TpyPgyA6v1znKFYPDJhL4xMB9Z1hAO5qJc6IUs-6ppNTGDwcqlx0kXfY101ABMXX1mVkxZxEODngy1z3n71Yl6ICV9ADbR0MlrP2u_G1A/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Little Rocksalt, Castlebellingham",
+            "uri": "https://maps.google.com/maps/contrib/113693874170712599214"
+          },
+          "q": "Shop, Main Street, Castlebellingham, Co. Louth"
+        },
+        "duration": 375,
+        "distance": 2573,
+        "alts": [
+          {
+            "name": "MACE Castlebellingham",
+            "duration": 397,
+            "distance": 2836
+          }
+        ],
+        "walk": {
+          "duration": 2082,
+          "distance": 2569
+        },
+        "bike": {
+          "duration": 595,
+          "distance": 2568
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "poor",
+          "note": "2.6 km mostly along the R132 with grass verges and no footpath until the outskirts of Castlebellingham."
+        },
+        "bike": {
+          "level": "poor",
+          "note": "Fast regional road with lorries and no cycle lane for most of the way."
+        }
+      }
+    },
+    {
+      "id": "bigshop",
+      "category": "Groceries",
+      "kind": "Supermarket",
+      "title": "SuperValu Ardee",
+      "label": "The big shop",
+      "candidates": [
+        "Tesco Extra, Dundalk, Co. Louth",
+        "Lidl, Dublin Road, Dundalk, Co. Louth",
+        "SuperValu, Ardee, Co. Louth"
+      ],
+      "note": "Dundalk, about 13 km north, has the full range; Ardee is the alternative to the west.",
+      "when": "10:30",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-10T14:07:32.724Z",
+        "dest": {
+          "name": "Lanney's SuperValu Ardee",
+          "address": "Townparks, Ardee, Co. Louth, A92 W56E",
+          "uri": "https://maps.google.com/?cid=11824750596563035905&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4,
+          "ratings": 127,
+          "lat": 53.8565244,
+          "lng": -6.5411733,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJD4URtVtKZ0gRAWe6cQT0GaQ/photos/Af18TIqz3eOnb5E7e52zQlCJ1trYgNQEMurFitfTZt9hGnLZYydWim7mB3gPx7obNQS8NV1PPJhUBhXhSZr5HdGT8EcZOjksQdKK-18zTQjpx0YmsGiFUdL2VbfEmiJzFq4UsnD9-o4JI912M2OYhSItr_roOzLSaSeK_rZR_ZQ8qWlxxfZkb93uq6zSGPsli1Xuc9tKW4Bl6yDV02oKQpcBC4xEojJO7-io2KUB69d2xShrtRE4egIPy6mrcmhtEVW-0pvdmXwYbNk3Eg4gyB4yR4xVfuXmCmshp3iwb4cofdN9bOmI-8OTj0Pt1t4SMDltaAvzhi2VAlmVuY2PTZnnrzBd3xTz0Zgo2iy49ean5hZTpQsDJ0IuFYcM3a6UALf4gkJskAledfy6SvQjOOHozD5AZfQ/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Adrian Crawley",
+            "uri": "https://maps.google.com/maps/contrib/108483482204703272616"
+          },
+          "q": "SuperValu, Ardee, Co. Louth"
+        },
+        "duration": 787,
+        "distance": 12218,
+        "alts": [
+          {
+            "name": "Lidl",
+            "duration": 832,
+            "distance": 11018
+          },
+          {
+            "name": "Tesco Extra",
+            "duration": 1320,
+            "distance": 14372
+          }
+        ],
+        "walk": null,
+        "bike": {
+          "duration": 2615,
+          "distance": 13752
+        }
+      }
+    },
+    {
+      "id": "dinner",
+      "category": "Eating out",
+      "kind": "Restaurant",
+      "title": "The Glyde Inn, Annagassan",
+      "label": "Dinner out",
+      "candidates": [
+        "The Glyde Inn, Annagassan, Co. Louth"
+      ],
+      "note": "Family-run seafood pub on Dundalk Bay with an open fire and a terrace, Good Food Ireland approved; about 5 km east.",
+      "when": "19:00",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-10T14:07:32.724Z",
+        "dest": {
+          "name": "The Glyde Inn",
+          "address": "Main Street, Dillonstown, Annagassan, Co. Louth",
+          "uri": "https://maps.google.com/?cid=4353185828206011152&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.4,
+          "ratings": 1088,
+          "lat": 53.8823509,
+          "lng": -6.3426681,
+          "how": "named",
+          "photo": null,
+          "credit": null,
+          "q": "The Glyde Inn, Annagassan, Co. Louth"
+        },
+        "duration": 467,
+        "distance": 4460,
+        "alts": [],
+        "walk": {
+          "duration": 3582,
+          "distance": 4460
+        },
+        "bike": {
+          "duration": 981,
+          "distance": 4460
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "poor",
+          "note": "4.5 km of country and regional road with no footpath."
+        },
+        "bike": {
+          "level": "poor",
+          "note": "About 15 minutes on rural roads with fast traffic; drive instead."
+        }
+      }
+    },
+    {
+      "id": "hospital",
+      "category": "Health",
+      "kind": "Emergency department",
+      "title": "Our Lady of Lourdes Hospital, Drogheda",
+      "label": "The 3 a.m. trip",
+      "candidates": [
+        "Our Lady of Lourdes Hospital, Drogheda"
+      ],
+      "note": "24-hour emergency department for all ages, including children, about 25 km south via the M1; Louth County Hospital in Dundalk has no 24-hour ED.",
+      "when": "03:00",
+      "group": "night",
+      "resolved": {
+        "at": "2026-12-10T14:07:32.724Z",
+        "dest": {
+          "name": "Our Lady of Lourdes Hospital, Drogheda",
+          "address": "Windmill Rd, Moneymore, Drogheda, Co. Louth, A92 VW28",
+          "uri": "https://maps.google.com/?cid=2298502660645804254&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 3.2,
+          "ratings": 519,
+          "lat": 53.722214699999995,
+          "lng": -6.354331999999999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJYc5nvh86Z0gR3lgV6_3r5R8/photos/Af18TIo4jRgc1s14_4Wsq32K_YsSgAS3aioH6UUph8gG-B-l9eeCIth9yFZQG9dZb-ggLr9Wzh9TYoy2aYBUXiNPz-JAK9zu9FMFdMxeDbQ5chr8lgSHtO-iYGr9FS6CyfNHYMJbT5ToXAWRAyRKnUsCeditdEX32fq5egogrq_8jIwAXMd3-uZ4Dnn_PbJi6yViLf3Wiv_n8Z2Y3ZYNhPWCcaSNjVMI5YvyDETIuFvxj531IAoZPfpDjCBRZIzBFYtWtM3vBs1fvoii1eih6Tmp0OGragqE1WV9RwGObjPGSHGxq4-pJXXhRPT48s85TDKfZp49uKGF9o01uZCnZvgBYvFXixVZ1RsnAnDY6cVvDKRRjlzYRqq2zeIEJi2xAUdx-7JPgGSJZA__Iwmc6juDDp6ll2iJJEw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Rachel Rathbone",
+            "uri": "https://maps.google.com/maps/contrib/111911198148203496389"
+          },
+          "q": "Our Lady of Lourdes Hospital, Drogheda"
+        },
+        "duration": 1094,
+        "distance": 19731,
+        "alts": [],
+        "walk": null,
+        "bike": {
+          "duration": 3744,
+          "distance": 19828
+        }
+      }
+    },
+    {
+      "id": "town",
+      "category": "Towns and cities",
+      "kind": "Small town",
+      "title": "Dundalk",
+      "label": "Errands in town",
+      "candidates": [
+        "Clanbrassil Street, Dundalk, Co. Louth"
+      ],
+      "note": "Louth's county town (about 43,000 people), about 13 km north: GPs, pharmacies, shops and the station.",
+      "when": "12:30",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-10T14:07:32.724Z",
+        "dest": {
+          "name": "Clanbrassil Street",
+          "address": "Clanbrassil St, Townparks, Dundalk, Co. Louth",
+          "uri": "https://maps.google.com/?cid=2941162397888703576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 54.0059519,
+          "lng": -6.4025112,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJBXuov6bOYEgRWGzkMJ4b0Sg/photos/Af18TIrx64zGtzDmWgfVVTKsSgBoSHBtfL9zs7jDMhVijUCaoBDl_jblH6HcVXkhM5db-R8DpiF--sO10WS8x3Tap3pG08bFym2f4nAKFM3BGWY95exREbq9L2uUhON1xoLLzIbOGTA7Y9nA-oms8Yg3UOX_744mhmmSR00ecUPQ5R5D-Y7mlgRJO_5Hh212s5EDavLdE1zg9YZsBOHtMxT3oGqKsL-iT4hGd0WuJonF3AWuhiLOn-8ejq1w5J624l8mlqSGXuD7jXLM6fVzRijWKekoDOEsL12o4ixGkXly9QeGvRsSdI8FPjaX9CWjKipGogcSbb_MiFbMuohs1DpJcPgSpYMqHExScgRq_RhWY4NvvCzEa63vU2pqWBjRnLnSfaLaG38LBBAiAxuNxQNTnyKMTqg/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "FOLLYVI SIMON",
+            "uri": "https://maps.google.com/maps/contrib/103317790764000097943"
+          },
+          "q": "Clanbrassil Street, Dundalk, Co. Louth"
+        },
+        "duration": 1370,
+        "distance": 18436,
+        "alts": [],
+        "walk": null,
+        "bike": {
+          "duration": 2821,
+          "distance": 15180
+        }
+      }
+    },
+    {
+      "id": "city",
+      "category": "Towns and cities",
+      "kind": "City",
+      "title": "Newry",
+      "label": "Into the city",
+      "candidates": [
+        "Hill Street, Newry"
+      ],
+      "note": "Nearest city, across the border up the M1/A1; Drogheda (about 20 km south) is the bigger town in the other direction.",
+      "when": "15:00",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-10T14:07:32.724Z",
+        "dest": {
+          "name": "Hill Street",
+          "address": "Hill St, Newry, UK",
+          "uri": "https://maps.google.com/?cid=15613938246956064708&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 54.1752118,
+          "lng": -6.3380804,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJqaCjtlbbYEgRxJ-zAhzar9g/photos/Af18TIr7tcPXPohsP2VnXg9R84zN_fa79iJIacBSoGQ4UYUhOZ4YJ2Nuw1daagTqzpZqgjbXUtbcvKtJc2illTf0mMMHNjHNSsMLHzmrE4kaxQ8pevaGTYumf6o6_5h0tHGl-9mkv3fu6gvvU648lfIWjzJOmsA4p9RpPKyHmAC-UIyGWfPhOpJ63LJrDo-EC2dvbUX-2w3aUmx170gJN5eXlgj025u5vGHWLU1uJGpAl6POqcCLraSl_yLqTrp-7oF-F39LMEoKVQXcL2488Fgrs4JqqCZi0uTBYQRmN6U9ba574P3FhLg0-HIFEH9MSnODtx4b284Wq8uVMQ0v3F8Q6lPRTh57hy8ivbpFZ2_CUHqe-EEzLh9Mu1cs571iCifsKYhfgtY8A9-Ub4z-p_MDqAys99s/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Artiom P. (Videobsession)",
+            "uri": "https://maps.google.com/maps/contrib/116016960475065437640"
+          },
+          "q": "Hill Street, Newry"
+        },
+        "duration": 2220,
+        "distance": 43853,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "dublin",
+      "category": "Towns and cities",
+      "kind": "Capital",
+      "title": "Dublin city centre",
+      "label": "Day in Dublin",
+      "candidates": [
+        "St Stephen's Green, Dublin"
+      ],
+      "note": "By car via the M1; the train from Dundalk or Drogheda is the other way in.",
+      "when": "09:30",
+      "group": "further",
+      "day": "saturday",
+      "resolved": {
+        "at": "2026-12-10T14:07:32.724Z",
+        "dest": {
+          "name": "Saint Stephen's Green",
+          "address": "St Stephen's Green, Dublin",
+          "uri": "https://maps.google.com/?cid=11548407293250000514&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 53.3369532,
+          "lng": -6.259999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLaxzLpkOZ0gRglayQz8vRKA/photos/Af18TIpCt29WZbZ1lA2wOJDyHwKefEMLwx0VzAN6b2cXDpNr52rHOVm8XXzt79R-li6jP1zYe_SlvkK2dcgIfYE6jTtWhxtj4wYlJJNnOw4lJOHxvGe3YnScLhahsbRqcT_rSGtPCRUwUfvXecI713jIocssgDz1mCcKDThZykro8HjpoMEtDCokYt6Z4mbGRVzsyDXTqqgmh-GdngRYh9ZI3mLLYcppdZ6vP78vT4-qPvoQtzW9h63tcJrUH8d-yjXEN4lDkDfm-9Zqa6gdPXQTsEMw2bLG7x4p2pUB2GKwvnt9HFdBoNpVue0Jh-yOpy9CruLKT5ViSKuWunrUJzDjFDcgLLz0MOoCenCvIoTGzEsFGpP5vYDhWNUCM0WrHZoDDXbezkZDux6v5oSIO-vhWTIgew/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "gary xing",
+            "uri": "https://maps.google.com/maps/contrib/110591973447521297773"
+          },
+          "q": "St Stephen's Green, Dublin"
+        },
+        "duration": 3721,
+        "distance": 72459,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "cork",
+      "category": "Towns and cities",
+      "kind": "City",
+      "title": "Cork city centre",
+      "label": "Weekend in Cork",
+      "candidates": [
+        "English Market, Cork"
+      ],
+      "note": "",
+      "when": "09:30",
+      "group": "further",
+      "day": "saturday",
+      "resolved": {
+        "at": "2026-12-10T14:07:32.724Z",
+        "dest": {
+          "name": "The English Market",
+          "address": "Grand Parade, Centre, Cork",
+          "uri": "https://maps.google.com/?cid=10249934499091137280&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.6,
+          "ratings": 11847,
+          "lat": 51.8976635,
+          "lng": -8.4750684,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJt0TfOD2QREgRAENZ1R4VP44/photos/Af18TIoUuCfPLnXKwLkgtinqV7T_CDXcXW-aSC4byJT_GKR1y8G6_JRJizunKa550H5p5zhCo3zsX2bhMdVgFZRXZZVWdopLinuiZ0aMw3MsQJUlW_zuzhCVWYTWBuhhG2iIdKgjv1DmSmceg7dvTveDKE211NyfJEb95s9LHjP_EIIMFOvTb8o93xfjzDWu3MPnlhsSex3rcq-W8HeMC1ijeCa9zr0WrLjnv2vQuCYZRi31cOCYpEc_Dk7S0y8ozsdixqTnuGITB2bJgkOPFW5tuzuoPSa2lhqkzuEciJL_Uqf_90OdDs2LO6qXQ56opMHY_A4J_xo8eXLf0QInJR-NpPhLvgI-cCOBIoaIyQ3MXWKzdWwomEzhGZTf0OL24L7XltiEG2GkYuBAZApqDKsiAvq1O0A/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Abdallah Abu Ghalyoun",
+            "uri": "https://maps.google.com/maps/contrib/117427957812332051653"
+          },
+          "q": "English Market, Cork"
+        },
+        "duration": 11886,
+        "distance": 327566,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "train",
+      "category": "Getting away",
+      "kind": "Station",
+      "title": "Dundalk Clarke",
+      "label": "Train to Dublin",
+      "candidates": [
+        "Dundalk Clarke railway station, Dundalk",
+        "Drogheda MacBride railway station"
+      ],
+      "note": "Dublin–Belfast line: roughly hourly commuter trains to Connolly plus Enterprise expresses (exact weekday count unconfirmed); Drogheda MacBride, about 22 km south, has about 38 weekday departures.",
+      "when": "07:15",
+      "group": "further",
+      "day": "weekday",
+      "resolved": {
+        "at": "2026-12-10T14:07:32.724Z",
+        "dest": {
+          "name": "Dundalk Clarke Railway Station",
+          "address": "54.002°N, 6 413°W, The Demesne, Demesne, Dundalk, Co. Louth",
+          "uri": "https://maps.google.com/?cid=9855524267331915483&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.5,
+          "ratings": 61,
+          "lat": 54.0011206,
+          "lng": -6.4124365,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJAWZkUGXNYEgR246PtRrbxYg/photos/Af18TIrjtBsrx1Dl2D9MWgNcioW4RF72IRwabBp74asW1GK3Wfkm6Th_E19Zl6zvD_s227SnTC5NVhNUF56pwo06wCuJL1RjgFqmtw_3Db8430-lUv4fj8NbJZ2gdhb-rY5dbqlLhW5F2aoUT-CWC1xz3TSP5J_9BGE_K7snvvezMTRXFI556y1hnDXVgP9tGDZ3fklCO9wzyDcmog5J8SNl7gIGcd7hTfQw27IjBWrva1iLll_NneKuGXY-ur36oO6hBFCA2hloSJnwqeGo9fqgXpXpr2gkPmC0BIWETZORb_AKyD56mI_txrUw_lEz_Aabpyywo8O2DoXqXGtv4xGEhSPqMCa2UYisX9d9chWwHdk0P4uNlhWO8khuebNyVPgIamVeBnun2l7svYqef9kTcBqQpw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Alexandru Gurita",
+            "uri": "https://maps.google.com/maps/contrib/102829426004785273436"
+          },
+          "q": "Dundalk Clarke railway station, Dundalk"
+        },
+        "duration": 1136,
+        "distance": 17549,
+        "alts": [
+          {
+            "name": "MacBride Station, Drogheda",
+            "duration": 1453,
+            "distance": 26664
+          }
+        ],
+        "walk": null,
+        "bike": {
+          "duration": 2875,
+          "distance": 14846
+        }
+      }
+    },
+    {
+      "id": "airport",
+      "category": "Getting away",
+      "kind": "Airport",
+      "title": "Dublin Airport",
+      "label": "Flight home",
+      "candidates": [
+        "Dublin Airport"
+      ],
+      "note": "About 65 km down the M1.",
+      "when": "06:00",
+      "group": "further",
+      "day": "friday",
+      "resolved": {
+        "at": "2026-12-10T14:07:32.724Z",
+        "dest": {
+          "name": "Dublin Airport",
+          "address": "Dublin",
+          "uri": "https://maps.google.com/?cid=6129992510080414549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.1,
+          "ratings": 43365,
+          "lat": 53.425632,
+          "lng": -6.257375499999999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLxmTab4RZ0gRVfMlt7UbElU/photos/Af18TIp3iE9Uq2kt6d2mn44PepcDOyTmE-o8TeF2EbNWiKrgNGEHCGN7cqpJLwBkZvBqr9n_ABzYsoxR1g45YKq4vwcd65xeGsZz976vc-e2-o6d0l5K-fzC_tFNoJMwCV5Asa01n_aiMMIfeY2XdhcM4HR1_u0TOOeZd7_tQJeRmiBJmkyTqJoetO2hAiQumJOkeuTv2ZTscibvrjosC16Sk2dQrFK9ZPzKY8JXJ43X_KVqM06Jfk6XCMjUEeWkB0Rn8fhNTb7-evI3RpgNmH8A7vzQ9YbByTlqCqZwGRkmVdTn4OxF3pTbfKvqHs1iaMlg1SaLwH4QtnBAFGA0xBe_JW7sQfI4FdAGvUh1aUSccK5swhSwUFc3nIZZ8ai1HVg4GRxGhkye0TFuIsU-iXwJpNq06pn53jI/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Stephen Cassidy",
+            "uri": "https://maps.google.com/maps/contrib/114013528308167523915"
+          },
+          "q": "Dublin Airport"
+        },
+        "duration": 3032,
+        "distance": 66619,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    }
+  ],
+  "categories": [
+    "Schools",
+    "Groceries",
+    "Eating out",
+    "Health",
+    "Towns and cities",
+    "Getting away"
+  ]
+}
