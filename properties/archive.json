@@ -520,6 +520,20 @@
       },
       "listingUrl": "https://www.daft.ie/for-sale/-cappoge-lodge-ballygoman-barntown-co-wexford/6715872",
       "recheck": true
+    },
+    {
+      "id": "rathmoley-killenaule",
+      "name": "Rathmoley",
+      "left": "2026-12-14",
+      "reason": "withdrawn 14 Dec (Daft 6715681 and MyHome 5041652 both land on Killenaule search pages without it; verified twice; may be sold privately, so rechecking)",
+      "lastPrice": 475000,
+      "aiStars": 3,
+      "human": {
+        "n": 2,
+        "avg": 4.0
+      },
+      "listingUrl": "https://www.daft.ie/for-sale/detached-house-rathmoley-killenaule-co-tipperary/6715681",
+      "recheck": true
     }
   ]
 }
