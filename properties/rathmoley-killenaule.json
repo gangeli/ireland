@@ -201,7 +201,7 @@
         "basis": "Mixed Catholic school of about 140 pupils taking boys to 6th class; no DEIS status found and no inspection report could be read (gov.ie returns 403)."
       },
       "resolved": {
-        "at": "2026-11-18T14:10:37.362Z",
+        "at": "2026-12-14T13:54:17.194Z",
         "dest": {
           "name": "Killenaule National School",
           "address": "Bailey St, Killenaule, Co. Tipperary",
@@ -215,12 +215,12 @@
           "credit": null,
           "q": "Killenaule National School, Killenaule, Co. Tipperary"
         },
-        "duration": 334,
+        "duration": 335,
         "distance": 3441,
         "alts": [
           {
             "name": "Killenaule National School",
-            "duration": 334,
+            "duration": 335,
             "distance": 3441
           }
         ],
@@ -261,24 +261,24 @@
         "basis": "DEIS ETB school; a Tipperary Live roundup of an older Irish Times feeder list gives about 92% progression from a small cohort of 49, but the year and figure could not be confirmed."
       },
       "resolved": {
-        "at": "2026-11-18T14:10:37.362Z",
+        "at": "2026-12-14T13:54:17.194Z",
         "dest": {
           "name": "Scoil Ruáin Killenaule cole",
           "address": "Killenaule, Thurles, Co. Tipperary",
           "uri": "https://maps.google.com/?cid=9011425708448824810&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 3.8,
-          "ratings": 17,
+          "ratings": 18,
           "lat": 52.5719305,
           "lng": -7.676740799999999,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJrcZW2FnoXEgR6j3q7-8DD30/photos/AV-0GLeDvgSjkp9DHMjIiNi2uzzqt-PCOumdcn8Ggc7S-P2S3ktxhiZQMi8Q4rX594YJb5vVKR-ykkL9NrV0ulBRsjiHD79FvF1jRNC0DB-MiZNC0BSQUrqHPS3ApMEVDsZQNGEVBd9V1i-ed2kM45Hmbs-yExc7XiKYgAl3LqwZUFdcqxgE4_RGZvo4FjODsQap4OxyVRhlGN3NBGNLQQxylji1r8Psrfcm0co_ov6q3TEkPV2CJ1a3VK_ixuoZJk9aZGLM92rAdhk_Ij8HY_XaZt9CxgSXHa3oWSWRpv3MA_LX1g-x6ruFgdKi7CFLfJmcAUC3ZQ1u8Z5Mo6HEQDSYX6dLZpFqYPaMWrYE8jA_lWqUxoF7XK5nMMhPQo-fTsqBztLjnHufSyI8qLkcICgqeYYzc10/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJrcZW2FnoXEgR6j3q7-8DD30/photos/Af18TIrmcGz0Vox3ldvsI3HQJjS1A_XT1QnFAm74E9wTYrDGBXnN-d1k_WxIyS8QJvyQGG10m-cvNqMBq3opFwEifnNMDpLKhH_DqH2ax80G5TiIZwf4ogspebTJRiAn9pjsw2Sscb2HO7EIoEk4uMEAfdQSa-amH989Z7RU4y13UCzurWlCxQwMjxP-_BJNwdgD2IlTh-jT8wAPjAnrmCQQ5nY8wUpFtRDnCWw0iNPQLcsG58tmWjYUacdc1Eynp37MiJYRJ2DjtR915mcgNTbqAfu2yv45k3JWtiJ2p9otaNmgi68hCLgOSJQOyOlPWKLuk3Pp7ch4OaZp5fpDy9LEfjtQ0FExvCOhxO-nsrhZ_GmFaS7rlK5j6_KcjK170--ud6nmYYGY7GLY23ysG2gUOl3yR1w/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Tomas Bodnar",
             "uri": "https://maps.google.com/maps/contrib/106818854642662693698"
           },
           "q": "Scoil Ruain, Killenaule, Co. Tipperary"
         },
-        "duration": 413,
+        "duration": 412,
         "distance": 3870,
         "alts": [],
         "walk": {
@@ -318,7 +318,7 @@
         "basis": "104% progression and 22nd nationally on an Irish Times feeder list as reported by Tipperary Live (year unclear); fee-paying."
       },
       "resolved": {
-        "at": "2026-11-18T14:10:37.362Z",
+        "at": "2026-12-14T13:54:17.194Z",
         "dest": {
           "name": "Rockwell College",
           "address": "Rockwell, Newinn, Co. Tipperary, E25 ED60",
@@ -328,14 +328,14 @@
           "lat": 52.4580716,
           "lng": -7.8921594,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJ6YYqP7HLXEgRug9JW22mqEQ/photos/AV-0GLcLCa_uxw8kY5Xhs13HbmXEIc6JOMgyG-ugvhfo1PiimcT3c2Rx7t0pHng4lW5927Ls2lMw24lJltiuUPlUdexULSU0jSVVrTS9NcPCkDLUOMw3Rf5qFDfAtf-RJKrjtFLIWe9jjXiLjJFADCFgTuVkZwENiM5obHiUwkv3ldnqqth4BQrw7z2XtL_GPxXW6aOuYRIlEDucTlMw_u6jmYK7MBpVHNzpxhBQTFFCbW0Hv4lDvas84Z6iQ9OFFAHUvsoGRkV1LTaM--jQZpxMOWO26Zj6EKS-wqI2Ry8e7Wca1TbVpjrui_ljvDJMiqE0rQ20X1LrSWVb-96qBgBPAqxy6vukc75T5bqTfKBmRQ06gwqT2Y1kYoglmmkIz0WUsxTdPgIs5n1FVXycqATVpNuk8nKJf5c/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ6YYqP7HLXEgRug9JW22mqEQ/photos/Af18TIpAmk97nXVub72RlDvBTYpO0BNrIaY3hdFuZ8Q__o3dfXSw2_sudi388a27JSoBfQDZa52ytjsxFfYxAKgT4sO_E-Yw_K8VoP5pbERadCbyotm9H5vKWHshIJwXxSa8RLNT5dwyLzJIVJgbfRNpevQMqy_5hDL1mokui9Lb7Gmlij3TchkasfA5BEtN73Mg7kEtwcFyPhy4gZnS6gubB20pBlOqSnvDhPz0UoqfnfCVRfUEkU-jEp6EmYNUhWdIGWkAQBOPhQoT0_4WUti2letUNNJEwIggGhRmUxjvF_gH-n0pLuwkTc2Y6myhMsBbYYBEDkEg-7jolLyO5J4qsyeIsoOcnblIynCS46tJ6fniuvk9OlKwgdVADoxoIVsQlIl-vI4WiCTqhDrmJPnHcmvirKOPCGE/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Rockwell College",
             "uri": "https://maps.google.com/maps/contrib/112143608988544628559"
           },
           "q": "Rockwell College, Cashel, Co. Tipperary"
         },
-        "duration": 1739,
+        "duration": 1760,
         "distance": 25568,
         "alts": [],
         "walk": null,
@@ -356,17 +356,17 @@
       "note": "The Centra on Main Street in Killenaule, about 2.5 km.",
       "category": "Groceries",
       "resolved": {
-        "at": "2026-11-18T14:10:37.362Z",
+        "at": "2026-12-14T13:54:17.194Z",
         "dest": {
           "name": "Centra Killenaule",
           "address": "Main St, Killenaule, Co. Tipperary, E41 P8X3",
           "uri": "https://maps.google.com/?cid=10187677478414250582&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.4,
-          "ratings": 32,
+          "ratings": 34,
           "lat": 52.5677952,
           "lng": -7.6731894999999986,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJbeisHhbRXEgRVvIgo7DmYY0/photos/AV-0GLeNz56Tb4l9-o53-3Ry_lCQVXFBpGU3viBuGnL-T3ucUWD_3R-cfVmeqWfM6nfuTJi0N_F0BNJ2PQU63UBbP7kHSF0i9OmASj3PfL1v0kvSMp2CCbqfhxC7v4IEhRAISMFKrRpYHouSPZ5Y5kNioJktbC62xxgDluJh6nI1pn2E0ueENI-HAZHLNqL-dc2zuejacjlxWpsRYoL0o6KkEoBSpT7QWsERqFOLeFYUq_rJpEqqBOxd2E2vwRPHNG0di0m7KVhv1iEp4UfOVWa7xBhb-3TTeQkQDNKjXmLwW4q2PrMJtZ8as5CZfK8ZqE60ibpyS68mqAz2XyYAM6AWXSKautSfNEK_iOPIHvLrb7uRWFNTkma-rOjlPKzmvMlOtTObJ2cntH0jKwBX_2QReuiQk9qogTE/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJbeisHhbRXEgRVvIgo7DmYY0/photos/Af18TIqhNXD5a1IA3YXnX8Do9N8VbHUXEneQzhwWxZrbL-va-W9btT3hJXIcfiQTsU7xVxXbTKipVUF4qcwasrR-qPjgGRCwhkx4nU-_0sGWd8XSmDgaI1T_7uU5hgrMzePHbEsCmu9CRiYcOKsrlgD2ybCU38jtwVuDwxK8ARS23Zmj6Sdjqg7jBYlSYKRzH-ddjXV4xxX5DeJVYhwuMqUxvke_qduXWiRWQBn3HYTXDztlVuk73MV21pOFoibSxdbqflSOWIXMvPxn6Bc94vSUL_lU3aGNiur5XTLOQhRmcDARc7NI1uUn0dCurgqd0xDE_sJmmi0bMO8CGbFIUg9ABp8A-qBUfm7V_70gU5QJF4uLN3LhRgVwyzRgbjcEKwbl0gKINxaD2VR6SgZ0HLpCUCQYntuxhbY/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Anna Tronts",
             "uri": "https://maps.google.com/maps/contrib/102583747527117256230"
@@ -408,7 +408,7 @@
       "when": "10:30",
       "label": "The big shop",
       "kind": "Supermarket",
-      "title": "Lidl Cashel",
+      "title": "Aldi Cashel",
       "candidates": [
         "Lidl, Cahir Road, Cashel, Co. Tipperary",
         "Aldi, Cashel, Co. Tipperary",
@@ -417,41 +417,41 @@
       "note": "Lidl and Aldi in Cashel, or Thurles's full set of supermarkets; both towns are 15–20 km.",
       "category": "Groceries",
       "resolved": {
-        "at": "2026-11-18T14:10:37.362Z",
+        "at": "2026-12-14T13:54:17.194Z",
         "dest": {
-          "name": "Lidl",
-          "address": "Cahir Rd, Ashwell's-Lot, Cashel, Co. Tipperary, E25 KC78",
-          "uri": "https://maps.google.com/?cid=13929531044357788505&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
-          "rating": 4.4,
-          "ratings": 616,
-          "lat": 52.50936000000001,
-          "lng": -7.89069,
+          "name": "ALDI",
+          "address": "Boherclogh St, Cashel, Co. Tipperary, E25 YD58",
+          "uri": "https://maps.google.com/?cid=17934567590110517348&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.5,
+          "ratings": 523,
+          "lat": 52.5145792,
+          "lng": -7.888792400000001,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJyYjvOdzLXEgRWdO42q6iT8E/photos/AV-0GLeyqlbb8MSmMmnk2xhG9fkQ3GKseUJjRsRtk1ymFnn3hU6-o-ahuLUGyh-WJ9mQA_Q8Q3VPj1RH64NaGw9o2fHQXcXNzKXcDOkp5QyV-8vAVM_4RoHr7IGGtMXl3OCKO4pYnHdfyb_wYKp0FN6zQliOuLCidLsDCnVYTja9xsq1EeYvOaSjClRmc7ZwMZxz0XmFJMwIqXJ-UqI0NNf90rC-TSHQlVwJhqazC8Xq1vH4E6nNdNjryaSLNZeZkPbSzoBpB_jLeV5yqQC7x5tn8DCel22MIrgHoXg7FBkncU5tLpPb-ZhHDLxnZVkKer13tcs_BKH3DwKu_3ZP8PTGC1BY8a9nCl_Zgbn5-DnXnTldkV4tmE4k0ctRMFyPIvF15JqZBl4m2IaUP5DRzYOnJx04tMfdemk/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJe5POscTLXEgRZFjFqDNi5Pg/photos/AV-0GLeAGA55xsZ07GLG9WNxxfXdi8m6e0E3bOfal38dFAN-aXu29z0QN23xtTnLyOmaefOoIx-Z0Y6jge5oQettwIvN1n5uEXkh5mJ8i4gGU0B2P4tY84NZIToLUSLk488enPAXWg9y2_fkw0e6xQLsOITBSqRpvukO6TqF96wpuDJBbc4E9oEtGwbE2JTzvVDotyKReKxLSgo8yQvPK5s9yG8FQQvJznBWqGQMbj_OXrEbwBP2xsEIygo7kcrEOAZR2ADeMoBlznLRcb3_cOGUsEFc2ye9Ijmv9PAf0BLz_ILHBpBYx-sNlOgLQzAJiZH7t9y2T7dGk41sxvcbryiCUmbqEOkXXNbilb5ZAsSwZzkG57gh7jtjLKKllC5XPYjYajGb2HhjbJ1gmIauk6C7bm74qA4/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Bibin John",
             "uri": "https://maps.google.com/maps/contrib/115383390192132714473"
           },
-          "q": "Lidl, Cahir Road, Cashel, Co. Tipperary"
+          "q": "Aldi, Cashel, Co. Tipperary"
         },
-        "duration": 1403,
-        "distance": 18617,
+        "duration": 1392,
+        "distance": 18408,
         "alts": [
           {
-            "name": "ALDI",
-            "duration": 1412,
-            "distance": 18426
+            "name": "Lidl",
+            "duration": 1454,
+            "distance": 18881
           },
           {
             "name": "Tesco Superstore",
-            "duration": 1618,
+            "duration": 1630,
             "distance": 21381
           }
         ],
         "walk": null,
         "bike": {
-          "duration": 3846,
-          "distance": 19753
+          "duration": 3562,
+          "distance": 18408
         }
       }
     },
@@ -468,24 +468,24 @@
       "note": "Good Food Ireland-approved modern Irish bar and restaurant in Fethard, about 10 km; dinner Friday and Saturday only, lunch daily.",
       "category": "Eating out",
       "resolved": {
-        "at": "2026-11-18T14:10:37.362Z",
+        "at": "2026-12-14T13:54:17.194Z",
         "dest": {
           "name": "Sadler's Restaurant",
           "address": "Fethard, Cashel Road, Co. Tipperary, E91 W2N3",
           "uri": "https://maps.google.com/?cid=13383952193396631170&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4,
-          "ratings": 142,
+          "ratings": 143,
           "lat": 52.4654242,
           "lng": -7.699833399999998,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJw7Z31wPTXEgRgmY30ptZvbk/photos/AV-0GLcc88WHtM7fsJM7RfAko9UwnetvqMTbtAom7Z3a6s1yh1GrcFhXsch8E8PS8r4wfWVrZ3qXS2rLgr6v2ELDPPyhUxJRUxogomjXxxuNGvmBNDohZtJ35iuEepvA5Ud1RhVq8Gcr8-nKKzDrJJfSBFaEn-m-ai_U8a-fD0j9cR19qlc0ahmxUCnVdJONJwU44edAsEUQGUZ5EL4mdgxtff_etR6dmIDqA8hwizo2J6F4IoyAZwzLVEaSWT26brWFlxpNYvAIL4rB7H_n6kz5wb6pDyTK01XRXZdjHZoEh3456YH7pnnYt2kzu75lx4JK7h_lehnwBbSzLcmLoevpWl2OgA76M2ClJofHHC-OXFgThBTI64v0c2aP2gcB2q9v68z51FBf2GlIUjeJmWhSnNtJvM1b4F7QHL-J0dtMmJgjPw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJw7Z31wPTXEgRgmY30ptZvbk/photos/AV-0GLdDPxlRwltdROSMZKCcEP-Tkq7Lhf-nwxURmEh8G5RTLU0Mi3_CJ38ltKwkt9UBSr9txerjIulC6s3hX0Zx818GPaoNIcYvSTQZx1tcxV29qMCG1CAbJFWwCYogJPKH7WaZtZ9QK08SiuXjA9W9ZzteM-WRpPOwi3PxB4znwDcMVwkIYJ2aWJv18B_4lzVmUq5mLpfD04zdJGHFRuWmfXuRBVlv-oYpIgs7H5EAbP_4CYHmND7HmlRfzQz3zQ1jRnjmTng2lo46Fuo9oXxBNC1WItKK0quZ8kWWCp8n1-ci2XjrteVZwlGsph4qJgxi9kW5DCfjoz04KWghtLOi0uu80il09_YNARQlTT4Gzac4BjmtoiJxZJtA9K1uhUiIbHmvLwCPDXJb_XwY5Mi9IqAp3kkyPw9AqL9FM-i4NK9ogg/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Sadler's Restaurant",
             "uri": "https://maps.google.com/maps/contrib/111892836673224013746"
           },
           "q": "Sadler's Bar & Restaurant, Cashel Road, Fethard, Co. Tipperary"
         },
-        "duration": 768,
+        "duration": 776,
         "distance": 10554,
         "alts": [],
         "walk": null,
@@ -508,7 +508,7 @@
       "note": "All-ages 24-hour ED in Clonmel, about 22 km south in a straight line.",
       "category": "Health",
       "resolved": {
-        "at": "2026-11-18T14:10:37.362Z",
+        "at": "2026-12-14T13:54:17.194Z",
         "dest": {
           "name": "South Tipperary General Hospital",
           "address": "South Tipperary General Hospital, Clonmel, Co. Tipperary",
@@ -518,14 +518,14 @@
           "lat": 52.3552895,
           "lng": -7.7145723,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJl9YS3-8xQ0gRz431z9Zzz3o/photos/AV-0GLcVAJMq1bLIs9ulyLBmuUTo5vjk8DRgXMUCmmGe3Tfngx41KrwlkNDEVgOrahyrThNShGlcl0a1JimOiWkK4qgucIVvmqOyEOwEMIjA668EQ9LElODkIQYBdoSh0Tcrn1wnoxTFWRomtgHZixRxKHe-rDwIaviSplFpylnVb9DlfVxbRiovJ36Jq49fU0XXkAK6LCRXny7L4xBSGnaG9ZS-DGHS-ko77x0p60Chux3H5L8B3UGOu3Jkj7uE3xSQD2XFDQQb-iJRdVb--A0RVemVS2URYmBQi7HjOj1TlYFhad8BuY35f757C7nr-FsAJAQkfpUeM4291NJfg3XB0I_FyKjsEaheCobzjUHE8bf06WzctTEozHsUrTFrwtqneuqAIgd9TQImr_JW8I0sEjAZTcgtqh8/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJl9YS3-8xQ0gRz431z9Zzz3o/photos/AV-0GLdisgmgNHOFO0fyl8VlPWcOKSDzKPhmH5_9XodeLUpVd3HHZ0uvpOYr3R9oz2LVibaoboy_yKjkBElKkyq2kJQErmU6sSGhQjpgQ7OgyBGlkS4cjoI39WVSRyIifoWXHxBJcSXQVTHxrpofsAchv23E3oEC3rZyiG9Hrxv3IxFkXr7zomNyOK9a0NN7dGeihK4a9iDS9Wm-Jzk9Dez6JFCJUdm4DRDqfiH_h_7OanRouR_xVlmN1wSgF7jMX5Zc_3ZVh6SD-VhQUC1m_dJWRubDOdbUwrD_nEtQ_JhNDpFPbr6y7cs1G7FgydyyNkbIaXKrgaOI_SXt7lMagYukMcTuX59gV_MAJlEwSiGV2KKcsssM9f4gUSDZH-3oFNpveqYxAOC3pdbkW-ERLZX_Z3vjMiORoWg/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Dr Mosaab Abdalla",
             "uri": "https://maps.google.com/maps/contrib/114771299533147342019"
           },
           "q": "Tipperary University Hospital, Western Road, Clonmel, Co. Tipperary"
         },
-        "duration": 1755,
+        "duration": 1768,
         "distance": 24569,
         "alts": [],
         "walk": null,
@@ -546,7 +546,7 @@
       "note": "Cashel (about 13 km) or Thurles (about 17 km) for pharmacies, banks and shops; Fethard (about 9 km) is smaller.",
       "category": "Towns and cities",
       "resolved": {
-        "at": "2026-11-18T14:10:37.362Z",
+        "at": "2026-12-14T13:54:17.194Z",
         "dest": {
           "name": "Main Street",
           "address": "Main St, Cashel, Co. Tipperary",
@@ -556,25 +556,25 @@
           "lat": 52.5164452,
           "lng": -7.8885329,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJRatok9zLXEgRkqWc1chYuaA/photos/AV-0GLcNDruvA1dRdx0dkmBiAJAEvNgKoeM0O83wbLr0_7nyto8EPMFCOhbs_ndwzml2lUjhPKbwry8yzH8mgOrxuLip7T3T2BQdepKI0YxoUcRCF6PsKSjVihFDEHsD_vCs6jdkQzzdMp-3TpEuI7ZApPgD4QJPMlpHUKBNbIEMbSvjV3H7soWOJZaflTpp1Ti8ZAeiJ0IsPX81n2UKAOGuRsSfwanl1V0DcrHh4ThW8ejONZ7B4aOFJjB3OINnIv8DIDnu390470THkvusZhKUMyFz9JCeQPyTSwCW1WcfX-NfsQLEbwIZMlS8G9rbVEN5OB-Tbj1Ddgr1Bio2A789xqW74F3Tq2iRJUp8nyiddR6DfMbdQKEn9oIPS3RLwdA3mxcx6lZPLZtr_0i3JJkV7D3YrytBTbU/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJRatok9zLXEgRkqWc1chYuaA/photos/AV-0GLfszSL3cv7k67LUQbGPRHfmS0Hf1dAO-uwX1wtLJek-QC4iLnM5YpR2aonQzKTLB55jW_l1SXZuU6rKYgg2hka5c1Qf3VtCAxhpnV0PRrockijq0uJi0JgeqVfOKxQIHafxHtJAPx1Q974tydW7qxM1mEBz4E22b3FIbhAUnj4k2JxPGIYxgGxFzsYP9t2JpH_-pdLNosHHcCs7gE9BQQzvdgNZjGez0GNf0URmsioqN4QosLooc5ZwR2n9vKYYN-QRTSb-hgflhQI-R1Fvbhkvu9T9ovWbRiWipomEnEHKQ9pN-hDAzPyFwEA98GqC6yZET6Gj9tL85CLUXDpGLeVCjG07P08XOzEGx4mtx7ybMMOzFT5zFVq7UbEHrt_oabNhTt7m868c1lkKMar9QsJD84qCCbU/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Cathal Harte",
             "uri": "https://maps.google.com/maps/contrib/112192589442889432595"
           },
           "q": "Main Street, Cashel, Co. Tipperary"
         },
-        "duration": 1305,
+        "duration": 1325,
         "distance": 17898,
         "alts": [
           {
             "name": "Liberty Square",
-            "duration": 1647,
+            "duration": 1649,
             "distance": 21417
           }
         ],
         "walk": null,
         "bike": {
-          "duration": 3453,
+          "duration": 3449,
           "distance": 17898
         }
       }
@@ -593,29 +593,29 @@
       "note": "Kilkenny is the nearest city, about 30 km east in a straight line; Waterford is the alternative.",
       "category": "Towns and cities",
       "resolved": {
-        "at": "2026-11-18T14:10:37.362Z",
+        "at": "2026-12-14T13:54:17.194Z",
         "dest": {
           "name": "Kilkenny Castle",
           "address": "The Parade, Dukesmeadows, Kilkenny, R95 YRK1",
           "uri": "https://maps.google.com/?cid=14479754400188434760&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.7,
-          "ratings": 15658,
+          "ratings": 15720,
           "lat": 52.6504632,
           "lng": -7.249297400000001,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJ8Rdbq58wXUgRSIkh8uhr8sg/photos/AV-0GLfWEEcKW6xvNQlL0aIKuaLW9p8C36w-fCMQ9y0QkHuWcr0qm0wL87EzepCmAn_NYCO9w7LSyE0GbgIN-O-L1ROC7TyYniuE3WzfPM0kYJYklf8Ynj1RzcBLDhREb1qtR7k_6ryLREaqGhMsRdLcqwzBCTskCt-s6aWRRUHXgnKLf2h71n5CPTuzF16NgDczqnjokIt3p4G8F1CCo8JbyZCaK-6m7L2zVA7xlcyQYf2y9T8eJIazENxZErx5kI3JNf19cj9bxUBId-wpc8kzyd5Mhy2M9ox7BswvmQWKRt6XE1jyep4jbFVV7XO-LGtT3hWPZpb9BZ1-XEav4ZZAzocPJ6T6iJNHWRsX849P41cOszw_hGfI6dXGKyGJGEtVLhcLgYlMgRx7DscavPN_H2jgItzP/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ8Rdbq58wXUgRSIkh8uhr8sg/photos/Af18TIowHVCJ864hi76ke_soKV4v81BV0Nym-A7xdIXNE5-lh3slEBfo52kwCO8qzdhDMYV6vckMwua2dC_SvJuo4R-RVaIgz-zC4TsZbbn_Qfnp6PX_1gI0Y080v_yKwD_T1lJSWaekWrAe0m8qv98cW8D9a_0QL66Q23J3REcmQtPYC4KXmldVMEs10ssgcvJGVsoBEWHkBzWE5kz_6GbKIJny433QITTJRVpHkTECbkOZNxmV09V3K_DwFN3jZSVUT_j8HYajW-b3AZRZkAMO4hvwbWHXP5xFmUS4bsJa_oxJjUTYy6x4w6QiGxzcAiWyDU0xu9Kz-62QNAG8siQENAEdcaEjL235unX0DwF9n84R1Mtx3DDLu3tUtCelH88h7GUBBkxA9_nEcGSLFUEmil9GZP3M/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "lahari anandur",
             "uri": "https://maps.google.com/maps/contrib/116823739187666761145"
           },
           "q": "Kilkenny Castle, Kilkenny"
         },
-        "duration": 2806,
+        "duration": 2840,
         "distance": 40034,
         "alts": [
           {
             "name": "Centra The Quay, Waterford",
-            "duration": 4091,
+            "duration": 4120,
             "distance": 64179
           }
         ],
@@ -637,7 +637,7 @@
       "note": "By car via the M8, or the train from Thurles to Heuston.",
       "category": "Towns and cities",
       "resolved": {
-        "at": "2026-11-18T14:10:37.362Z",
+        "at": "2026-12-14T13:54:17.194Z",
         "dest": {
           "name": "Saint Stephen's Green",
           "address": "St Stephen's Green, Dublin",
@@ -647,14 +647,14 @@
           "lat": 53.3369532,
           "lng": -6.259999,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJLaxzLpkOZ0gRglayQz8vRKA/photos/AV-0GLepBxX5-hZkA5tCzMQSymiztrU6loReNjTPlSPjP7khiRGuMl1gTE_ZM_4ZNX0G2FhZHWD4v2vc0zbn9JUBQAiQCYP3N95HRIm52Xei0SUPEoCcS4BQNZApG3n67S9Y47oMDck7hAUm679qPHlPFm5KRDs1MdYxIXc-5djnk1q44ezAZPElJgA9U85attYd33ic4Bf4fZ62q-kGqkREp1Hu3vK85-dpdXcEp47ymz5WBHthvXSIAL7-eYoIlbrCPspAFbWB52Ut-JRIJ3A6NuBvK-5BXwbO752xCNJD9Kf5xSv7N2yFbjXhWGMa3W_Qz0TIVfpSaCjiCA8RIP9FfTrvSaIXQBeK4w5ntfSqbmkTY9kUFTdU2jLyoTc-V38XZwhquuFgt9llypoaYYS5bCcukA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLaxzLpkOZ0gRglayQz8vRKA/photos/AV-0GLf8sJcKcF0cA5sq1HAMmaC5MFgr7z9pwgYLRjx0mEzwWNWiS_mjh1lGd70ja4XceE7pH3Z8o2SZSaGBJPFKbLqRrkqLyY7EAVokEpCkECauTaWaMh3cJydTVg8R8tUzUsN5rLI5Bdx1OpSw5ZT2C5gmueoj0VCg5WFPo6lCvhpzSpn51pt5tnpLeDa5eOxnyzChW2cKC_gXGS4-Vmwhn3ztEpviAzpRLMQ_Djz8I6b1guSREjRabo3Fojb-nQU1q54vTiR5Cd4H0r03NOs76y365iRPQuIsl1Rs8JnGxNe4Hw8wxrpO3ZvC1RT0e_4DXBrCnNZqdj2nsPT2B4zbS-csXtw7Y7TmKz3GzIlMw1CD2ZuEbFtP-rdutCFZXp07_PXQxPA_qL83SSdxKNOdl32wSA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "gary xing",
             "uri": "https://maps.google.com/maps/contrib/110591973447521297773"
           },
           "q": "St Stephen's Green, Dublin"
         },
-        "duration": 7085,
+        "duration": 7064,
         "distance": 159780,
         "alts": [],
         "walk": null,
@@ -675,24 +675,24 @@
       "note": "",
       "category": "Towns and cities",
       "resolved": {
-        "at": "2026-11-18T14:10:37.362Z",
+        "at": "2026-12-14T13:54:17.194Z",
         "dest": {
           "name": "The English Market",
           "address": "Grand Parade, Centre, Cork",
           "uri": "https://maps.google.com/?cid=10249934499091137280&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.6,
-          "ratings": 11804,
+          "ratings": 11856,
           "lat": 51.8976635,
           "lng": -8.4750684,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJt0TfOD2QREgRAENZ1R4VP44/photos/AV-0GLf0UcwiPBynRXhpZ0M0Hulq5pj3bRCH4Jj_77sn5BRAjO7qSSNWzLlU05M1hpj54OjdCLPkEkloiW_n3TUon6GQ5rxw57yj7HzPefuYJvWKK_BNccybo9iUbbCiadVubFpxbPZVkKzkbaA-2sNSSr3NcaWBU7Zu8rkMb_iJ5QG9BvpJ2FFYguc5EqwoT4DGGvcIzD5CXZFQIV_bx8dyEOPsed2i2kmNuznzI-MHnuyqsgId61I4qHGV1qYBFWqivqNjWOx0hKi2eQYIBjxblyzlYnw3WI31guTSRqGNQDXn2fxDBnAbc0PTcAi_L9mEvtJMO10Aa-FsYHpNTkCbwnj6cMvfThJ8lLVAK8vzWpMpv2nICBWNSYeJFJl9Hi00v_NSsMPxc6tDjVyv2oT8g0lOiNw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJt0TfOD2QREgRAENZ1R4VP44/photos/AV-0GLdqwxSAgbn-2BW_80aUS8RtSDMYcNxkDlJtfTWg6TTXC9VUFpWkANDRX27E7vJvu5EvZtPkX6W8QlvLe5sds5Fbpwi-WJkFR_Za3dAlSWhoYWApRbT6dHPYgr_QAjKItaxus3upMsE0NGBSCCoekl1Sweu2rxg47cxms_PX_-jkpA4wDeunX4yvUGsTfW92gH-9xt9VboQestlwjSjJjvIaiLaoUYP9cRGepKCKcXidTUlHEB5EcZzT3FVUXPQ1if4Fihd2CnZCtz--O4XbZnb6CF0pwF58Xf-vd-wxWrNrMYp0bbVI_jyPUMeFMEKgCczEdRXZrBzck4XyETSv2mgKFaRiK64-Xt9w427CULMVu8XrMqWGSN3pkdOcTVssoSpwR5vQ9ELjVXdo3QB0qNgRVTk/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Abdallah Abu Ghalyoun",
             "uri": "https://maps.google.com/maps/contrib/117427957812332051653"
           },
           "q": "English Market, Cork"
         },
-        "duration": 5027,
+        "duration": 5047,
         "distance": 116313,
         "alts": [],
         "walk": null,
@@ -713,7 +713,7 @@
       "note": "Cork–Dublin Heuston main line: at least 12 departures a day towards Heuston on the NTA timetable (Nov 2026), roughly 1 h 30 to Dublin.",
       "category": "Getting away",
       "resolved": {
-        "at": "2026-11-18T14:10:37.362Z",
+        "at": "2026-12-14T13:54:17.194Z",
         "dest": {
           "name": "Thurles Railway Station",
           "address": "Thurles Railway Station, Railway Rd, Garryvicleheen, Thurles, Co. Tipperary",
@@ -723,7 +723,7 @@
           "lat": 52.6765142,
           "lng": -7.8221292,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJ0V7I7OvEXEgRXMIdJX251ak/photos/AV-0GLeC4MzxDoZ0IFW4BpQjjMKUs1JgfRXkCIGJalwUqYAh66DB9EOXnOFWHDcW43svBxzgaSLZC6BGQSWQNAvchJe6VxXmJeRMCyrp-JNmjEOAVVRoojvkO858mUnEE-iGn0hHsw-VCNGdjFUXRJwz6y4XgSsxLZwQKGNjlu-qim36xZ5Ke127uPBlTTjydv3mZKqmoUZs3o7HorP-AAK1whRoMeZ_jIOD_dI9hYWYruoeC6JGaXQWCUK8nhDi9FTwJgx1rvRVJFKWj4hMrkIL55DZBPUUJYj82-QbSQHezAFgqAXotZhqstne6NsExbZv5ReRLDEVeApFTg1C4MRPiz1Bu1nzrJDVYMivJT_4i4WA0VnCA2teunHHwzOL3U9egX-ALIvi5iSrb_dVhj5Pzz9IVKM/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ0V7I7OvEXEgRXMIdJX251ak/photos/AV-0GLcV1UnE2DSM1JGdO0CrWfzUvZ3_PhDyTcYTlXNyi-wX0G84SRl_Ek6aw0cmJ9XUb5KhDLvp_yUxo8-sQC35ZAztt6VQ8KHNB6GphJaV3uzS1K7KGUplRnpFUd5abOGDaYwyUDyQ9IMl7FOz_oZZEM7HlSe0Oy3bKkrDqi4GqAi4fk501Dlag-dLHetlUP0J-9lr2qToORnx3QAVEVOnv2m6bYZX71lZuQcK92cWhLuFWnMEDTWpvkxWHhT_qighf9Ip3hhb3wqU2TWHneTIV-1vcjweEe0tYghA7v7CY2v7RCMYbxsV-rSojRd56CB6HaWRaVtcUaTcHoGYCUDTvWtWsFsHKPGVQBNx2nWvdIRhTKoP0la6MFI0z_cK2qrIn1uNl1BMHK5pfSe460IpZ4g7UN0/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Shauna Keating",
             "uri": "https://maps.google.com/maps/contrib/116550405575929034847"
@@ -751,24 +751,24 @@
       "note": "The trip you and your parents will make most.",
       "category": "Getting away",
       "resolved": {
-        "at": "2026-11-18T14:10:37.362Z",
+        "at": "2026-12-14T13:54:17.194Z",
         "dest": {
           "name": "Dublin Airport",
           "address": "Dublin",
           "uri": "https://maps.google.com/?cid=6129992510080414549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.1,
-          "ratings": 42728,
+          "ratings": 43449,
           "lat": 53.425632,
           "lng": -6.257375499999999,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJLxmTab4RZ0gRVfMlt7UbElU/photos/AV-0GLdMUeoyt9bIkZ9_0VU2QQgmKqmcedQ7geQdF9A8ZlaCWv-o0gU930ErBeBgnYoqdbGmT2kMzwNLOi9es19mkicHWaew1UyZhP4R39QcPKXFcu-hqe5matl5pVIjQ5MmtMdEiXq8gP1SUc5PnbeRJ7cp6XbWGIBR9c2uK_Mm611sWAkoxBLqlBF7doXq6P1cmcA5HJ2ZcGDLvIGwL8rVNeAuWIO9nML1xYGp4IG1biBvuKynnUOUFFji1-LmrsANyhCwMeOw40rU0G7FE4wadl1r1SRusmGiawrm5F8xzYUxiQereeh7Z8I3W308u98rGeRBzV6FRrdn_veJT0tLcGveu8mqjLsuvYAQ3XuAWulqMQoefUweoBfPLEGtKvQmgK9OluMEr0lHX3KFTKUjWjm3eNOY2kE/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLxmTab4RZ0gRVfMlt7UbElU/photos/AV-0GLcchedMEYiD3mZajNiMRoS8YD56jvyOUAuCDJIDeHPPFCHGGfcxDOAvh-YZXEi5B6i9GYCNiuR9sP6d0So3TNT0kxM4YfKlIaJuBziGWuQt06XLA1kHS8_DuQPUGsV36GTMGGfuBrDytqcvQ8QcKis621R4m2ivFkOpSxM1eNTU2IsWbLOiC3QQXEXY3gYEe-fQcXNdwG0RlfFxt-qPVpVO9LexZquFbjhmqU6U24hiosngOvwLi5xMOA_QufZUwDstOwZePEFWk_1hhTHrLAX9Cwaz891tjuqpZyWDTvb1D38yZqKoxwrjQx4XSzBaZnqPqOmDghSD4DTBWAIqlfMmTg9XZvLQTB0ko4OX6UriXtgg3Q3Xunucj_iroZM-chttG48hFedIH9Szj8U5zbLR6cabk_o/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Stephen Cassidy",
             "uri": "https://maps.google.com/maps/contrib/114013528308167523915"
           },
           "q": "Dublin Airport"
         },
-        "duration": 7264,
+        "duration": 7462,
         "distance": 171018,
         "alts": [],
         "walk": null,
