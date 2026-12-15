@@ -821,3 +821,13 @@ Append-only. One entry per daily sweep; see `SWEEP.md` for the procedure. Newest
 - Considered, not added: Turkstown, Piltown €360k (6740901 / MH 5044617; 236 m² semi-detached dormer by the N24, ground-floor study/bedroom, plot unstated — 2.5); Hill View, Mullavalley, Louth village €150k (6743232; vacant 3-bed on 0.34 ac — 2.0); Brookfield, Old Rd, Rush relisted as 6743136 at the same €685k (2.5, no change); 22 Taylor Hill Cres, Balbriggan (6743320 — 2.0); plus estate/apartment stock.
 - Lessons: none new.
 - Shortlist now 20 (combined score): grangehill-clara (4.33), alderfern-ferns (4.00), poppy-house-emo (4.00), jenkinstown-park-jenkinstown (3.75), slaney-vista-wexford (3.67), tombrack-ferns (3.50), laurel-close-wexford (3.50), bregorteen-barntown (3.50), ballygowan-kilmoganny (3.33), garryvadden-blackwater (3.33), killimy-emo (3.33), oak-tree-ferns (3.17), woodbrook-house-clane (3.17), shanavaur-mountrath (3.17), monagee-cashel (3.00), ballinkillen-bagenalstown (3.00), featherbed-lane-oilgate (3.00), field-view-lodge-castlebellingham (3.00), leavalley-leixlip (3.00), genista-cottage-ballyboughal (2.50, pinned)
+
+## 2026-12-15 sweep (scheduled Routine, 13:53 UTC)
+- Bar: 3.0 (Monagee, Ballinkillen, Featherbed Lane, Field View Lodge, Leavalley at 3.0; Genista pinned). Sources: core five Daft all-property pp1–2, houses pp1–2, sites p1 + MyHome recent pp1–2; Daft Kildare/Meath/Louth/Laois (≤€700k) + Wexford (≤€650k); MyHome Kildare/Meath/Louth/Wexford; north-Dublin towns; Wexford fringe; charm keyword searches. WebFetch only. Missed: none (about 16 429s, all fine on retry).
+- Human ratings: 83 (snapshot log/ratings/2026-12-15.json). No new or changed ratings.
+- Rechecked live + archived/unlisted/near misses: no price or status changes (Cappoge Lodge sale agreed, already archived; Rathmoley still withdrawn). Slaney Vista's MyHome listing updated 11 Dec: vendors want to close end of February.
+- Bake ages: all live trips within 25 days (Killimy, 20 Nov, due tomorrow).
+- Added: — . Archived: — .
+- Considered, not added: Dot's Seaview Cottage, Bannow €675k (MH 5045047; 201 m² 1920s homestead + 2025 extension, ground-floor en-suite master, 0.56 ac, sea view — but south Wexford outside every lane, over the Wexford cap, Wexford General ~30 min — 2.5); Dunbell Big, Maddockstown €345k (6725653 / MH 5044992; 118 m², ground-floor bedroom, ~1 ac near Kilkenny, but small and awkward upstairs — 2.0); Mount Bruis, Tipperary €275k (6733908 / MH 5045032; 115 m² bungalow, 1 bath, ED 35–40 min — 2.0); Culfore Cottages Lodge, Dundalk (MH 5041603 — 2.0); Sage Gardens, Rathangan (MH 5045001 — 2.0); Fair Green, Hacketstown (MH 5044936; 74 m² — 1.5); plus estate/apartment stock.
+- Lessons: none new.
+- Shortlist now 20 (unchanged).
