@@ -166,7 +166,7 @@
         "basis": "Mixed primary of about 205 pupils; a Whole-School Evaluation (published 2016) and a curriculum evaluation are listed on gov.ie, but its report pages return 403, so neither could be read."
       },
       "resolved": {
-        "at": "2026-11-20T14:10:38.079Z",
+        "at": "2026-12-16T13:54:14.113Z",
         "dest": {
           "name": "Emo National School",
           "address": "Emo, Portlaoise, Co. Laois",
@@ -180,12 +180,12 @@
           "credit": null,
           "q": "Emo Mixed National School, Emo, Co. Laois"
         },
-        "duration": 150,
+        "duration": 154,
         "distance": 1806,
         "alts": [
           {
             "name": "Emo National School",
-            "duration": 150,
+            "duration": 154,
             "distance": 1806
           }
         ],
@@ -226,7 +226,7 @@
         "basis": "68% of 118 boys went to third level in the 2017 Laois feeder tables (8th of 9 in Laois) and 71% in an older Irish Independent survey; no recent figure found."
       },
       "resolved": {
-        "at": "2026-11-20T14:10:38.079Z",
+        "at": "2026-12-16T13:54:14.113Z",
         "dest": {
           "name": "St. Mary's CBS",
           "address": "Borris Rd, Borris Great, Portlaoise, Co. Laois",
@@ -240,7 +240,7 @@
           "credit": null,
           "q": "St Mary's CBS, Portlaoise, Co. Laois"
         },
-        "duration": 658,
+        "duration": 676,
         "distance": 9224,
         "alts": [],
         "walk": null,
@@ -267,7 +267,7 @@
         "basis": "76% of 143 went to third level in the 2017 Laois tables and 81% in an older Irish Independent survey; mixed and large, with no recent figure found."
       },
       "resolved": {
-        "at": "2026-11-20T14:10:38.079Z",
+        "at": "2026-12-16T13:54:14.113Z",
         "dest": {
           "name": "Coláiste Íosagáin / basketball court",
           "address": "Kilmalogue, Portarlington, Co. Offaly, R32 HV25",
@@ -277,14 +277,14 @@
           "lat": 53.161458599999996,
           "lng": -7.205455899999999,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJR3rpQm91XUgRrGUYBb1lG6E/photos/AV-0GLdriDm-HSVKgbrp9COT5GxZiQbsTPIgKggH5hLWy8mm62NlXdTnhVxvf55ppsqShskXKoM3awkQ8mMmPkHJFwm_endx92_iCIWiFhOn7faXEYO8Oev8i5t7PISas8B9BgVAqggFRtmcl7G9b8_ku38jozxcyIrIwI-MpHytNn9xmzT_DwTqJE90wkjfXoRHFhScuP3_EAAUb1yzZb8rm0ErH2dgwc4supMMIfsLc7-IYmbc6zBAPOcOwj1BT455L9R5Eu-Ijyu7ZrDlckI49YSy2-jC7kvkzVjJBz64Hfc5BUfKJ_qHucNwJVBZrSVKCF22UN__3eulZrUCMQQYyPxtb36AgpCi2vm_B2a8TL8ryAI1vXVQeQ_mLxkdghflLqJ2qauU_ZhIo2gdDnGkvZLaUlU/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJR3rpQm91XUgRrGUYBb1lG6E/photos/Af18TIrJq_F4Mqm-TW-nVYYG1hJpylZD7dynZgLEnkh9jdcLEJLo7ePZIbJ7kwkbYEeDUiQLkiPXlX28Of5mJ2eX-UBEhhpKj5Ut6Xnt6hq3OCtoedCt3ArQ0bvP9xoK5XOrK1q_0lgU14IELX7fNDns_Tj_6503jBhqqoAZ9hOjAc982_mNKetJRA8XyqgV8DHXRNgSL4U6M3skBrgDasSS6xi_JU_mqgNxeqnLh3m3ZOOshnI-uZlDWS5IC4lWxAqWwUoSzMkKNdVJNMp5a7yTE2qltPb4sAnm1K982tIS98McT_T9pUuFOsRplFQghbUQQpgsMLwWLEOuVVeIq_v8-VLEKoxob5jArSSY2pEY_bxIV1dLVX6eemAdcSAYJuoUrydak6HRAqQg1Eig8_p43Ewn13A/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Oliver Murray",
             "uri": "https://maps.google.com/maps/contrib/112753830060456234947"
           },
           "q": "Coláiste Íosagáin, Portarlington, Co. Laois"
         },
-        "duration": 675,
+        "duration": 693,
         "distance": 9243,
         "alts": [],
         "walk": null,
@@ -309,44 +309,44 @@
       "note": "No shop was found in Emo village; the Spar at Kilminchy on Portlaoise's east edge (about 6.5 km) or the forecourt at the Gandon Inn on the R445 (about 2.6 km, shop unconfirmed) are the nearest. The page keeps the fastest.",
       "category": "Groceries",
       "resolved": {
-        "at": "2026-11-20T14:10:38.079Z",
+        "at": "2026-12-16T13:54:14.113Z",
         "dest": {
-          "name": "The Gandon Inn Hotel",
+          "name": "The Gandon Inn Service Station",
           "address": "Exit 15 M7, Cappakeel, Emo, Co. Laois, R32 A256",
-          "uri": "https://maps.google.com/?cid=12705117881741698286&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
-          "rating": 4.3,
-          "ratings": 642,
-          "lat": 53.0920527,
-          "lng": -7.179487299999999,
+          "uri": "https://maps.google.com/?cid=3226786520237079966&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.4,
+          "ratings": 111,
+          "lat": 53.092199799999996,
+          "lng": -7.179394599999999,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJ196kmAl1XUgR7mStGmalUbA/photos/AV-0GLcX6Wb5bwOo6Y_D-_FZWVm8eITH6QX2uS9nBy1RYoOQcSB6tg1N0xduvZFR76ZEzYhpkLRA2_8Ob8hCKQuEWlNTZqtZlE2kbpzpnWr3woifVhiUQhtMUPaI3s6R_JdtfOki7wTnHWlvwLBwjxSUtfRjlZ_b-B8FgVDnLJYOjJJL4RPQzsVxiI5DRBsilyTQAVQPfNtVywihTb2NhiRX3d4edsn3FS8G5zsDkoG_ytfoadnb1CTHR9PiBOoovUpiOccz7F1_hwG2HxqCHQcDo54pi6RBEvJMhOy9oi4XrOqrn2wQ94NxhBkwo_DQcds5bWN6-Jc92lzEPyS8vwvYQeiGanLSwPWG16m0bCgHX7iclJuKcLnlLeHoCYPD5vgKhF_QIwq70ks9jsRXatNJ4DEC3mQ/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJzc9lToN0XUgRnv2_cD7Zxyw/photos/Af18TIoEDkwe9sZ1p9TdXCdlg3Ds3wUNgsCPlV4rNMk_P1NX2HrJC1w6B2nvKrnNOMAWeEJg5qPZnXXy86YL51A8pyG9uKYSumR1SCa58YZrljPeKDl0Wf63AOh2NhUGhOO7fGYpx_yyMzoqJqOGwiUCReah48vt7IUj9EuCdlXCKBnyD2m_GUOyAuIyHJrL77Z4cHg5OYcTJTfFI_aIuaiCjAG6WSeEn-KOqEC9yeNmR_zaO7uW8zFUFEtJrXoIJfoLA41w4qhP4o0TSPAA2GqxUq3rXcS2vyq9IqchiZyBxneIXzPK6wmW-aHGV1KaVOBtzdAZdAco_YvF54xDN1kpOERVI1wBcE4ZnOYFURoyvKW99TkZx4mPciEdt-1iDa5hudcyL8qMLxwI4qXBMIHehiDfliybXTE/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
-            "name": "The Gandon Inn Hotel",
-            "uri": "https://maps.google.com/maps/contrib/103457055431503481724"
+            "name": "The Gandon Inn Service Station",
+            "uri": "https://maps.google.com/maps/contrib/102029899784243038372"
           },
           "q": "Gandon Inn, Emo, Co. Laois"
         },
-        "duration": 312,
-        "distance": 3379,
+        "duration": 333,
+        "distance": 3799,
         "alts": [
+          {
+            "name": "Ballybrittas Service Station",
+            "duration": 469,
+            "distance": 6918
+          },
           {
             "name": "Clelands Spar Kilminchy",
             "duration": 497,
             "distance": 7675
-          },
-          {
-            "name": "Ballybrittas Service Station",
-            "duration": 530,
-            "distance": 7973
           }
         ],
         "walk": {
-          "duration": 2730,
-          "distance": 3379
+          "duration": 2771,
+          "distance": 3430
         },
         "bike": {
-          "duration": 777,
-          "distance": 3379
+          "duration": 807,
+          "distance": 3562
         }
       },
       "active": {
@@ -375,34 +375,34 @@
       "note": "Portlaoise (about 8.5 km) has Tesco, Dunnes, SuperValu, Lidl and Aldi; SuperValu Mountmellick is about 7 km.",
       "category": "Groceries",
       "resolved": {
-        "at": "2026-11-20T14:10:38.079Z",
+        "at": "2026-12-16T13:54:14.113Z",
         "dest": {
           "name": "McConville's SuperValu Mountmellick",
           "address": "Connolly St, Ballycullenbeg, Mountmellick, Co. Laois, R32 WY43",
           "uri": "https://maps.google.com/?cid=14068292525953968599&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.3,
-          "ratings": 350,
+          "ratings": 354,
           "lat": 53.1136055,
           "lng": -7.3198134999999995,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJbTaPzsgLXUgR1-nE7YOdPMM/photos/AV-0GLd4-1H8kVdH5apsXIM08cjMoGvfnvrEzes-mG_vimshFGQ4ZPJ8OwRKYADFU1bc839BdlLwuuOjRbKHkjFu5bqP4o-4aH6xIcxzG1q1VxG9HiM-BzT0LYt3v0RMhYRF-LQ4I_cl917TsCfI5Et7OdYN2vWezPA7AnHibfMo9X3aCsuXNVA9Pk-O1cWmwYPDmsUf8XLedAGwCexCySzx8Fk9JvqhsJU1noJLzmYfJ6sPUDDqmHQ3XRfA83IIdU8yKpRZ9DkbBLlsQSc3TvejY6k71geWp4NkKrvc6vC3ezXMEV2SSXq00wEiY4Ei5uIwqKHLocBlab_q26_sGz8wtYNbQLt4ZOHuoadu5V_951dfcxZs3DbLiuWl2KXu-V4E6pVlSHdLbQqFcU2sNYFujE4Eisw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJbTaPzsgLXUgR1-nE7YOdPMM/photos/Af18TIpNeH3KvCRCp31sODTXiaKaJc252o11TMxZynPKs2rrZrON1mHnRO4rS9_pejsWFCW_z2E0i0q0JcmMjYlA_JSeX8Mo-O5fk0DAtrU84bQoWxTFb_owGCarnbfW--lJDoRjJfqbPVSbnzsNdg7J8LBcHaBULk2-5gTSpSLvQg11UTUNptk7txzS8_PaC6ZkX-1AWZhfD-Q_cMTpgkxoOEy_DR0c3Nt3x41tuMoWopsY9r-Nr-Yxn4nQ3u6q4zJGYJlorgI_yzygWW52otlAQjPsUUsepNji2BEobeCmS0ny2QiPauYluEJn0To1RIUciAn5kQdcjp72mSuNeoTsC8px_E48278VqW41jNoAXWxdfbpXwiQTMR5P6Zzn0zmXcDlnYGga2xg_BlLcogucy3qSJxw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Mark Sutcliffe",
             "uri": "https://maps.google.com/maps/contrib/102829520309057456207"
           },
           "q": "SuperValu, Mountmellick, Co. Laois"
         },
-        "duration": 623,
+        "duration": 630,
         "distance": 8867,
         "alts": [
           {
             "name": "Dunnes Stores Kyle Centre",
-            "duration": 861,
+            "duration": 845,
             "distance": 11081
           },
           {
             "name": "Tesco Superstore",
-            "duration": 943,
+            "duration": 959,
             "distance": 14816
           }
         ],
@@ -428,7 +428,7 @@
       "note": "Batoni's (Italian) was Best Restaurant in Laois at the 2022 Leinster awards; Treacy's at Alley Cross is about 3 km. Check both are still open.",
       "category": "Eating out",
       "resolved": {
-        "at": "2026-11-20T14:10:38.079Z",
+        "at": "2026-12-16T13:54:14.113Z",
         "dest": {
           "name": "Batonis",
           "address": "The Gatelodge, Morett, Emo, Co. Laois",
@@ -438,7 +438,7 @@
           "lat": 53.09653300000001,
           "lng": -7.2088354,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJd2ZOUKV0XUgR9fDfeTjV0nE/photos/AV-0GLc-8dK04fx5cnRmFcWW3Apo28BVIl-U-slKp-rB17CGab_ysshPQpySmFCu2UvzScfVnXYtAvKOtgSIsgv_fWpAT6GTrT3Gh3TVZdzKdG_WgpJGOY8mDQpbCGRWfEuQeY22eTzDokle7LoIUbPJBB4rXxYHdvx6oa-e1wIBtlZV3cKchR3qZXV_sxWDvkv8Z1F5l5HAx9-8hZ_IEZa0Si0TEouFgj3l9XUmUIBE_D4f9arZzQqRrakuAWLm9tidzzgw3WkH6ozbobmfSyIcVqXYNd33Oer1gPSMP1o834IMCG7hqiL73G22lYYi_j-Zsghm7MjJlBZHjDtJH6RHubeg4Wq9p7nbsgBXIIeTNGrXSVceovmM1hV0TYiRx-VJ_F-Nd8uuu5iMfEsQ6oCNBbfQUjyH/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJd2ZOUKV0XUgR9fDfeTjV0nE/photos/Af18TIqaDqVka_hQzOYsmmWktFSBxxNbvZgUhsaG8P4sVHiNO0SUCmYAE9zfCKu5KaUBQFU8y5c5-so68neEGB-CcFhu-w64z5tN0ESBnoF3BSl76sz9jJJSFcWNQIzGMFG5nhpoq3gX7_IdBLx-B--zlU0ZvKiOyxUw9-wVYFSMpWhjED6X7pLbnWpE8a9P7ruAzY-TP8NbtgmtgTJ7kKl2BZ0Rs7UW7nHa9TF0H-RwxQ3HkmcgQz0tORWS_9PAF35W9t3pS2SHU8INsOpWGC-JM00KcUrAL0eu144xjpfQ1biVpmbYF4PwbG3HsgCpQn8QjLGtxL_Mir5mc_Ne_NS3lGcaH9LeIOUuP3PWy1GbMnWvOWXGovopc4k4v5sX1JBZYM_nbIg5VCMyk7HijCuIDFjmPybl/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Michael Traies-Martin",
             "uri": "https://maps.google.com/maps/contrib/107792097676424580233"
@@ -450,12 +450,12 @@
         "alts": [
           {
             "name": "Treacy's Pub and Restaurant",
-            "duration": 263,
+            "duration": 265,
             "distance": 3546
           },
           {
             "name": "Sol Oriens @ The Thatch Pub",
-            "duration": 701,
+            "duration": 687,
             "distance": 9984
           }
         ],
@@ -492,29 +492,29 @@
       "note": "24-hour ED for adults and children, about 7.4 km straight-line; a €16m adult and paediatric ED extension opened in 2026. Tullamore is the next all-ages ED.",
       "category": "Health",
       "resolved": {
-        "at": "2026-11-20T14:10:38.079Z",
+        "at": "2026-12-16T13:54:14.113Z",
         "dest": {
           "name": "Midland Regional Hospital Portlaoise",
           "address": "Block Rd, Kilminchy, Portlaoise, Co. Laois",
           "uri": "https://maps.google.com/?cid=7142762024074450881&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 3.7,
-          "ratings": 198,
+          "ratings": 201,
           "lat": 53.038208399999995,
           "lng": -7.2760839,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJDzP436wNXUgRwZcbiDcwIGM/photos/AV-0GLeV4MCEmXjV3UnI_a-YGBvRKK37gz_jH9VO1fCHOoyUmo4h5gA93vGO1Fr1jDvhjxf3_Nux-T3udKKGw57dVTIIBm8fTuBfbtjQVxslXmkFeNzjjaaSbwRV8Qc5G_B8GoqMDRCIagyLoguTAtO_oa-W_tL_C3ZhtcZDrlV92ZqxAQIago0Mp8pzFoFbC71QreofD_XjvXrTV0DVkS4wDGG0L1olC5FmsuLb7yfH3nPGhAAtyTWXl9EBz7SC__peafRnZF1MtnTGDqDLi7z5uvsTph_IxaZ925N65cszSkWxYNyGKL_QU_xZeGWj8Okb6VV9NwybgiNrxNm3__t3t2xATHzuSqGEGFgJiGwykmQBWYVxWuz7ZpgINTSQeuy1L_ERFEN95WXPC9tO5Dfx0oM-06ZWmvC5DYkqGCABHyKEYA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJDzP436wNXUgRwZcbiDcwIGM/photos/Af18TIo7UZY8rWBM9vIfgof7c42L8uYrWaZVbPniEyZg59vrqkT_KLGu4QKZoPBAWVw0siM9ZA3mE8-f7yQAZpw6qkIOB_2ClQ1k_hRHNQsU_-urGXntCKyTV5knTaygNy4-2k75Th_zlJrJkSQWdWBUqM17OjjVoz2jfuKu0fvS7tsJ7i--08WmRyusw0MAMl7g0GjZyoC-EwktgQl9sJHl7VW4hOiXIzRY0Ke_hffiK8oPaTSAw-T6cC7Qriyr19TGwnFVKBcIRH6ZYeivB55Z-PoLyzbceovi8apwV-ZcHbdmMsb4Jqjtx8uMz2lxlyMHkFEIA2vIwcwSWX5ERxtFXSSOP9yDf44-qfNdgUuuIP-v5SicQ3hK0CGuHWTalHTNcCT5hgoB9IVppGYbesxmWFREfzIWNasIo2bAWGRXSjFctA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Nilesh Mishra",
             "uri": "https://maps.google.com/maps/contrib/116976963245334691980"
           },
           "q": "Midland Regional Hospital Portlaoise, Dublin Road, Portlaoise"
         },
-        "duration": 649,
-        "distance": 8843,
+        "duration": 670,
+        "distance": 8847,
         "alts": [],
         "walk": null,
         "bike": {
-          "duration": 1609,
+          "duration": 1604,
           "distance": 8397
         }
       }
@@ -532,7 +532,7 @@
       "note": "The county town, about 8.7 km: GPs, pharmacies, supermarkets, the hospital and schools. Portarlington (about 6 km) is the smaller alternative.",
       "category": "Towns and cities",
       "resolved": {
-        "at": "2026-11-20T14:10:38.079Z",
+        "at": "2026-12-16T13:54:14.113Z",
         "dest": {
           "name": "Main Street",
           "address": "Main St, Maryborough, Portlaoise, Co. Laois",
@@ -542,19 +542,19 @@
           "lat": 53.0341354,
           "lng": -7.2986645,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJaV5pkMsNXUgReT17irLYHYM/photos/AV-0GLdpmQntzHB31fS-SbtqlDWE_FfdCiubYcs2ElD9A2wgJ6wAlKDIPZKfWEMkZnFdZ6YI5B-oGrdqr58ZQ0EaI7GPC0qpnLEcIShYCPJzaF-EqZRXt6A7DBRudL6C64i_aoHgNkNxnz73PJhxkWSD1LcUVsPVj6YvIRLk_WNRChA4kqpDsNaeNYNpnHmjHEu7eQQNTnbw3d2O8PettzC2kwXgJVYkFWEFbZv--hL9tfKAUieK2D35fvUFq7EyB3rmbtBmUdjRRrVZZSkN32pBFZAdSRXlUFMwvUM1gjIC773nyCG02NiAfZhVFg2HAERQOJvHy6f2-Odz-kwk2GgC67xBtCTxeo7-GnTmm1kVHNAqXpunN1Aoqe1ilWiD59B4NAfbrtfJZZWWIASuEGxM_Yv0XA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJaV5pkMsNXUgReT17irLYHYM/photos/Af18TIqFlVFlAbpEGWZvHlQ_4BoEGXMBsi-ATZB4-Zgsq6Weeiyn53XR1Jw1OZZCvGy3kfvmWNhdAcjJ2ua-mGuiqzrZEVd1Vm201S_352RpxqcDLHUA7h5dTQ057ySuWSjp4yzJ90HxHBZFUEnQ57OgtcPdX7LPZGaQgrBtmrpgwjXDvP-qAl7_CnqR4a34QO2JC7bpSSNDnL2km7u6LyDvveU3f3sGZo9KpwLmNnUvOTN0pLWkyp1mTYCja1cFmyf6u9ubPpU6lv4ESDZXyWouivERI3K25FSDtrcr1eQEBPsES5iV7IST1h0_7HAELsiIVbzT_TteORNsw05ksN4-AL6oWoDHSZ5jfmNbnTFrh4_B8LbQtiAAMuXzUg_Z5XcO9HF5t2mS3p381WLRGuraXez0qw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Elaine G",
             "uri": "https://maps.google.com/maps/contrib/104047547220591483181"
           },
           "q": "Main Street, Portlaoise, Co. Laois"
         },
-        "duration": 1026,
+        "duration": 1029,
         "distance": 11578,
         "alts": [],
         "walk": null,
         "bike": {
-          "duration": 2002,
+          "duration": 1998,
           "distance": 10428
         }
       }
@@ -572,25 +572,25 @@
       "note": "The nearest city outside Dublin, via the M7 and M9 or the N77.",
       "category": "Towns and cities",
       "resolved": {
-        "at": "2026-11-20T14:10:38.079Z",
+        "at": "2026-12-16T13:54:14.113Z",
         "dest": {
           "name": "Kilkenny Castle",
           "address": "The Parade, Dukesmeadows, Kilkenny, R95 YRK1",
           "uri": "https://maps.google.com/?cid=14479754400188434760&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.7,
-          "ratings": 15659,
+          "ratings": 15723,
           "lat": 52.6504632,
           "lng": -7.249297400000001,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJ8Rdbq58wXUgRSIkh8uhr8sg/photos/AV-0GLe1yinSWqLWH6l0yMQoHiDfTnsBmEcW7W-wROf3N133cyBOZ2fjLpKgBY8-lA7bZJn6Aqzmvb4yr9Y4F-soCAgw7rxHLpCb6Kietf5uAGVY9MX4yzO88dnDs2ECK5Ec2GJ_MPsRe0Q-KAT8LiwD8itZim1fUXIEnK-Lxfx2JW9oFpHBMCpAShYEbY5DqEcxMYxARkvZh0o6CHYPwE9JVqlKKW4GOQo_Gn8yIWSNK2sFFg9SrUiwcC3B_R1MU7HAMoRhojpVKfrA9yiXlnP8fe8k-dTl6T-nLXyXeVnlUYyvsgHuDIjxQN63WtBspkQBXJ4i1MZE0rujPYQ5abWdXhipIbkUfpNEzEHCW2lg3s52zSYTcRKUbY8y7jH1p-cgcPmGHJhpL3vS2bjclEsylLP8LVhI/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ8Rdbq58wXUgRSIkh8uhr8sg/photos/Af18TIqACDW4Tnotaj6WhZneXloTP99auQq6stBeovf3M0YUTaARqujC3sxyhT73ixHPC9h1tB-Nvvtwiwq8JEf2oP5r5stfPLdHY_i6gxglck-PYUftemU_25QGD0nswanJdG50Ra1EE4zdKIDrqPdXjMkac-hUdxntv8aXF966z_-vnhyewy_4xm_6nDEPBCnKrm0Zgay5jgw_aTqIVO9rWnqUUR0LBHlX_a1MCPJLwknmNxP8fYERam22q12r47VCNVo4sGBJsQ97J07OlZCGY_f9TouI6byacKQrejez-Ak1spAE7oobXaZ4AWPofP66-h7b-JuXhVFiM14HrfsDPXqApElxqKH0iXKhSEsTRCPXNxa1rJqhOOhiqOHiMk7hAbFaMMrwIkPsZMEKuyZqXldQA5eJ/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "lahari anandur",
             "uri": "https://maps.google.com/maps/contrib/116823739187666761145"
           },
           "q": "Kilkenny Castle, Kilkenny"
         },
-        "duration": 3669,
-        "distance": 62859,
+        "duration": 3696,
+        "distance": 62854,
         "alts": [],
         "walk": null,
         "bike": null
@@ -610,7 +610,7 @@
       "category": "Towns and cities",
       "day": "saturday",
       "resolved": {
-        "at": "2026-11-20T14:10:38.079Z",
+        "at": "2026-12-16T13:54:14.113Z",
         "dest": {
           "name": "Saint Stephen's Green",
           "address": "St Stephen's Green, Dublin",
@@ -620,14 +620,14 @@
           "lat": 53.3369532,
           "lng": -6.259999,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJLaxzLpkOZ0gRglayQz8vRKA/photos/AV-0GLe4eG-hgxd68vxJMllz9hb_PIlPJ3iUVgoG5_5ZOqZoXoeuWOeTvNjvASEagMJy0gDYBUzxCtXjEb02qY5Zijfj5pV1mhnbiilSbe9ztmFTW8Q8ruCFN1s153ssOfOo05wlfUyog4eaEp-a9nAZbq-3EgfDJU1wnUIZA9NR3k-tHrT-ezXx5o-7XmPLeyYtJA0qWmfuDldQNVUsaAtPrT_VU_2DIEGGTGAB4mKOztk1WKDWy2NzY4BvONCTDssIkw1cVR0E2-buPxgWsLtRoZ6RD7vswASHixCRlxKZyLnnT8EJ9WmM-OhEJ8F9prxOxrmPSqdqm8oG4fhVLSb0kmiGdDbD6RcHVJ5G3-vjjScdyeJQHBOtKNVpwpqL6XfdTDAb3NnwFDoc07zEYuy2SGItiw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLaxzLpkOZ0gRglayQz8vRKA/photos/Af18TIoJADcYGMf2sFU9udqKTDcDnWGGMm5bcDdxYzUM0PRdYCQD44hktLHyvQCTNBa_otqCvi9t1lxcf_x9niojHuBQaQ4BvTF-k5T0kXOgl60LnqOiXktrpgu83IKL_APrADVGgOuVvfi0cqqgqMrA57nsyqPzpnyetDWHseGGgC8kHbJCrz2DkNZ7XG-47FEKHPcNgPR6OS4cjZG0qWdIggv1w9V-tF8oai7bCsKLhvxTrEARs3D-8iGNegm9VlPkddSrzqgJr0PxIdTDrTBIIeSNWGOm0yWae4ToRSqWibImoJQGRAR2cPYJmON2_SBFWMoym140hOO5U5X6LB7EpzBOHVFzcHe-8Yb4oqKCjNLyxXCgRpw91yXKST7D0heCFgi8DlFAxyc58KpDbooiOdz1Gw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "gary xing",
             "uri": "https://maps.google.com/maps/contrib/110591973447521297773"
           },
           "q": "St Stephen's Green, Dublin"
         },
-        "duration": 3891,
+        "duration": 3926,
         "distance": 76374,
         "alts": [],
         "walk": null,
@@ -648,25 +648,25 @@
       "category": "Towns and cities",
       "day": "saturday",
       "resolved": {
-        "at": "2026-11-20T14:10:38.079Z",
+        "at": "2026-12-16T13:54:14.113Z",
         "dest": {
           "name": "The English Market",
           "address": "Grand Parade, Centre, Cork",
           "uri": "https://maps.google.com/?cid=10249934499091137280&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.6,
-          "ratings": 11809,
+          "ratings": 11859,
           "lat": 51.8976635,
           "lng": -8.4750684,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJt0TfOD2QREgRAENZ1R4VP44/photos/AV-0GLctrZA-XnlEV1Lq8rYQN792leQaROtYx1dNtTOe7VXnOd3cnBynxz6kCNOnnYsr3lbZol0E6WOR84-BwpYhSuD56BrMVPCfrw4kJxJzxIIgUTcDrxnu9FP7BUMnuDgGH9eGxazjzsZZ849I-boI_OsUDLeMmwb2wdiujgDKKzndxOCGHYx-IILPBON_KWo6UfFCFMroRR_7MpPSLONXS9phCdH-5Pe2Ly_GGTFLX-NCcJiH2Lv1ZGzxdrN7TFRAFpYyXG9vbwzLdePjzakFa5UYDefIl4kkylfRHOdXrdJIAvBnaNS-UQOpLDgqxv87iAe7cfrNbH2MMH3_TUX5cRvbK-UrzWkpSwUklJTa2i0uPqM9zHv3BW8umQpp7xzoWG8NrSCq21Et53eYFvVfUTEKZtw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJt0TfOD2QREgRAENZ1R4VP44/photos/Af18TIqQy52_cYNZb7_ReNL2p6heoD8LsG8p3KOjyxH-jue-11iQSx2uA0FSUlBcyXQvPHezRj1hlf8e_0MPcScdiEZulJ9X_hR3PBVgUN4bMI4o8Vil0y9vF9pjzBeEl-J5zCzIBEY2gj3QsBX3Bst6ry7kugri9zHk211BAmeWH4y0aoD5RqfBDsrfsKZx42brxv5BKPiX3ZOwNVktX1RGZKNx40_iOxSTukouPjaeTDb-Jdk0nsSyFvSFedM4ITVxcbDJ48xaxJWuW66ILxCBch2Qz-TKNdmth3GF9WsGKCNEw3XeKxC41_KyrmUOrD3ef09ZSN4g6RGh3q0YnZvW4ZMiMYQ-6R4q3naKdViYXwyWn6ynO3yultmah1dKMqB2OifJ69BXJivvLPKHDVK9q4FiWws/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Abdallah Abu Ghalyoun",
             "uri": "https://maps.google.com/maps/contrib/117427957812332051653"
           },
           "q": "English Market, Cork"
         },
-        "duration": 6773,
-        "distance": 185086,
+        "duration": 6717,
+        "distance": 181370,
         "alts": [],
         "walk": null,
         "bike": null
@@ -687,39 +687,39 @@
       "category": "Getting away",
       "day": "weekday",
       "resolved": {
-        "at": "2026-11-20T14:10:38.079Z",
+        "at": "2026-12-16T13:54:14.113Z",
         "dest": {
           "name": "Portarlington",
           "address": "Station Rd, Cooltederry, Portarlington, Co. Laois",
           "uri": "https://maps.google.com/?cid=1512694160065864291&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.3,
-          "ratings": 84,
+          "ratings": 88,
           "lat": 53.1461366,
           "lng": -7.180933699999999,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJl5Ne3Ql1XUgRY6KI8FIr_hQ/photos/AV-0GLc2KB9Xk0s9GCQbTFQjZzoAXm5evHd3C2yG1EHJOS6N6Uv5P3d5-AL2yvGo0xIBO7992RAej88u6nHB3YDDiU35wmP3cFWKV1zFrRn_thHFqxOkQ4c_by1Ud6Ts5IViGZBJb64mRUB0acnP94lqnN_OfYCizNSILWGbycHjVG4xkDDyHExTH8_xQCmP1kHdMu3GGN6iXCJhiRd3_gZiCPuYnBestIG_4sx_5561uLvauMZhyyh-wJ46yCNGotumu2wWvWYCLao8Jiehgt8yNMEzP9EjNhx9oIkt7M33cX8u4Oo-hn6jU1hFZbOmYwi-msjugUi_7EthkLAoRFyUv1Lm8C7CzurcoJDIw5vmYPuEWpqa6IflTR5ch_LNRvNXqTa0oJistHXZ2SmrMQ98YRUAMg/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJl5Ne3Ql1XUgRY6KI8FIr_hQ/photos/Af18TIr0gJatmTtu-bKwQKZY0fzH2VTRracgbt_vf06YNhNi5mQto2El3IVgDa3J6EFsE7RPgdUs3Jznlzw42E6Gbe3t_WqVwnR5W1BAirRp_xrQc0LzQRvG7pbV71gHQsewL7g4vU7jHjX9soogt4uStNKV4zp0je0YRW-_mH25OHROPUX-pMzGRCrKeLtY1kbuMDqU8ujqkAfYX3LbhbztoFwfnmQwwef3zi-QhX-X1srC-ihOJJ2SFWokLQLKMy-ZWpgomQeaCfX2lAKT6o7jX5MlmF0Jr_aDutFXtyTeSVn7LDD7GZVS5wjmkSAg3gtZD43zmzIwJxcaIn4wn7Gc2cFYEBBgm2eBRzrug6jwOq2EqoLCXbyzg-bU6lJMBwa3fY1ClS2_1P5JNTA6LqlrN4RczA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Elaine Rowe",
             "uri": "https://maps.google.com/maps/contrib/115324669177008505631"
           },
           "q": "Portarlington railway station, Co. Laois"
         },
-        "duration": 515,
-        "distance": 7797,
+        "duration": 521,
+        "distance": 7821,
         "alts": [
           {
             "name": "Portlaoise Train Station",
-            "duration": 837,
+            "duration": 850,
             "distance": 11663
           }
         ],
         "walk": {
-          "duration": 6072,
-          "distance": 7561
+          "duration": 6095,
+          "distance": 7585
         },
         "bike": {
-          "duration": 1528,
-          "distance": 8085
+          "duration": 1531,
+          "distance": 8109
         }
       },
       "active": {
@@ -747,24 +747,24 @@
       "category": "Getting away",
       "day": "friday",
       "resolved": {
-        "at": "2026-11-20T14:10:38.079Z",
+        "at": "2026-12-16T13:54:14.113Z",
         "dest": {
           "name": "Dublin Airport",
           "address": "Dublin",
           "uri": "https://maps.google.com/?cid=6129992510080414549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.1,
-          "ratings": 42785,
+          "ratings": 43503,
           "lat": 53.425632,
           "lng": -6.257375499999999,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJLxmTab4RZ0gRVfMlt7UbElU/photos/AV-0GLdvaY0Vxv2CVgv-6q0YkuGzB2OzlQ8feox-tHoDu888stF5NtlCT5rNlZY3EDrfB5XBJTVePdtoZh1-GCekgfe0_6uGnOJIOnm5aKjracBpYQmhLQJSQ_UUzmY5rPb6p0AG1h3_utPOjZ4dmEo3CUxz6Wu35dRHGV2455HOVKvDiV6NPsE554DHKJI8V2vtE-mo4iGTQl3BwHQUJbLPWKdiMoOrK_qHuJjs2efmcukaoNkARPq6Ryy9AUD4FIsCPGAU5Uy7g2zDsnz8ANIZHjntwNEIs7T2u90moW8n7D6khGrbUOAJQolgAtnn34gw7gKLqVT6Ls8fwcsVgR0aHS-b_o4wWDFtaqq5FzFcqRDqT7qYxJSNtZtW8xf5pl76HdoHRbUVPmAa2re8wm-Dh1EUWqyLlh4/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLxmTab4RZ0gRVfMlt7UbElU/photos/Af18TIrZYucHU0zB9z2meF84hrC6M5Hwn79x2Z7iX_Rqyeau95ihYm0olk6dQoXMVfsLqfkhMCipF_rdSrHU3fhxS4InygienuPa-kAyHXwU4o2Hq0BfbAcS_WurpGkCqPbSu_Pp8xgIGDZ7tzP3_q3CaXye2OaAWBthxQw4lQxAaOWOX7I5YPsIgZ46hHdVW21_MsD2-UnOA3BUvdabtLJQtbBWM5Im7ma4B8NtI18sw43io_0KQxoQZpCLr6tVa-Qrypre9AadnzulkM3dm4_g5M9JsaVdY2A1kYPeGGrOydBUrcsG5hjWZeaLcgjBh9N8bWxzWd3XoUI_uLGmkjM8rICY6WmU_L5kzvZ5cJw91U_BDUaKF7u5XhippPq_mNcz4clLroGOx1WzAWorFz9uPI2VHCPy604/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Stephen Cassidy",
             "uri": "https://maps.google.com/maps/contrib/114013528308167523915"
           },
           "q": "Dublin Airport"
         },
-        "duration": 4036,
+        "duration": 4164,
         "distance": 87612,
         "alts": [],
         "walk": null,
