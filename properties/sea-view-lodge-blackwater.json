@@ -1,0 +1,736 @@
+{
+  "id": "sea-view-lodge-blackwater",
+  "name": "Sea View Lodge",
+  "address": "'Sea View Lodge', Blackwater, Co. Wexford",
+  "eircode": "Y21 RP89",
+  "lat": 52.440615,
+  "lng": -6.3438,
+  "listingUrl": "https://www.daft.ie/for-sale/sea-view-lodge-blackwater-co-wexford/6744889",
+  "status": "Considering",
+  "added": "2026-12-16",
+  "area": "Blackwater, Co. Wexford",
+  "agent": "Catriona Murphy, Kehoe & Associates, Wexford",
+  "agentEmail": "catriona@kehoeproperty.com",
+  "agentPhone": "087 242 7525 / 053 914 4393",
+  "questions": [
+    "The Matterport plan gives 202 m² and bedrooms of 3.86 × 4.44, 3.60 × 4.39, 3.75 × 3.75 and 3.71 × 2.48 m, but the brochure lists 210 m² and no bedroom under 3.63 × 3.62 m. Which is right, and which bathroom belongs to which bedroom?",
+    "Is there a bath anywhere in the house, or are all five bathrooms shower rooms? Could the office (a former bathroom with its services still in place) be turned back into one?",
+    "What is the long building on the eastern boundary next door, and is it in use as a farm or business? BuyerIQ lists 10 planning applications within 1 km, one an active build: are any beside the site?",
+    "How deep is the pond and how is the stream fed? Is the cross-fence dog wiring around the whole 1.95 ac, and is the front boundary to the road gated?",
+    "How old are the oil boiler and the septic tank (emptied in 2024), is the tank certified, and is there a recent water test for the well? BuyerIQ shows a mapped river flood zone about 0.3 km away: has the house or garden ever flooded?"
+  ],
+  "ai": {
+    "stars": 3,
+    "why": "A refurbished single-storey bungalow of about 202–210 m² with four en-suite bedrooms, big living rooms and a south-facing sunroom, on 1.95 hedged acres with sea views, 1 km from Blackwater village. Held back by €599k, a plain 1998 design, one-off neighbours on three sides (a large shed on the east boundary) and about 20–25 minutes to Wexford General."
+  },
+  "services": {
+    "electricity": {
+      "status": "likely",
+      "detail": "Likely mains; not stated, but a lived-in, refurbished house with a heated garage and PV 'provision'."
+    },
+    "water": {
+      "status": "check",
+      "detail": "Private well; stated in the brochure, with a new pump (2024) and pressure pump. Ask for a recent water test."
+    },
+    "sewer": {
+      "status": "check",
+      "detail": "Septic tank; stated in the brochure, emptied in 2024. Ask its age, location and certification."
+    },
+    "internet": {
+      "status": "ok",
+      "detail": "Fibre; the brochure lists 'fibre broadband', and BuyerIQ shows 102 Mb full fibre at the address. Confirm the provider on nbi.ie/map.",
+      "type": "Fibre",
+      "speed": "~100 Mb (up to 1 Gb available)",
+      "provider": "NBI / open eir (check)"
+    }
+  },
+  "groundFloorBedroom": {
+    "status": "ok",
+    "detail": "Single storey: all four bedrooms are on the ground floor in an east wing off a T-corridor, each with an en-suite shower room (Mira pressure shower); the parents could take the primary bedroom (3.86 × 4.44 m per the plan), though the wing is shared with the boys and has no door of its own to the garden."
+  },
+  "price": 599000,
+  "type": "Detached bungalow",
+  "beds": 4,
+  "bedsNote": "Four en-suite bedrooms plus a home office (2.87 × 2.09 m, a former bathroom with services in place); the Matterport plan shows one bedroom at only 3.71 × 2.48 m",
+  "baths": 5,
+  "floorM2": 210,
+  "landHa": 0.79,
+  "landAcres": 1.95,
+  "ber": "B3",
+  "berKwh": 147.86,
+  "heating": "Oil-fired central heating with Nest zoning, a Yeoman solid-fuel stove in the sitting room and a pellet stove in the kitchen",
+  "listed": "2026-12-16",
+  "views": 93,
+  "stampDuty": 5990,
+  "tagline": "A refurbished 1998 single-storey bungalow with four en-suite bedrooms and sea views, on 1.95 hedged acres about 1 km from Blackwater village, north-east Wexford.",
+  "photos": [
+    {
+      "url": "https://photos-a.propertyimages.ie/media/6/7/1/5045176/bbae64fc-0cbf-4d1d-99ad-1ea993d0d851_x.png",
+      "role": "facade"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/6/7/1/5045176/b5307550-4976-4cb9-8610-e8f86bd5bcd0_x.png",
+      "role": "garden"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/6/7/1/5045176/7b0d523e-b760-48de-82df-508f0491a4a2_x.png",
+      "role": "interior"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/6/7/1/5045176/374e1f53-a5d7-44f5-87fd-920e1fd48081_x.png",
+      "role": "siteplan"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/6/7/1/5045176/f810188b-93a1-4486-8bb2-be6c10358260_x.jpg"
+    }
+  ],
+  "pros": [
+    {
+      "text": "Four en-suite bedrooms on one level",
+      "weight": 3,
+      "detail": "Every bedroom has its own shower room (four in all), plus a guest WC: five bathrooms for six, all on the ground floor, which answers George's 'bathroom missing in the bedroom wing' complaint about Garryvadden."
+    },
+    {
+      "text": "Big common rooms that flow",
+      "weight": 3,
+      "detail": "Sitting room 7.3 × 4.6 m with a stove and bay window, kitchen/dining 6.05 × 4.84 m with an island and pellet stove, and a 4.6 × 4.35 m south-facing sunroom opening to the patio; about 85 m² of living space in all."
+    },
+    {
+      "text": "1.95 hedged acres with dog wiring",
+      "weight": 2,
+      "detail": "Mostly open lawn around the house, with a perimeter hedge on the sides and rear, cross-fence wiring for dogs, and a utility door and sunroom French doors straight onto the garden."
+    },
+    {
+      "text": "Sea views, 2.5 km from a sandy beach",
+      "weight": 1,
+      "detail": "Views east to the sea from the sitting room, sunroom and bedrooms; Blackwater's beach is 2.5 km per the listing."
+    },
+    {
+      "text": "Turnkey after a 2023 refurbishment, BER B3",
+      "weight": 1,
+      "detail": "New kitchen, windows (Senator, 12-year warranty), doors, insulation, lighting and Amtico floors (no carpet); B3 at 147.86 kWh/m²/yr."
+    },
+    {
+      "text": "Village 1 km, with a primary school at 620 m",
+      "weight": 2,
+      "detail": "Blackwater has a Spar, a hotel restaurant and a co-ed national school of about 218 pupils (620 m per Daft); fibre broadband is connected."
+    },
+    {
+      "text": "Heated 20 m² garage plus a workshop",
+      "weight": 1,
+      "detail": "A detached garage with a roller door, tiled floor and heating, usable as an office or studio, and a separate workshop."
+    }
+  ],
+  "cons": [
+    {
+      "text": "€599k, about €100k over the line",
+      "weight": 3,
+      "detail": "About €2,850/m² on 210 m² (€2,965/m² on the plan's 202 m²); stamp duty about €5,990; €49k more than the similar Cappoge Lodge."
+    },
+    {
+      "text": "One-off neighbours on three sides",
+      "weight": 2,
+      "detail": "The brochure aerial shows a ribbon of one-off houses: a house with a long shed right on the east boundary (shed ~45 m from the house), houses ~70 m west behind trees and ~80 m north across the road; hedges screen the sides and rear, but the east side is thinly planted."
+    },
+    {
+      "text": "A plain 1998 bungalow",
+      "weight": 2,
+      "detail": "A standard hipped-roof rendered bungalow with a uPVC conservatory; tidy and bright inside, but little architectural character."
+    },
+    {
+      "text": "About 20–25 minutes to Wexford General",
+      "weight": 2,
+      "detail": "The listing puts Wexford town about 20 minutes away; the all-ages 24-hour ED is about 15 km south in a straight line, twice Cappoge Lodge's distance; Enniscorthy (~18 km) is the nearest big town and station."
+    },
+    {
+      "text": "A pond and stream on site",
+      "weight": 1,
+      "detail": "A circulating stream runs through a rockery into a pond beside the sunroom patio; with two small boys it would need fencing or filling."
+    },
+    {
+      "text": "Floor plan and brochure disagree",
+      "weight": 1,
+      "detail": "Matterport gives 202 m² and a bedroom of 3.71 × 2.48 m; the brochure says 210 m² and no bedroom under 3.63 × 3.62 m, and mentions a 'family bathroom' its room list doesn't have."
+    },
+    {
+      "text": "Well, septic and oil",
+      "weight": 1,
+      "detail": "Private well (new pump 2024), septic tank (emptied 2024) and oil central heating; BuyerIQ shows a mapped river flood zone about 0.3 km away and 10 planning applications within 1 km."
+    },
+    {
+      "text": "Slow Dublin trains",
+      "weight": 2,
+      "detail": "Enniscorthy, about 18 km, has about 5 direct trains a weekday to Connolly (first about 06:20), a little over 2 hours."
+    }
+  ],
+  "trips": [
+    {
+      "id": "school",
+      "category": "Schools",
+      "kind": "Primary school",
+      "title": "Blackwater National School",
+      "label": "School run",
+      "candidates": [
+        "Blackwater National School, Blackwater, Co. Wexford",
+        "Scoil Naomh Bríd Blackwater, Co. Wexford"
+      ],
+      "note": "Co-educational Catholic primary of about 218 pupils, 620 m per the Daft listing.",
+      "when": "08:20",
+      "group": "weekday",
+      "rating": {
+        "level": "Unknown",
+        "basis": "Co-ed Catholic school of about 218–235 pupils with no DEIS status found; no inspection report could be read because gov.ie is behind a verification check."
+      },
+      "resolved": {
+        "at": "2026-12-16T14:05:32.807Z",
+        "dest": {
+          "name": "Scoil Naomh Bríde",
+          "address": "Blackwater National School, Blackwater, Enniscorthy, Co. Wexford",
+          "uri": "https://maps.google.com/?cid=2005690002045036698&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 52.445802099999995,
+          "lng": -6.347995,
+          "how": "named",
+          "photo": null,
+          "credit": null,
+          "q": "Blackwater National School, Blackwater, Co. Wexford"
+        },
+        "duration": 165,
+        "distance": 1210,
+        "alts": [
+          {
+            "name": "Scoil Naomh Bríde",
+            "duration": 165,
+            "distance": 1210
+          }
+        ],
+        "walk": {
+          "duration": 1020,
+          "distance": 1217
+        },
+        "bike": {
+          "duration": 327,
+          "distance": 1210
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "ok",
+          "note": "About 1 km on a narrow, quiet hedged lane with no footpath, then a footpath through the village into Blackwater (about 1.3 km, 20 min)."
+        },
+        "bike": {
+          "level": "good",
+          "note": "A short, quiet ride along the lane into Blackwater village."
+        }
+      }
+    },
+    {
+      "id": "secondary",
+      "category": "Schools",
+      "kind": "Secondary school",
+      "title": "Coláiste an Átha, Kilmuckridge",
+      "label": "School run",
+      "candidates": [
+        "Coláiste an Átha, Kilmuckridge, Co. Wexford"
+      ],
+      "note": "Mixed ETB community college of about 314–366 pupils, 8.8 km per Daft; St Peter's College (boys) in Wexford is about 14 km.",
+      "when": "08:05",
+      "group": "weekday",
+      "rating": {
+        "level": "Good",
+        "basis": "One of two Wexford schools recorded at 100% progression to third level in the 2021 Irish Times feeder data (Beat 102-103); no more recent figure found, and the class sizes are small."
+      },
+      "resolved": {
+        "at": "2026-12-16T14:05:32.807Z",
+        "dest": {
+          "name": "Coláiste An Átha",
+          "address": "R742, Ballygarran, Co. Wexford",
+          "uri": "https://maps.google.com/?cid=6681178561360324178&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 3.7,
+          "ratings": 12,
+          "lat": 52.5117691,
+          "lng": -6.2861996,
+          "how": "named",
+          "photo": null,
+          "credit": null,
+          "q": "Coláiste an Átha, Kilmuckridge, Co. Wexford"
+        },
+        "duration": 779,
+        "distance": 10289,
+        "alts": [],
+        "walk": null,
+        "bike": {
+          "duration": 2176,
+          "distance": 10103
+        }
+      }
+    },
+    {
+      "id": "shop",
+      "category": "Groceries",
+      "kind": "Village shop",
+      "title": "Spar Blackwater",
+      "label": "Milk and the paper",
+      "candidates": [
+        "Spar, Main Street, Blackwater, Co. Wexford",
+        "Spar Blackwater Wexford"
+      ],
+      "note": "Spar with a deli on Blackwater's Main Street, about 1 km.",
+      "when": "09:15",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-16T14:05:32.807Z",
+        "dest": {
+          "name": "Spar Supermarket, Blackwater",
+          "address": "Main Street, Ballynaglogh, Blackwater, Co. Wexford",
+          "uri": "https://maps.google.com/?cid=13673741121465703619&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.3,
+          "ratings": 301,
+          "lat": 52.4470743,
+          "lng": -6.3483524,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ2e4pyywPaEgRw1yddxrjwr0/photos/Af18TIqQbV4MqHURPAFc_UztYRGtclCXrY8yQsqdJTnILkGFEklcmv8J6kDT5-Kg4mjv_S4YigTzMHB8pK4c4MM0vxvkCHa-LlL-1uMPInOspTMGnPTWeTkyk2qosPbqNNAVtsoXy40J56gMftMLY-Q0aFOjwJphqw7P_J3CpucAF6aa_fn3vUtM68w791KEMOEwNkEM9ItcfDEn2ll5X0-gZFIC2nxaRANtKvtEDJYxiYYEcV8RO453GU9V8DbQcmie1BiZgfAAYDPNr7hWyQIE7ldD2DQttD9CoyqZd8WsvlmCxkZQCK1qLaGegkMMvIHQylbTAM91YSm0IE6q10Ar9NOewh_NMlXoaN90WaMYL3_KJzYdg-kPWqiJ81Wt_dTlMRNY6vaj1-ZrQoklc3GFPRt3HA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "brian o leary",
+            "uri": "https://maps.google.com/maps/contrib/104390254816181563101"
+          },
+          "q": "Spar, Main Street, Blackwater, Co. Wexford"
+        },
+        "duration": 197,
+        "distance": 1406,
+        "alts": [
+          {
+            "name": "Spar Supermarket, Blackwater",
+            "duration": 197,
+            "distance": 1406
+          }
+        ],
+        "walk": {
+          "duration": 1179,
+          "distance": 1407
+        },
+        "bike": {
+          "duration": 358,
+          "distance": 1406
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "ok",
+          "note": "About 1 km on a narrow, quiet hedged lane with no footpath, then a footpath through the village into Blackwater (about 1.3 km, 20 min)."
+        },
+        "bike": {
+          "level": "good",
+          "note": "A short, quiet ride along the lane into Blackwater village."
+        }
+      }
+    },
+    {
+      "id": "bigshop",
+      "category": "Groceries",
+      "kind": "Supermarket",
+      "title": "Tesco Extra Wexford",
+      "label": "The big shop",
+      "candidates": [
+        "Tesco Extra, Clonard Road, Wexford",
+        "Tesco, Enniscorthy, Co. Wexford",
+        "Lidl Enniscorthy, Co. Wexford"
+      ],
+      "note": "Wexford town (about 20 minutes) and Enniscorthy (about 18 km) both have full supermarkets.",
+      "when": "10:30",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-16T14:05:32.807Z",
+        "dest": {
+          "name": "Tesco Extra",
+          "address": "Distillery Rd, Townparks, Wexford, Y35 AD98",
+          "uri": "https://maps.google.com/?cid=9758262122462699949&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.2,
+          "ratings": 666,
+          "lat": 52.332302399999996,
+          "lng": -6.4609839,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJlWizQ2gbaEgRreGJ6rJPbIc/photos/Af18TIr-DFuGcpq6Q3OzRGjCITg_jzY0wx6J0aN3AAl8fsqyh5oGCW5D-24Pur0kueIOWvwp7BCnsvyxxYlXQ8ZK0zMWQiHM3nSJpfuE_tbQVesIxf8JrQ-KHMx78yESVypKHEihutzK-U4FXdvoEVee4NLa1lLwX30NW2ZyuaemMxtjiz7P3Ut6qwI0YqRSqEMrFTGcV5wse2r_CEqKrcFMDdqLnpiiOz_0R8MfH57imsN1TwDYifndHZpatjGfC8kBq9PByVXAHoYnG_zSYiQ71V_rTE6K3f4yqjg3X3dwDq21g-fxvtyCMlzY-npEAlopwNHUzuIUkP_J8rW7-2ZVX8GqMS8IFFLJwZIPa0a2rQJ4rpZ8cdNPs7m4XxILTgZIH7ZiujfSR6BISyedugy7d9h6AclEXhY/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Greg S",
+            "uri": "https://maps.google.com/maps/contrib/113682781732724541407"
+          },
+          "q": "Tesco Extra, Clonard Road, Wexford"
+        },
+        "duration": 1631,
+        "distance": 17095,
+        "alts": [
+          {
+            "name": "Tesco Extra",
+            "duration": 1631,
+            "distance": 17095
+          },
+          {
+            "name": "Lidl",
+            "duration": 1928,
+            "distance": 21491
+          }
+        ],
+        "walk": null,
+        "bike": {
+          "duration": 3242,
+          "distance": 17095
+        }
+      }
+    },
+    {
+      "id": "dinner",
+      "category": "Eating out",
+      "kind": "Restaurant",
+      "title": "Blackwater Lodge Hotel",
+      "label": "Dinner out",
+      "candidates": [
+        "Blackwater Lodge Hotel, Blackwater, Co. Wexford",
+        "La Côte Seafood Restaurant, Custom House Quay, Wexford"
+      ],
+      "note": "Village hotel restaurant serving lunch and dinner (refurbished after a change of owner; reviews mixed); La Côte in Wexford was the county's best restaurant in 2026.",
+      "when": "19:00",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-16T14:05:32.807Z",
+        "dest": {
+          "name": "Blackwater Lodge Hotel",
+          "address": "The Square, Ballyconnigar Lower, Blackwater, Co. Wexford",
+          "uri": "https://maps.google.com/?cid=16383469541957534555&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 1,
+          "ratings": 1,
+          "lat": 52.4472084,
+          "lng": -6.3467898,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJZ0W-tSwPaEgRW4PPvL7GXeM/photos/Af18TIoeFtda0s-hFgf0z_pVGBkbxdoYYOumgIYM3Ohf3R4CqyMBvsyNe7LXGV-y_2l7cuc94U72CTbgJBvllHUM9WgMEg2yEuQlZGHti5fYJ6uTFJG8VLnp4DjtVuCymoau8UBvYlR3l0C56wmXclxPr5y1OJ8v8jcwbbvGaLQvEGJYccPR-nfBfLb37QMKh1bWNx6P_h92vL6SXiNvq15U7_SzN5D4EdPiIMhEtwvkZNjgiUyng23lBVlTEeJUF3NzhgZU0o4YUUhb74e1DtnNaxC_CtXHtKwiCQAcKR7ZZhCVmUDnaSrxS9WTobPKw4urLJIouqo-pMTMsX1_raqp7TjdpIeWL7G4dP6kQxPwIfWjI_arrl4YS_fUHyEq8lClDaNJ8GZQ4dpoIqPnIUYOHKE8Ez4GkI0/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Dany Ehrenbrink (Ryuko)",
+            "uri": "https://maps.google.com/maps/contrib/103161372433242317650"
+          },
+          "q": "Blackwater Lodge Hotel, Blackwater, Co. Wexford"
+        },
+        "duration": 187,
+        "distance": 1402,
+        "alts": [
+          {
+            "name": "La Côte Seafood Restaurant",
+            "duration": 1248,
+            "distance": 16083
+          }
+        ],
+        "walk": {
+          "duration": 1170,
+          "distance": 1401
+        },
+        "bike": {
+          "duration": 368,
+          "distance": 1402
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "ok",
+          "note": "About 1 km on a narrow, quiet hedged lane with no footpath, then a footpath through the village into Blackwater (about 1.3 km, 20 min)."
+        },
+        "bike": {
+          "level": "good",
+          "note": "A short, quiet ride along the lane into Blackwater village."
+        }
+      }
+    },
+    {
+      "id": "hospital",
+      "category": "Health",
+      "kind": "Emergency department",
+      "title": "Wexford General Hospital",
+      "label": "The 3 a.m. trip",
+      "candidates": [
+        "Wexford General Hospital, Newtown Road, Wexford"
+      ],
+      "note": "All-ages 24-hour ED on Newtown Road, Wexford, about 15 km south-west in a straight line.",
+      "when": "03:00",
+      "group": "night",
+      "resolved": {
+        "at": "2026-12-16T14:05:32.807Z",
+        "dest": {
+          "name": "Wexford General Hospital",
+          "address": "Newtown Rd, Carricklawn, Wexford, Y35 Y17D",
+          "uri": "https://maps.google.com/?cid=2703091205570474847&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 3.4,
+          "ratings": 214,
+          "lat": 52.343234300000006,
+          "lng": -6.4831372,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ1SE5gKgcaEgRX7OCPyFPgyU/photos/Af18TIpa0To2wNzxWCroBD_otMZAIUdM2-2fN0fOGXFdLHefIKtrb31JxDhXBVRibdIisMBBdzMSz2KDKr6Ix0PktSQC2ZrqXRndqygh4rLIW4n2BGYl16EcZJkbSz2g0mniTkNoww2rLV_MxB_1tG7Zqz-A1--aGG7dZKGYYb9tSpNCqU6XSk-LXrBrt3wTQw7y-qmN7u9AvvUmUVs-Xv6Ma5cw81dfpCfmUGkjxwnGJ3ADjqx3m4DXtKCaYx10jmFbyz2SM6vkZtl_2_PQvyHBz0Hpf9lCz0IPp0dpEQu3BD9iMhfUR-aUxddaV2q3win8aU3Xfn2yy1gDGD_K48au7HhqEwVHSSCK_7HsTl5iULE1pu7x6o71b4EhitQbQCwPArv6qpeLUKqCoJh0DFR150uDuxPjJC0/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Keith Kennedy",
+            "uri": "https://maps.google.com/maps/contrib/116833290017099661719"
+          },
+          "q": "Wexford General Hospital, Newtown Road, Wexford"
+        },
+        "duration": 1440,
+        "distance": 18622,
+        "alts": [],
+        "walk": null,
+        "bike": {
+          "duration": 3603,
+          "distance": 17961
+        }
+      }
+    },
+    {
+      "id": "town",
+      "category": "Towns and cities",
+      "kind": "Small town",
+      "title": "Wexford town centre",
+      "label": "Errands in town",
+      "candidates": [
+        "The Bullring, Wexford",
+        "Market Square, Enniscorthy, Co. Wexford"
+      ],
+      "note": "Wexford (county town, about 21,000 people) is about 20 minutes per the listing; Enniscorthy is about 18 km west.",
+      "when": "12:30",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-16T14:05:32.807Z",
+        "dest": {
+          "name": "The Bullring Market",
+          "address": "The Bullring, Townparks, Wexford",
+          "uri": "https://maps.google.com/?cid=3421839085302747084&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.5,
+          "ratings": 16,
+          "lat": 52.3399223,
+          "lng": -6.462106299999999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJJar7eAwbaEgRzI8EtoTQfC8/photos/Af18TIplW8r6YrFLv7zGfb-mJoWpmCMnYNxWD04HrDGOqr9jGugACq7eedKgEeL9YR7c8BFOCHmD1l3DCQ8rUg0pYOidIqAITjmXcQp2-uDFZBMFLHMCxT12lxNJbF6B-gENVCQhFmF8Z10zEmDI05sPvL6lHCAXTxAbUosGJJXeNVf6SlGKMOwhisdvBi7nCHaKsYkDD2hqeV2MTN6Ypib9aa9ezk8Kvv-PpD5nglVcr8Xi62xQFmJFtYBTF0VVLKM8SWdqQhEXZxf9ZIYfJhMMjI1w_HlCdIQdn6HIGMXvWTKg6vCn7ACC_nLN3cNN736_xyJXpsXl6KWPXr4vFpWnRm-rN43e9j-B_YJ8sQh01YWi3Sf2UOnF2OJ1n1jvndvqJo2tVNPuAAqNCBSpi2wCSqJv2Q/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "p bour",
+            "uri": "https://maps.google.com/maps/contrib/110428016759024374688"
+          },
+          "q": "The Bullring, Wexford"
+        },
+        "duration": 1437,
+        "distance": 16007,
+        "alts": [
+          {
+            "name": "Market Square",
+            "duration": 1971,
+            "distance": 21952
+          }
+        ],
+        "walk": null,
+        "bike": {
+          "duration": 3001,
+          "distance": 16007
+        }
+      }
+    },
+    {
+      "id": "city",
+      "category": "Towns and cities",
+      "kind": "City",
+      "title": "Waterford",
+      "label": "Into the city",
+      "candidates": [
+        "Reginald's Tower, Waterford"
+      ],
+      "note": "Nearest city, via Wexford and New Ross.",
+      "when": "15:00",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-16T14:05:32.807Z",
+        "dest": {
+          "name": "Reginald’s Tower",
+          "address": "The Quay, Waterford",
+          "uri": "https://maps.google.com/?cid=17730792897430887032&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.6,
+          "ratings": 643,
+          "lat": 52.260445999999995,
+          "lng": -7.1054606,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ4_w6JTW_QkgReBpjzTJuEPY/photos/Af18TIpQ-_yI5abMUDyPoqcttEMJAeBbP1hsMhlLIg9eOZfM8bmUG5a76G-7B168PV1PFbCQKCc1TItEMRJ6v_skGEYMauA1kjYtnMvwYSohuTgBjPVYmVEvpeDkpFhBHdIj9agwXeRZIhtx1zk22swXG0etoVQzeX8KYufoj8nKu9o0xdWQHm5_V9ukRZt75zo3dTv2EeAP39O24V5WNSPjSx_QmgEu6cxZKti5gLs9NXd4w2_1UWSO15aF1RySUiAU4cRwrLMLto4VgEgobC7BmJahdift74un_eQdR8_6ESvcDM4cWNhjGTirLFbT_wc0zSr__n28lQ-ug1EHL4opB6aUyUaNn-10x0UOUVpUCNZWmgRiRjpFrOqE8uhHOy46HfrzaUSu3qQg95oigxLnuWEW_Itr/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "THE EXPLORER",
+            "uri": "https://maps.google.com/maps/contrib/113768639315364178628"
+          },
+          "q": "Reginald's Tower, Waterford"
+        },
+        "duration": 4600,
+        "distance": 75606,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "dublin",
+      "category": "Towns and cities",
+      "kind": "Capital",
+      "title": "Dublin city centre",
+      "label": "Day in Dublin",
+      "candidates": [
+        "St Stephen's Green, Dublin"
+      ],
+      "note": "By car via the N11/M11.",
+      "when": "09:30",
+      "group": "further",
+      "day": "saturday",
+      "resolved": {
+        "at": "2026-12-16T14:05:32.807Z",
+        "dest": {
+          "name": "Saint Stephen's Green",
+          "address": "St Stephen's Green, Dublin",
+          "uri": "https://maps.google.com/?cid=11548407293250000514&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 53.3369532,
+          "lng": -6.259999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLaxzLpkOZ0gRglayQz8vRKA/photos/Af18TIq-izU03ZgdUid3zYAy0aYjIq9IhfU32mX3F907kFv8rXeQgQQSbhya8GpNRTE24MxFIh-4N1Bp74UIAcTF9Ev7x5Xadunu4HHwkaXuj_KQXzcd36CU9jhFvaowRSvmAvdYFVwHpnfwjGWTBOiWoqgddsfVMCgUVcBn2hce42-91HkuU5p8p1SNAmMh5XhDinWjBBvCMN-sa9RfPrgREiN6BcEvQklxDPznAvnFsH6jXrfbqc3r_R2KrzZ3Y2f2-om1ETnNFrq1gGbsauXxcla60g8S7QWyuvXrMPIs0VExkE5JynRlK8hCsq0UD6dUrBwdg_WRFeLzjviSZHg-HxLrq_Aya7dQL93MEf2wEz-yE2QJYu6s6D-m1NCJ828PcVyi1qr-yQsalkluMsTfOjxGfA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "gary xing",
+            "uri": "https://maps.google.com/maps/contrib/110591973447521297773"
+          },
+          "q": "St Stephen's Green, Dublin"
+        },
+        "duration": 6470,
+        "distance": 119513,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "cork",
+      "category": "Towns and cities",
+      "kind": "City",
+      "title": "Cork city centre",
+      "label": "Weekend in Cork",
+      "candidates": [
+        "English Market, Cork"
+      ],
+      "note": "",
+      "when": "09:30",
+      "group": "further",
+      "day": "saturday",
+      "resolved": {
+        "at": "2026-12-16T14:05:32.807Z",
+        "dest": {
+          "name": "The English Market",
+          "address": "Grand Parade, Centre, Cork",
+          "uri": "https://maps.google.com/?cid=10249934499091137280&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.6,
+          "ratings": 11859,
+          "lat": 51.8976635,
+          "lng": -8.4750684,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJt0TfOD2QREgRAENZ1R4VP44/photos/Af18TIpVtorNC6KhvmWZyOD1NMITEclgZMyolzH1vk9jZo6TlnXfakmfWuyOthCB2TRdKjS_7t8_Az6T0XWgns7f0ysb-beeHtf3AtKTWeFWg4gQxPuraoieTedi8Uk-2mpZ_0ZuRxnaamrF-ZwESAccjiatPLVDKg5ih79_CR12zxU5phPUzn5pU9gpe2Y9W8H4bE6st107fQcBDjm8h2sAUn7X6Htbfj17TQ8qtpByjjOuowwfdP4I3JMC4sVaMiwnK_Q7zXBzN8X--jx5tJ1y-6IUJvAaFqQRXl77VGy8eSUzsgiNGGJ5ynai6SDc3GcmN4_Jkctsy1s7cIJohHHIt_VFJMRGh_bk2_htqj6LL0f8vEW_nmwIWiEYavfxFsASkaF-XdFDCHzdq48Z9Wkj0zKEM1I/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Abdallah Abu Ghalyoun",
+            "uri": "https://maps.google.com/maps/contrib/117427957812332051653"
+          },
+          "q": "English Market, Cork"
+        },
+        "duration": 10034,
+        "distance": 194346,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "train",
+      "category": "Getting away",
+      "kind": "Station",
+      "title": "Wexford O'Hanrahan station",
+      "label": "Train to Dublin",
+      "candidates": [
+        "Enniscorthy Railway Station, Enniscorthy, Co. Wexford",
+        "Wexford O'Hanrahan Railway Station, Redmond Place, Wexford"
+      ],
+      "note": "Rosslare–Dublin Connolly line: about 5 direct trains a weekday, about 2½ hours to Dublin; Enniscorthy station is the other option on the same line.",
+      "when": "07:15",
+      "group": "further",
+      "resolved": {
+        "at": "2026-12-16T14:05:32.807Z",
+        "dest": {
+          "name": "Wexford (O Hanrahan)",
+          "address": "Wexford Railway Station Redmond Sqaure, Townparks, Wexford, Co. Wexford, Y35 FC62",
+          "uri": "https://maps.google.com/?cid=4263746221154084344&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.3,
+          "ratings": 74,
+          "lat": 52.3433383,
+          "lng": -6.4643597999999995,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJDVnuREUbaEgR-KVNDJneKzs/photos/Af18TIrxbMzcwgMNcdr_eodmPmGqkhHqz7u9P0SXrBSQHM3kSwPdX5Ux_DrWZIauNTUdoSEPVaAuV4zj5woEI1Ka7kfSe70N1JnLaU9EBSD50g5GmShai63yQvmAKmeDZPNfxqq5KjToXPogEjZgSR_e6d3x-wVoBW5ghZSCI01MqBpKqY4OAFqGEkC1Tl1H9_VJKaXCnNE2CkFarS-g-hhMxXrKEsN9az54C9uD8OToPh5-tUYoMNUiK4EaGlns4uQ3lJ_PI_9axde8LzQMB3huDIEAtrst7c7RE2cYFHpzatioKDsitPaw0t_Gd1czPHRDFIEnKCvqBiuCT4Qu4dz7bZaGE344N0ff9Fs0fUIV2a65D4oeY9fatMk5MU3xd801hzR4WVK6j0VIKlWcRUr49qPZE50/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "スタバカ（SUTABAKA）",
+            "uri": "https://maps.google.com/maps/contrib/107705833309561868785"
+          },
+          "q": "Wexford O'Hanrahan Railway Station, Redmond Place, Wexford"
+        },
+        "duration": 1321,
+        "distance": 16651,
+        "alts": [
+          {
+            "name": "Enniscorthy Railway Station",
+            "duration": 1516,
+            "distance": 19760
+          }
+        ],
+        "walk": null,
+        "bike": {
+          "duration": 3016,
+          "distance": 16058
+        }
+      }
+    },
+    {
+      "id": "airport",
+      "category": "Getting away",
+      "kind": "Airport",
+      "title": "Dublin Airport",
+      "label": "Flight home",
+      "candidates": [
+        "Dublin Airport"
+      ],
+      "note": "The trip you and your parents will make most.",
+      "when": "06:00",
+      "group": "further",
+      "day": "friday",
+      "resolved": {
+        "at": "2026-12-16T14:05:32.807Z",
+        "dest": {
+          "name": "Dublin Airport",
+          "address": "Dublin",
+          "uri": "https://maps.google.com/?cid=6129992510080414549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.1,
+          "ratings": 43503,
+          "lat": 53.425632,
+          "lng": -6.257375499999999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLxmTab4RZ0gRVfMlt7UbElU/photos/Af18TIp-e0H7iglfS_DZm0P2OMpTlW5ldhoGlLf2KT9FtGKS4rwPUpbHjpVTvGenRDPWwPxSAkpJrZ0XstmbKYLcbKvxZ3_pvlTPfBliaW_lkKbvDUcqfdCm3b17j2iM-9bRoDE-FzDbuLrA55GtUK1X1zrVyUYKS133S83XukAa2O3Lhsf8_wWaJVeRGt5HjClQMnTPODxcSZHZ9suhkP-0mf5hdNcYqdVLHDE68nrkqj_0iNKw7BsVQx5zkf1JD6YtCjAhR0f-A_44rtkbjc1bFcA-pHfMhEv3n5YXUSmP89NYfT4zTA1X36TsH4kwKpLGD-rxsJy-hTe4hDAPMoEaFjYKLORpw9VgfC2luhMqWFNAOM_CgNlrU9y3FW-Q1dOnAi9EwmxlRbbK2GDomkyBaxQDQ4ilnqA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Stephen Cassidy",
+            "uri": "https://maps.google.com/maps/contrib/114013528308167523915"
+          },
+          "q": "Dublin Airport"
+        },
+        "duration": 6398,
+        "distance": 142808,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    }
+  ],
+  "categories": [
+    "Schools",
+    "Groceries",
+    "Eating out",
+    "Health",
+    "Towns and cities",
+    "Getting away"
+  ]
+}

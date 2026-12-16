@@ -520,6 +520,20 @@
       },
       "listingUrl": "https://www.daft.ie/for-sale/detached-house-rathmoley-killenaule-co-tipperary/6715681",
       "recheck": true
+    },
+    {
+      "id": "monagee-cashel",
+      "name": "Monagee",
+      "left": "2026-12-16",
+      "reason": "bumped by Sea View Lodge, Blackwater (3.0, AI only, no ratings yet) vs Monagee 3.0 (AI 3.0 + Gabor 3); tie, new finds win; Monagee was the longest-standing rated incumbent at 3.0 (on since 24 Nov). Still for sale at €350k",
+      "lastPrice": 350000,
+      "aiStars": 3,
+      "human": {
+        "n": 1,
+        "avg": 3.0
+      },
+      "listingUrl": "https://www.daft.ie/for-sale/bungalow-monagee-camus-cashel-co-tipperary/6706734",
+      "recheck": true
     }
   ]
 }
