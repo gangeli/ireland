@@ -534,6 +534,20 @@
       },
       "listingUrl": "https://www.daft.ie/for-sale/bungalow-monagee-camus-cashel-co-tipperary/6706734",
       "recheck": true
+    },
+    {
+      "id": "slaney-vista-wexford",
+      "name": "Slaney Vista",
+      "left": "2026-12-18",
+      "reason": "sale agreed (MyHome header label and page title, updated 17 Dec; confirmed by a second fetch)",
+      "lastPrice": 575000,
+      "aiStars": 3,
+      "human": {
+        "n": 2,
+        "avg": 4.0
+      },
+      "listingUrl": "https://www.myhome.ie/residential/brochure/slaney-vista-newtown-road-wexford/5038596",
+      "recheck": true
     }
   ]
 }
