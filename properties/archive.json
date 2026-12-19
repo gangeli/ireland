@@ -533,6 +533,20 @@
       },
       "listingUrl": "https://www.myhome.ie/residential/brochure/slaney-vista-newtown-road-wexford/5038596",
       "recheck": true
+    },
+    {
+      "id": "ballinkillen-bagenalstown",
+      "name": "Ballinkillen",
+      "left": "2026-12-19",
+      "reason": "bumped by Dollardstown, Beauparc (3.0, AI only, no ratings yet) vs Ballinkillen 3.0 (AI 3.0 + Gabor 3 + George 3); tie, new finds win; Ballinkillen was the longest-standing rated incumbent at 3.0 (on since 2 Dec). Still for sale at €450k",
+      "lastPrice": 450000,
+      "aiStars": 3,
+      "human": {
+        "n": 2,
+        "avg": 3.0
+      },
+      "listingUrl": "https://www.daft.ie/for-sale/ballinkillen-muine-bheag-co-carlow/6676559",
+      "recheck": true
     }
   ]
 }

@@ -1,0 +1,747 @@
+{
+  "id": "dollardstown-beauparc",
+  "name": "Dollardstown",
+  "address": "Dollardstown, Beauparc, Navan, Co. Meath",
+  "eircode": "C15 HFX3",
+  "lat": 53.674731,
+  "lng": -6.577501,
+  "listingUrl": "https://www.daft.ie/16717396",
+  "status": "Considering",
+  "added": "2026-12-19",
+  "area": "Beauparc, Co. Meath",
+  "agent": "Ed Reilly, Sherry FitzGerald Reilly, Navan",
+  "agentPhone": "046 906 0450",
+  "price": 565000,
+  "type": "Detached dormer house (listed as a bungalow)",
+  "beds": 6,
+  "bedsNote": "One bedroom on the ground floor (3.63 × 2.95 m) beside an office (3.72 × 2.95 m) that could serve as a second room for the parents; five bedrooms upstairs, the largest 5.60 × 3.63 m",
+  "baths": 3,
+  "floorM2": 280,
+  "ber": "B3",
+  "berKwh": 112,
+  "heating": "Not stated in the listing",
+  "listed": "2026-12-18",
+  "views": 808,
+  "stampDuty": 5650,
+  "tagline": "A 280 m² six-bedroom dormer house with big living rooms and a pond garden in open Boyne Valley farmland, about 10 minutes east of Navan and 25 minutes from Drogheda's Dublin trains.",
+  "photos": [
+    {
+      "url": "https://photos-a.propertyimages.ie/media/0/4/4/5045440/58d10379-0aad-49f8-bd73-f73a535033e3_x.jpg",
+      "role": "facade"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/0/4/4/5045440/0ea796b2-9cf4-48cc-ab09-9c54b6164713_l.jpg",
+      "role": "interior"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/0/4/4/5045440/77524d54-707a-478a-8fc1-c5b5dc0bfc8d_l.jpg",
+      "role": "floorplan"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/0/4/4/5045440/5f2f0fbd-7758-4e5c-a89e-f57d5b1caa9b_l.jpg"
+    }
+  ],
+  "groundFloorBedroom": {
+    "status": "ok",
+    "detail": "The floor plan shows a ground-floor Bedroom (3.63 × 2.95 m) at the front beside the Office (3.72 × 2.95 m), with the WC/Shower room (2.70 × 2.25 m) across the corridor by the utility; not en-suite and no garden door of its own."
+  },
+  "services": {
+    "electricity": {
+      "status": "likely",
+      "detail": "Likely mains; not stated, but poles run along the road past the house."
+    },
+    "water": {
+      "status": "unknown",
+      "detail": "Unknown; not stated. Rural Meath, so it may be mains, a group scheme or a private well."
+    },
+    "sewer": {
+      "status": "likely",
+      "detail": "Likely septic; not stated, isolated rural site with no village sewer. Ask its age and certification."
+    },
+    "internet": {
+      "status": "likely",
+      "detail": "Likely fibre; not stated. NBI announced fibre for 3,236 premises in the Navan deployment area, including the rural hinterland of Navan, Slane and Kentstown (June 2024). Check the Eircode on nbi.ie.",
+      "type": "Fibre",
+      "speed": "up to 1 Gb",
+      "provider": "NBI"
+    }
+  },
+  "pros": [
+    {
+      "text": "280 m² with big common rooms",
+      "weight": 3,
+      "detail": "Living room 6.65 × 4.20 m with French doors to the rear lawn, kitchen 6.30 × 5.20 m open to a 4.41 × 3.32 m dining area, plus a separate 4.65 × 4.21 m sitting room; about 100 m² of common space."
+    },
+    {
+      "text": "A ground-floor bedroom, office and shower room together",
+      "weight": 3,
+      "detail": "The plan puts a 3.63 × 2.95 m bedroom, a 3.72 × 2.95 m office next door and a 2.70 × 2.25 m WC/shower across the corridor in one wing off the hall, a workable parents' zone."
+    },
+    {
+      "text": "Three bathrooms, one on each floor",
+      "weight": 2,
+      "detail": "Ground-floor WC/shower, an upstairs family bathroom (2.92 × 2.35 m) and an en-suite (2.30 × 2.00 m) to the 4.56 × 3.80 m bedroom."
+    },
+    {
+      "text": "Navan about 10 minutes",
+      "weight": 2,
+      "detail": "About 7 km west in a straight line (the listing says 10 minutes): supermarkets, GPs, pharmacies, secondary schools and Our Lady's Hospital's adult ED."
+    },
+    {
+      "text": "Frequent Dublin trains from Drogheda",
+      "weight": 2,
+      "detail": "Drogheda MacBride is about 16 km east (roughly 25 minutes by car), with commuter trains about every 30 minutes and about 35–60 minutes to Connolly."
+    },
+    {
+      "text": "BER B3 (112 kWh/m²/yr)",
+      "weight": 1,
+      "detail": "Listed as B; 112 kWh/m²/yr is the B3 band, good for a house this size; the agent calls it 'brilliantly maintained' with lots of natural light."
+    },
+    {
+      "text": "Open farmland and a primary school 570 m away",
+      "weight": 1,
+      "detail": "Fields on three sides from above, and Yellow Furze NS (mixed, about 211 pupils) is 570 m away per Daft."
+    }
+  ],
+  "cons": [
+    {
+      "text": "€565k, €65k over the line",
+      "weight": 2,
+      "detail": "About €2,018/m² plus about €5,650 stamp duty; the agent's 'scope for modernisation' would add to that."
+    },
+    {
+      "text": "A neighbour about 20 m east",
+      "weight": 2,
+      "detail": "Satellite and the listing's aerial show a second house about 35–40 m centre to centre (roughly 20 m gable to gable), screened by a row of tall conifers; a farmyard with large sheds sits about 200 m north-west across the road."
+    },
+    {
+      "text": "Parents' bedroom is small with no en-suite",
+      "weight": 2,
+      "detail": "The ground-floor bedroom is about 10.7 m², the shower room is across the corridor, and its only route to the garden is via the utility or the living room."
+    },
+    {
+      "text": "A plain dormer with dated finishes",
+      "weight": 2,
+      "detail": "A standard 1990s–2000s style dormer with carpeted hall and pine joinery; the agent says it needs 'some modernisation', and five of the six bedrooms are upstairs."
+    },
+    {
+      "text": "A pond in the rear garden",
+      "weight": 1,
+      "detail": "The listing makes the pond a feature; with two small boys it needs fencing or filling in."
+    },
+    {
+      "text": "Plot size not stated",
+      "weight": 1,
+      "detail": "By eye from satellite the plot is roughly 0.5–0.75 ac with a road frontage on a quiet local road; boundaries unverified."
+    },
+    {
+      "text": "Heating, water and drainage not stated",
+      "weight": 1,
+      "detail": "The listing gives no features list; heating source, water supply and the septic system are all unknown."
+    },
+    {
+      "text": "Children's ED is Drogheda, about 25 minutes",
+      "weight": 1,
+      "detail": "Navan's ED does not take children, so the boys' 24-hour ED is Our Lady of Lourdes, Drogheda, about 16 km east."
+    }
+  ],
+  "questions": [
+    "What is the site size? Can you send the folio map showing the boundary with the house to the east?",
+    "What is the heating system (oil or heat pump), and is water mains, a group scheme or a well? How old is the septic tank, and is NBI fibre connected?",
+    "Could the ground-floor bedroom and office be joined into a suite with an en-suite and a door to the garden? Are services in the wall to allow that?",
+    "When was the house built, and how deep is the pond? Can it be fenced or filled in?",
+    "BuyerIQ lists 6 planning applications within 1 km, one an active build. Do you know what and where they are?"
+  ],
+  "ai": {
+    "stars": 3,
+    "why": "A big 280 m² dormer with large common rooms, 3 baths (one per floor) and a ground-floor bedroom, office and shower room, 10 minutes from Navan and 25 from Drogheda's trains. Held back by €565k, a plain dated design, a small parents' bedroom without en-suite, and a neighbour about 20 m away behind conifers."
+  },
+  "trips": [
+    {
+      "id": "school",
+      "category": "Schools",
+      "kind": "Primary school",
+      "title": "Yellow Furze National School",
+      "label": "School run",
+      "candidates": [
+        "Yellow Furze National School, Beauparc, Navan, Co. Meath",
+        "Scoil Náisiúnta Aitinn Bhuí, Beauparc, Co. Meath"
+      ],
+      "note": "Mixed Catholic primary of about 211 pupils (115 boys) per a school directory, 570 m away per Daft; St Patrick's NS Slane and Stackallen NS are about 5 km.",
+      "when": "08:20",
+      "group": "weekday",
+      "rating": {
+        "level": "Unknown",
+        "basis": "Mixed school of about 211 pupils; gov.ie lists a curriculum-evaluation report but its page sits behind a verification check, so the findings weren't read."
+      },
+      "resolved": {
+        "at": "2026-12-19T14:08:39.823Z",
+        "dest": {
+          "name": "Yellow Furze National School",
+          "address": "Seneschalstown, Beauparc, Co. Meath",
+          "uri": "https://maps.google.com/?cid=6003368321671429480&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 53.67166280000001,
+          "lng": -6.5705138,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJU5Mb5p1GZ0gRaP0Oba4_UFM/photos/Af18TIpDfRRAB2zgqLteGI356aDKf1jQSfIsu1WBETGzRUfG79bIPPV8_K-NO4FXW854Mb90l6ygoSt7MOLS9cY4WfQHQEwTWnQBveXK50HGVzLhUB5jRlUCYh97qjOCrolTE6l8ATV1SqLB5tXtTOSE8Fqd48KxR4ORAZafJZBb13jwg3zuHcjovHXSVo7hbfO76C5rcysoB6JF9OTrgGfWTmq6Cr0H2OYjyTNV068Vky9dC9IQgJOKoslTlp2Qpz3tDv2iOkkf-jOsoioqTFb3qXmmD5xVzf4gUuS1aIn9DTQ1ENf_Xreslnfy2CljDyVkXdo1CvuTnKiCNCShu8NxAvIT8zEVbzGqxzZb93vbZDgnOMl6OBjNrTqJ5S0o7MCcjZuIGC7oDV_v7zYLIpBr8PlEWw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Frank McArdle",
+            "uri": "https://maps.google.com/maps/contrib/116421342813230340849"
+          },
+          "q": "Yellow Furze National School, Beauparc, Navan, Co. Meath"
+        },
+        "duration": 62,
+        "distance": 647,
+        "alts": [
+          {
+            "name": "Scoil Ultain Naofa",
+            "duration": 988,
+            "distance": 15131
+          }
+        ],
+        "walk": {
+          "duration": 549,
+          "distance": 647
+        },
+        "bike": {
+          "duration": 133,
+          "distance": 647
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "ok",
+          "note": "About 650 m, mostly a quiet lane with no footpath, then a footpath and signalled crossing on the road by the school."
+        },
+        "bike": {
+          "level": "good",
+          "note": "A short, quiet ride to the school."
+        }
+      }
+    },
+    {
+      "id": "secondary",
+      "category": "Schools",
+      "kind": "Secondary school",
+      "title": "Coláiste na Mí, Navan",
+      "label": "School run",
+      "candidates": [
+        "Coláiste na Mí, Johnstown, Navan, Co. Meath"
+      ],
+      "note": "Mixed secondary, 6.0 km per Daft; Beaufort College (mixed, 49%) is 7.8 km.",
+      "when": "08:05",
+      "group": "weekday",
+      "rating": {
+        "level": "Average",
+        "basis": "59% third-level progression in the 2025 Irish Times feeder table (Meath Chronicle, Jan 2026), 16th of 20 in Meath, though up from 31% in 2019."
+      },
+      "resolved": {
+        "at": "2026-12-19T14:08:39.823Z",
+        "dest": {
+          "name": "Coláiste na Mí",
+          "address": "Johnstown Educational Campus, Johnstown, Navan, Co. Meath, CO15 T028",
+          "uri": "https://maps.google.com/?cid=8156598381756914540&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 53.643283499999995,
+          "lng": -6.6491565999999995,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ-f656KFEZ0gRbJslQAMPMnE/photos/Af18TIoaOgja9xxxqeyR3tCVGoguMocW2-6pavx0T_FkCtDdYkpqnB-veKuXH6-Rn13Z38Nxu1GbWsqDPAtjZlEZqkJIlfEYo-lu7TiReSoDDB9Eia5skd29tErKH0DJmMLJigD51WlA0J7vJWqXue-LMDEROqeG9bIX5jF5V7OOBNzI6nu4zF-mQ-rBe0JS08SQ18brEaYcIBZC0A3ITC_ltUXgdO-xw8RAnxgNpjkt0bR2GmY_VqSaC9MumQIUOduKxjBAYbZamBjOOHuBC48E1uSPGFl24YtC-GAAMpVfs2pOZCWwKpiG1kCzK31vbjBBMveyfvPYMElYDOdd-ibnz_6Ye9f0o9wzz47od_rByEFxGexivV3pwOdFyJHMm5SZJfdTOak-h6ZNMd6A8e2zhjAKKg/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Rafal Wojcicki",
+            "uri": "https://maps.google.com/maps/contrib/109891886036200104249"
+          },
+          "q": "Coláiste na Mí, Johnstown, Navan, Co. Meath"
+        },
+        "duration": 688,
+        "distance": 9224,
+        "alts": [],
+        "walk": null,
+        "bike": {
+          "duration": 1763,
+          "distance": 8634
+        }
+      }
+    },
+    {
+      "id": "secondary-good",
+      "category": "Schools",
+      "kind": "Good secondary school",
+      "title": "St Patrick's Classical School, Navan",
+      "label": "School run",
+      "candidates": [
+        "St Patrick's Classical School, Navan, Co. Meath"
+      ],
+      "note": "Boys' secondary, 8.3 km per Daft.",
+      "when": "08:05",
+      "group": "weekday",
+      "rating": {
+        "level": "Good",
+        "basis": "75% third-level progression in the 2025 Irish Times feeder table (Meath Chronicle, Jan 2026), mid-table in Meath and the top boys' school in Navan."
+      },
+      "resolved": {
+        "at": "2026-12-19T14:08:39.823Z",
+        "dest": {
+          "name": "Scoil Chlasaiceach Phádraig Naofa",
+          "address": "Moatlands, Townparks, Navan, Co. Meath",
+          "uri": "https://maps.google.com/?cid=16691746092165967256&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 53.651795,
+          "lng": -6.6977725999999995,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ8eaplF9DZ0gRmC2RWKL-pOc/photos/Af18TIqRG8k5IZEI2Acs2dZHEWvO_htrIUlPLB_jpAhzrLhCXwH46b2LAAsjHLXNXF6ta3yqApWFk1l9moX-ngLBLyPar57j9s7e61WvaXWVvUIo90CJb83pO1GwLAI2b9WoNnzWVnEK-SFryKFG23Z_vldvulXfecMp56HKsd9qmfV9-NVA4qrwrzlfL1e_M9G1yrGr2hu2DUEzRIb_GQdgrdzfFWzALaMMeM9r7r2HKfKY5_3-R9Fq9YKe68tulWEgnieenM6XW0zPaTJKQadQ7bjADN2j1OY13HoHrT1u07ptq-HqkBBKvGLNm99fXxWtd8kUdlwS-XhJmdh7X3UUAqJP3orQiRLFlRuQ2uW3oAqfrdiyarovafy09aVqUdeCRJOe7vu7Yd-PcA7Wy3z7KKanhKY/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Rafal Wojcicki",
+            "uri": "https://maps.google.com/maps/contrib/109891886036200104249"
+          },
+          "q": "St Patrick's Classical School, Navan, Co. Meath"
+        },
+        "duration": 1028,
+        "distance": 11157,
+        "alts": [],
+        "walk": null,
+        "bike": {
+          "duration": 1880,
+          "distance": 9853
+        }
+      }
+    },
+    {
+      "id": "shop",
+      "category": "Groceries",
+      "kind": "Village shop",
+      "title": "Londis Kentstown",
+      "label": "Milk and the paper",
+      "candidates": [
+        "Centra, Main Street, Slane, Co. Meath",
+        "Londis Kentstown, Kentstown, Co. Meath"
+      ],
+      "note": "Slane is about 4.5 km north; Monaghan's Londis in Kentstown is about 6 km south.",
+      "when": "09:15",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-19T14:08:39.823Z",
+        "dest": {
+          "name": "Londis Kentstown",
+          "address": "Kentstown, Co. Meath, C15 K65A",
+          "uri": "https://maps.google.com/?cid=8041701049514666150&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.4,
+          "ratings": 212,
+          "lat": 53.6278146,
+          "lng": -6.5318387,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJiRWOaD9BZ0gRpig1bn_cmW8/photos/Af18TIoXptv70uFIog-PEVeA-3_AWnPI2j2Avo0ONPmyvulL9srphElOCnYVOl3mjWOfw9KkOyH_PxKLSBRKEutvtregWthtMiLcXbtBiL-dldFZihnpJEproM6eC9aKBcR9rME0EwfwpHU4H3Uues57jFNMuECXqsV12l1bVBh-KP566FEoM6VXYfSOjW1i6GoBS1bzXCBiiPoMl-_K_rglWIHk5THOKJRXuAp3cBZ-oiJ4aU7mM6QK1DSrpgkqJogAmATv91MqNK_CiAYBsmA-qc2VsQ58tJT3DUkSR0c8dtwbCKh62QTiQojW5WnAEzXKjALG3YzogTqVS7jQmpiYMhlyat7ZvKzjhvJOPeAbsveJekhISW1pJKouTB5dwCgsucgKtLtl2vxVCsicD9tevWYSgZ2sO8U/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "John Michael Murphy",
+            "uri": "https://maps.google.com/maps/contrib/100088181013828457889"
+          },
+          "q": "Londis Kentstown, Kentstown, Co. Meath"
+        },
+        "duration": 607,
+        "distance": 10347,
+        "alts": [
+          {
+            "name": "Centra Derry Road",
+            "duration": 706,
+            "distance": 8238
+          }
+        ],
+        "walk": null,
+        "bike": {
+          "duration": 1255,
+          "distance": 6889
+        }
+      }
+    },
+    {
+      "id": "bigshop",
+      "category": "Groceries",
+      "kind": "Supermarket",
+      "title": "SuperValu Navan (Johnstown)",
+      "label": "The big shop",
+      "candidates": [
+        "Tesco, Navan, Co. Meath",
+        "Lidl, Navan, Co. Meath",
+        "SuperValu, Navan, Co. Meath"
+      ],
+      "note": "Navan's supermarkets are about 10 minutes west.",
+      "when": "10:30",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-19T14:08:39.823Z",
+        "dest": {
+          "name": "Smith's SuperValu",
+          "address": "Unit 12, Johnstown Shopping Centre, Metges Rd, Johnstown, Navan, Co. Meath, C15 TH73",
+          "uri": "https://maps.google.com/?cid=7893209267376179807&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.3,
+          "ratings": 852,
+          "lat": 53.643909199999996,
+          "lng": -6.6601949,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJPwqXl15DZ0gRX0rHNwJQim0/photos/Af18TIodkJYV55GVagZkXSnPTgUNzmLXvU5QQI-Rhz8oFF6f9Qq-VS8f7y8d79Gi7uH1JCALv8DigdcUA1DOx14SjtAUoN3Ax8f3B4Cll1JkXfOFjb31EPtaWejtV9ZFb9oLg6ouFitva6S95bSWYflLfW-BzIrgQVEY_D1UsUFGulTi97zhK3XXIaRylNouQ9j6zGDiR88rPYubbfbS7NEhJV-JNSC0AbK69-nhzTIDNZuaVvJRt8Kc3bRKZMIJIuAFnPUCFU8hjze-GzKU8gMr3pTOrmrx2334cOHUlNpVe0YKHBIcQvpHAVzYQljJEtTeMfv3qtfm6K6dTqPhjKt28e0b7kHQWn17rZK5ZqAkMp-Fbqz6jmKrgqzV8qCUgpRT-B5NFZFXo5-8K4mKBp0/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Aubrey Martin",
+            "uri": "https://maps.google.com/maps/contrib/100479684511466091783"
+          },
+          "q": "SuperValu, Navan, Co. Meath"
+        },
+        "duration": 704,
+        "distance": 9628,
+        "alts": [
+          {
+            "name": "Tesco Superstore",
+            "duration": 742,
+            "distance": 10346
+          },
+          {
+            "name": "Lidl",
+            "duration": 923,
+            "distance": 9861
+          }
+        ],
+        "walk": null,
+        "bike": {
+          "duration": 1769,
+          "distance": 8805
+        }
+      }
+    },
+    {
+      "id": "dinner",
+      "category": "Eating out",
+      "kind": "Restaurant",
+      "title": "Inside Out, Slane",
+      "label": "Dinner out",
+      "candidates": [
+        "Brabazon Restaurant, Tankardstown House, Rathkenny, Slane, Co. Meath",
+        "Inside Out, Slane, Co. Meath"
+      ],
+      "note": "Brabazon was named Best Restaurant in Leinster at the YesChef Awards 2026; Inside Out in Slane won Meath's best casual dining at the 2026 Irish Restaurant Awards.",
+      "when": "19:00",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-19T14:08:39.823Z",
+        "dest": {
+          "name": "Inside Out",
+          "address": "31 Chapel St, Slane, Co. Meath, C15 XE39",
+          "uri": "https://maps.google.com/?cid=9615295068572767850&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.7,
+          "ratings": 1009,
+          "lat": 53.710091600000005,
+          "lng": -6.542171199999999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ0b4VeUdGZ0gRalbYvOtjcIU/photos/Af18TIpdVC1g4ueeMndUMAP0NBULCunEv0cKKJPvqY_Xs7HF6mJmdIzfKhwyIVotYUpXXJvgaWU26VLlYlov-H6GiJg8j7y8dPf4L0CtodlewEM2k2ftuGeYSvwVOTkKptH9og0MLAlFHZjHK3EhaNPCFxMV5ieI22uTLXHbyh4xjP9S4JPADyEzMIkZRGekXg4juM4kkXni_Phsuv0Va3tn1QgFfvZbQBipvqeK8TWwq4HShOQFuxT0JuxeBwA5ARSI9vblKM1pmHO2BdqoQMcseJ922HWzeaP15EGeSJH7Z3LDcaHh3PD1r9nmbeVHxp0dM0uTdjVF_j4-elCukaidkisQIWg9SpI36JWT9UMxUXLPd5Dyq_70lGD02gCv5uVpvpEg1C1Ezqd5r7u2Y9C7olfqN7M/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Inside Out",
+            "uri": "https://maps.google.com/maps/contrib/106487699117928965351"
+          },
+          "q": "Inside Out, Slane, Co. Meath"
+        },
+        "duration": 580,
+        "distance": 7615,
+        "alts": [
+          {
+            "name": "Brabazon Restaurant",
+            "duration": 825,
+            "distance": 13850
+          }
+        ],
+        "walk": {
+          "duration": 5430,
+          "distance": 6540
+        },
+        "bike": {
+          "duration": 1429,
+          "distance": 6544
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "poor",
+          "note": "About 6.5 km of narrow hedged lanes with no footpath, finishing on the N2 into Slane."
+        },
+        "bike": {
+          "level": "ok",
+          "note": "Quiet back lanes for most of the way, but the last stretch is on the busier N2 into Slane."
+        }
+      }
+    },
+    {
+      "id": "hospital",
+      "category": "Health",
+      "kind": "Emergency department",
+      "title": "Our Lady of Lourdes Hospital, Drogheda",
+      "label": "The 3 a.m. trip",
+      "candidates": [
+        "Our Lady of Lourdes Hospital, Drogheda, Co. Louth"
+      ],
+      "note": "24-hour ED for all ages including children, about 16 km east; Our Lady's Hospital Navan (about 7 km) has an ED for adults but does not take children.",
+      "when": "03:00",
+      "group": "night",
+      "resolved": {
+        "at": "2026-12-19T14:08:39.823Z",
+        "dest": {
+          "name": "Our Lady of Lourdes Hospital, Drogheda",
+          "address": "Windmill Rd, Moneymore, Drogheda, Co. Louth, A92 VW28",
+          "uri": "https://maps.google.com/?cid=2298502660645804254&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 3.1,
+          "ratings": 522,
+          "lat": 53.722214699999995,
+          "lng": -6.354331999999999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJYc5nvh86Z0gR3lgV6_3r5R8/photos/Af18TIoIrOruyLYYPR50-ScbLif2sVkBoGxpMuqhGCJwVNvxR0W3xpo-5HNgpA4hafUJ6OncXkziUKAhBB3GqPf5DIiYXZWfseWOAi1YCyh4eoJtqU6vyPI-KoH0GyJJyDwqtRbSnFWS-MAYRrrQ_uZZ4Vd4uoc0gFVpCXKSPiSxTHjWcAj1O05O6YHweFKyXC0GbhcpvCUWxzHejUmm5AIRc_VYXdcktt7ZZ75ZOWmnzmf34NB9x5dviXZqDWdJBO9sAXByH6A0JK8sCHnsvZl5IjMTNKUIpKY1mUStGbeJbcTLUDKYCc8fumUb5ejImzV9AFE03Gv9LQZmrImIPXodd1aLUkH4QV0JGMlRZtph5jd3JYc1ZGoNnTZBa6w-g7fQyA-xAAbCn4oOThswLqHFlQxGXp07mRI/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Rachel Rathbone",
+            "uri": "https://maps.google.com/maps/contrib/111911198148203496389"
+          },
+          "q": "Our Lady of Lourdes Hospital, Drogheda, Co. Louth"
+        },
+        "duration": 1469,
+        "distance": 21227,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "town",
+      "category": "Towns and cities",
+      "kind": "Small town",
+      "title": "Navan",
+      "label": "Errands in town",
+      "candidates": [
+        "Market Square, Navan, Co. Meath"
+      ],
+      "note": "Meath's county town, about 10 minutes west per the listing; Slane village is about 4.5 km north.",
+      "when": "12:30",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-19T14:08:39.823Z",
+        "dest": {
+          "name": "Market Square",
+          "address": "Market Square, Townparks, Navan, Co. Meath",
+          "uri": "https://maps.google.com/?cid=7277100325640135952&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 53.6531547,
+          "lng": -6.684132,
+          "how": "named",
+          "photo": null,
+          "credit": null,
+          "q": "Market Square, Navan, Co. Meath"
+        },
+        "duration": 974,
+        "distance": 9411,
+        "alts": [],
+        "walk": null,
+        "bike": {
+          "duration": 1607,
+          "distance": 8398
+        }
+      }
+    },
+    {
+      "id": "city",
+      "category": "Towns and cities",
+      "kind": "City",
+      "title": "Drogheda",
+      "label": "Into the city",
+      "candidates": [
+        "West Street, Drogheda, Co. Louth"
+      ],
+      "note": "The nearest large town, about 16 km east; Dublin itself is below.",
+      "when": "15:00",
+      "group": "weekday",
+      "resolved": {
+        "at": "2026-12-19T14:08:39.823Z",
+        "dest": {
+          "name": "West Street",
+          "address": "West St, Moneymore, Drogheda, Co. Louth",
+          "uri": "https://maps.google.com/?cid=14345659621275522689&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 53.7151256,
+          "lng": -6.3539361,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJw6AYqiA6Z0gRgdbKQmsFFsc/photos/Af18TIoLNbTV_NygyPYpnvIzfZBqF92yjFI0pqFQYE28hMtHx7fuy_GLEPBSGB1iF1IV6izw_KMRsNPZEpXHBdB2-zbd8pgw-_LYgp48ATSU7Qzrdn5W-6fSP-PU1rego58wgB7ayHo47dR-6w7GnFX9svaD9Gb2hyo2nvnS5JL8mCruVD7Dv9eeVLpgZUXG-MCOBdUByaMwtyW4PmOWyUQHvDNFzifKi1wKj3zc41v3JoXcXbvIgBBSSlw11nEPcOC14c1KcweuJ5dZcb-ZJaAWn49eLP9GTllwb8ZM5vEwDklRj3dqVpcXobGD979PSLFBNKA-CkhCwRRuLPc3dCnTLMWB97RJ1HP54AG9i6n6IqEJrRev-r3uZMJFZEERDg3I9YRGRWEEVAzcs0kZARUp8pnROPfA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Richard Donnelly",
+            "uri": "https://maps.google.com/maps/contrib/109407912022634271640"
+          },
+          "q": "West Street, Drogheda, Co. Louth"
+        },
+        "duration": 1682,
+        "distance": 19784,
+        "alts": [],
+        "walk": null,
+        "bike": {
+          "duration": 3602,
+          "distance": 18545
+        }
+      }
+    },
+    {
+      "id": "dublin",
+      "category": "Towns and cities",
+      "kind": "Capital",
+      "title": "Dublin city centre",
+      "label": "Day in Dublin",
+      "candidates": [
+        "St Stephen's Green, Dublin"
+      ],
+      "note": "About 50 minutes by car via the M3 per the listing, traffic permitting.",
+      "when": "09:30",
+      "group": "further",
+      "day": "saturday",
+      "resolved": {
+        "at": "2026-12-19T14:08:39.823Z",
+        "dest": {
+          "name": "Saint Stephen's Green",
+          "address": "St Stephen's Green, Dublin",
+          "uri": "https://maps.google.com/?cid=11548407293250000514&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 53.3369532,
+          "lng": -6.259999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLaxzLpkOZ0gRglayQz8vRKA/photos/Af18TIrkCyV06ooQtUWbbOx_ML0YYnL-cguCUkQwT5qqSRwzbLDmZ2svB6BkR9aOQe7OwHbg04EAbu7W7k2Lvcv4WVcvrq4Nk3UzhSGX_bnAq6aWilPEk5Aoj6qw8Sgp3VwK0DLY24YPbWQ6xWZu7vuv8Q5ozhrq3qqa8gzacDdr2psbCLYp2S1kedegnRXe3xF9d9SdJcBrSwYcXMyco1fhnBZS2-O3oMWxSm3DV3okrbJUpx8nU-q1QOLz8BXpEaG180mJ9K0kE34aG4KCsU3KbEcX_JWjvdLhWm_ONMmiANrrmBtY4yf2n8efM1JefZhZ-0v6_u_3GIMOKLMExNbPGvqFZ7YsRb4HAqhwQycxavjAU5CABM2lBTiXv24w10A3PSpEZfGuV3I4KxT7qslzZyMGSw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "gary xing",
+            "uri": "https://maps.google.com/maps/contrib/110591973447521297773"
+          },
+          "q": "St Stephen's Green, Dublin"
+        },
+        "duration": 3372,
+        "distance": 47862,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "cork",
+      "category": "Towns and cities",
+      "kind": "City",
+      "title": "Cork city centre",
+      "label": "Weekend in Cork",
+      "candidates": [
+        "English Market, Cork"
+      ],
+      "note": "",
+      "when": "09:30",
+      "group": "further",
+      "day": "saturday",
+      "resolved": {
+        "at": "2026-12-19T14:08:39.823Z",
+        "dest": {
+          "name": "The English Market",
+          "address": "Grand Parade, Centre, Cork",
+          "uri": "https://maps.google.com/?cid=10249934499091137280&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.6,
+          "ratings": 11864,
+          "lat": 51.8976635,
+          "lng": -8.4750684,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJt0TfOD2QREgRAENZ1R4VP44/photos/Af18TIosKqqgDbpTfgRN7u9CDXY1mbSbNyocJ60qTOE7GoX6OxOw9pJMn1aw8mv2SbnX9vJ46S7Y1sWZelZc_N7WFF26NJ6lzY0gm-2-wlD8kW8-AhXTXVIjF8sStKimUcSWDk-a1HIbk2o1otXjF5Q7y8hbd1eO2SFEdpyRgxSrDP8QSnzA0OZQ9xHup4vFjud5KsqBXDqhH9byN2G0sE-vTBtB6IiugLURuqL8WlMtf96tBXUe_qyG2f1nrZUsIpoSRWJwJfqDVmFtqssibc7EqIt1EQsOfcljGRvAvLMnMupJPeXGj1IA9jNBeYHtbRFgNQdLoBRIQ4m7Sz4LuHm6miEicBthR_RFRGaazxOrNA1FvS3S5NaeCfp_sAWkJDwi6nJ1xp9mlit9guM3odhIgZEwvl4/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Abdallah Abu Ghalyoun",
+            "uri": "https://maps.google.com/maps/contrib/117427957812332051653"
+          },
+          "q": "English Market, Cork"
+        },
+        "duration": 11144,
+        "distance": 300700,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "train",
+      "category": "Getting away",
+      "kind": "Station",
+      "title": "Drogheda MacBride station",
+      "label": "Train to Dublin",
+      "candidates": [
+        "Drogheda MacBride railway station, Drogheda, Co. Louth"
+      ],
+      "note": "Northern line to Connolly: commuter trains about every 30 minutes through the day plus Enterprise services, about 35–60 minutes; the exact weekday count wasn't verified. Navan has no station.",
+      "when": "07:15",
+      "group": "further",
+      "day": "weekday",
+      "resolved": {
+        "at": "2026-12-19T14:08:39.823Z",
+        "dest": {
+          "name": "Drogheda McBride Train Station",
+          "address": "Lagavooren, Drogheda, Co. Louth, Ireland",
+          "uri": "https://maps.google.com/?cid=16991618753404176071&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 2.2,
+          "ratings": 5,
+          "lat": 53.712002,
+          "lng": -6.335249999999999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJFfQwYDo6Z0gRx4aFEztbzus/photos/Af18TIq-JkOd_sU6grsWuwn2OViY-S7ES5xhThK6PF21r6rjSHUfhbFubMGtnDJKWpLTvgW3lJs1yS9YCc7Jhrc2CN3Tnq7dfQUD42eV30NzflyQlFIi1zQzqj0S6Jhx9D81iMPlMZ27RHpX9GhimRzncmcHd5s_OHv9a1S6Oqf9BLp_34fMB1NmpNsgGh0-JiaYmYxglJPssm_QHno5ooGZohVQpa0e0m8tyfIWG9F8MirdPEYjyZP3mZ6f4GO1_tEE3vl8e6ZlZUOm30HmI2fCLv6guGHnHBaBqJKHVKlxN1nhnZjKA5xZwAin-mxjmz6PCoyURbUSSFhxEzqhgkb_8hPBMa9owIMPEF3XwVjaRaooUEs60p19rh59o6aUj19gQ_q8TMlfjlWIM-yxs_r1AOTrhxqY1J8wa1rM6R74o2fQYw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Dylan McKane",
+            "uri": "https://maps.google.com/maps/contrib/114880769138646957512"
+          },
+          "q": "Drogheda MacBride railway station, Drogheda, Co. Louth"
+        },
+        "duration": 1610,
+        "distance": 21393,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "airport",
+      "category": "Getting away",
+      "kind": "Airport",
+      "title": "Dublin Airport",
+      "label": "Flight home",
+      "candidates": [
+        "Dublin Airport"
+      ],
+      "note": "The trip you and your parents will make most.",
+      "when": "06:00",
+      "group": "further",
+      "day": "friday",
+      "resolved": {
+        "at": "2026-12-19T14:08:39.823Z",
+        "dest": {
+          "name": "Dublin Airport",
+          "address": "Dublin",
+          "uri": "https://maps.google.com/?cid=6129992510080414549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.1,
+          "ratings": 43561,
+          "lat": 53.425632,
+          "lng": -6.257375499999999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLxmTab4RZ0gRVfMlt7UbElU/photos/Af18TIr3nfPIGXLM1BsyX-mI9w8gIrDm_tPrOVlqiQLZ0zctuq4ItrKe-PdvOi_S9oHoSehXVtlVOXIMoNrU7z4WU44nwQyx3BugNIzKT0gyXTDRQxIYhKQD11iZhu7FHTkxojVFKIUF_naZhi_rb7O6Cug3fx7mEJGeoToX7iYIUgnPIdqPO4J_SyUh6Chs4LAhssJ85wEhyNLX3DArwmutw7KaFUESWTXEb6VKOdtxd84iU4wAzkZQJrVbXc8yPFL1WjtdtHKvMRhcxg2ZEF0ze-0QJYZ8qso8mEv5LvmO9mgrm-vdcsdMJLZpkAkYMBJ7IYEpS5Cev1VYJSE-VKXBJNwdLHyLa2gMEPm1EjZQYTxZP13R7WeMp6jKG29yyr2jHUOJ7OEv89h_clnmP8scbPOJTkfb73I/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Stephen Cassidy",
+            "uri": "https://maps.google.com/maps/contrib/114013528308167523915"
+          },
+          "q": "Dublin Airport"
+        },
+        "duration": 2269,
+        "distance": 41431,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    }
+  ],
+  "categories": [
+    "Schools",
+    "Groceries",
+    "Eating out",
+    "Health",
+    "Towns and cities",
+    "Getting away"
+  ]
+}
