@@ -168,7 +168,7 @@
         "basis": "Large co-ed school with autism and early-intervention classes; DEIS Band 1 per 2026 job adverts. No inspection report could be read (gov.ie is behind a verification check)."
       },
       "resolved": {
-        "at": "2026-11-25T13:58:49.644Z",
+        "at": "2026-12-21T13:56:39.791Z",
         "dest": {
           "name": "Scoil Mhuire, Coolcotts",
           "address": "Coolcott's Ln, Townparks, Wexford, Co. Wexford",
@@ -182,12 +182,12 @@
           "credit": null,
           "q": "Scoil Mhuire Coolcotts, Coolcotts, Wexford"
         },
-        "duration": 46,
+        "duration": 47,
         "distance": 188,
         "alts": [
           {
             "name": "Scoil Mhuire, Coolcotts",
-            "duration": 46,
+            "duration": 47,
             "distance": 188
           }
         ],
@@ -228,7 +228,7 @@
         "basis": "Named among Wexford's well-placed schools in the Irish Times feeder tables (South East Radio, Dec 2019) and on an older Sunday Independent best-performers list; no recent percentage found."
       },
       "resolved": {
-        "at": "2026-11-25T13:58:49.644Z",
+        "at": "2026-12-21T13:56:39.791Z",
         "dest": {
           "name": "St. Peter's College Secondary School",
           "address": "Summerhill Heights, Townparks, Wexford, Y35 P8WT",
@@ -238,14 +238,14 @@
           "lat": 52.3352216,
           "lng": -6.473201899999999,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJrbzUybEPZ0gRxIduSWzoC90/photos/AV-0GLedkPmHA_uLDq5Y_AXRZBFXXaef04l5dD9zbdCJ8h7h5dwUU2N8Ok2Vtsypu6aSxv9Mk8n9GhDyUuV24y_0zpWCuWJhKLUD1HYTgH-GL7RIwvTzUdogcA_L4A3tRTB7v7IRIApaEyUtjFpmLyxevRsiY6nOD4hUP7pE4cETsDEk7mz1WdOAduVubj6k137xAmlgKrq6wSPDih-HyWw3eb922RwcUNnS1KCeE0-cFiR8BLf7YM9uTK7DWb-QS0QW-uiL6XveVxjKMX_QCZrSfQswt0YeOwGmcH-7xRQRcAOD70K_7WYKpzPvCMFUb5tW-guEYe1RMrviirPRLCYEASCo0TKnbYnhXimy4S6lyJKvRmI8TNceupGjuP12vhghut5dpsS1h7cymVMHiV5_Fd1YbyY/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJrbzUybEPZ0gRxIduSWzoC90/photos/Af18TIq03_upE3v8b6CSeJjztZNqrEsnLII5lxr2BacfhxeSb-VoORlr5F0tzacNTrQVQPipa7lJmaniTXuFKXbMBG3bEM1goAUlXZmLsCYYhXzIeqaVchxDsF-7ru9mZ1N2gjWy4YH_ff1Qn4ktoWNKeU7Jp4Uoqv8NWan4GvxhVki3908NzartMHmn8UJN98l_Hqfw4_oRmleUmmCRdscqzFDLej_uo0-ZqBxIUihOO-O05QBKdZEEPcPtY15047-FWjfPdkAEEWvSZ7gQB7TnvPiiuaQgHKaVN7vaack7_HJFamS2z6yO1FBoauoHO9fcBRttcOltRZzS_nTHCORmQt5zu6VEUrIZ0gtCqrBP-M6oQjFOdY4jms8Hq-iMsquMLzMx-4RsL9I0Yzr3Oj0y50sYmHw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Mairead Coleman",
             "uri": "https://maps.google.com/maps/contrib/117150877286568789860"
           },
           "q": "St Peter's College, Summerhill, Wexford"
         },
-        "duration": 233,
+        "duration": 247,
         "distance": 1662,
         "alts": [],
         "walk": {
@@ -281,25 +281,25 @@
       "when": "09:15",
       "group": "weekday",
       "resolved": {
-        "at": "2026-11-25T13:58:49.644Z",
+        "at": "2026-12-21T13:56:39.791Z",
         "dest": {
           "name": "ALDI",
           "address": "Newtown Rd, Carricklawn, Wexford, Y35 P5FW",
           "uri": "https://maps.google.com/?cid=663382016147153261&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.5,
-          "ratings": 972,
+          "ratings": 975,
           "lat": 52.3421842,
           "lng": -6.4913864,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJk_eqO6UcaEgRbWHVzm3ONAk/photos/AV-0GLcoqpaSdUc6OJ58PLvXTcDThdzrxUUPiusUCFCfRO_EeRlKoJ25czyslH5w3yL0TkkhZl-Yg2tuI9iHB4UEHm6-KIOECH6rerm7J6Z8kwqvRLDh7AzOCrCSuQg96bIycphCv4Ukz41NzBYUEdo0LDSkVReSNX7NFAY9pJlyLvxcvBsc3vcaudU6XTAXM4Pmdtfh1RJH7xd3C4mkyyjapzE4IKLfSQG5z28ew53YTVnfjmcH147FlVY_563o0zrY3XSf7wLqBKAdtrqqO5txlIA9XxmoV4rsCrEYaMJ4Q2nJHlz5cWL-avEKpJvpbvb_aG4giFT0zwpBJG_G03h9geckqIA-RY16f0NjBi9l0QW-JaEG9kXyT1jeQ_J5hViMIphDPdPhqj0BuFAR8958xWjpiQhV/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJk_eqO6UcaEgRbWHVzm3ONAk/photos/Af18TIq7t2_8WOuhshT41e2VsmYJEyAnAa9xLYgg9VA9exxoeT4zD-DQA4rypVQnl4jYLaKsPOZrlM1TSnjP-7K0Ok0qqgpHQ_GuMKLsT-dxIuDs8O1Ao1AWRi1IGhce2ak7xbI13HCAQOzHtlFJNi-oHOA_-IZ0gWPTBJPlOix8aYYsZimM9BdM9C-lt6Fa2osJLHP-wunTWrB0DLG3WmZrSkAmmEZBfdTVc63WWlGogj-QqZ5snmvsv0V5O5L7SyJ4zqJ9wV-NO5xBWR2z1PlM9-4NfKrXX0pwKyH7r63Q22IBrDtMct2hU20Gl-n-VacDlWYb9voYEvDtVvPPXlUuBcKDpk56cDbDuUJJa7gV7OyNU0wzrmJBqkrM5Uc9dZ0CrLLKzKIeq-vmmCNLl7i9W9HFcrxX/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "adam a",
             "uri": "https://maps.google.com/maps/contrib/104601303061045360743"
           },
           "q": "Aldi, Newtown Road, Wexford"
         },
-        "duration": 251,
-        "distance": 1541,
+        "duration": 287,
+        "distance": 2439,
         "alts": [],
         "walk": {
           "duration": 1259,
@@ -336,34 +336,34 @@
       "when": "10:30",
       "group": "weekday",
       "resolved": {
-        "at": "2026-11-25T13:58:49.644Z",
+        "at": "2026-12-21T13:56:39.791Z",
         "dest": {
           "name": "Pettitt's SuperValu",
           "address": "Saint Aidan's Shopping Centre, Slipperygreen, Wexford, Y35 XC42",
           "uri": "https://maps.google.com/?cid=1188023394813046393&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.6,
-          "ratings": 928,
+          "ratings": 930,
           "lat": 52.332220799999995,
           "lng": -6.4678036,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJYx-eFGcbaEgReW6vsPu0fBA/photos/AV-0GLfAckvlEwRScVJ-YfRdjHSP8tq_OnZoCv8L4JaXv2uCAFQj5VBiVz3VHg6FL0MAT6PwihSSDqiJyGenZDPnp5fzoZa6TBIvlxFRxdH012aU-GqPBMoWemQmzOX6cg71Mbrb_elATq2djVBY6TfVyvc_HfQSMFNBYONHZ6ybOTX0wTqqPtxZN_zUzaOcMzlADdjK8wLq_wpeOjLRnSenJDAJWm4591nvpsMCWv799bNp1iVY3J5ByC_wEA0ZFIWhcOSQAjFkC7p4dZO5AsgmvArk5qNgbxPu6aXVZTgDimPVKsR6M4dGrtg-b1CVr5EQF3xUE3l6ENOkh-kRtJEUVp7mTfuDbNR1fAThfiT7CbjR_Vrrl2fTXc6BF8POMHcP5MPnrmoqBuptz6MNjwQgTYinMDw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJYx-eFGcbaEgReW6vsPu0fBA/photos/Af18TIoyyO1Jx3lM1cHA1wE_vMuGXdNy1-34C8UbQOt9BnLBWQfHepUYL9T1MWLLxmZnSERy_IwTvVb_FKxov24WtKqyUCnAl38KhVGpmnjki3qErxXrEROW3H2kG9Yt-x-mF1ItEy_Rh80FPI4tMZLjVtMBPZphxsmsc4B4wkD0noA-QSNJEgX8Mds92SQs_6ap_9VKBjaXofiSyuy8OxOZLkuDisIqzV69bOlptC9WTcD_WBXWc-A14s4-PSUJ52qbVy40J-WD0a6aNIWrVBBoJMUa93jUfUDD__5Dlg-Ha8iMzhav63Yt22LeF_kG1JT3ch8jgCg8_9H1KoU6rpHpW_FiMd9zFekVE5wWzywHfLXYU80DoUx4jeDPGrRtZVOdldAieGOmjJJMMx40FyHV3Iwg7AY/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "R Meyler (London Living)",
             "uri": "https://maps.google.com/maps/contrib/113142897839469215255"
           },
           "q": "SuperValu, Wexford, Co. Wexford"
         },
-        "duration": 347,
+        "duration": 360,
         "distance": 2282,
         "alts": [
           {
             "name": "Dunnes Stores Redmond Square",
-            "duration": 388,
+            "duration": 375,
             "distance": 2042
           },
           {
             "name": "Tesco Extra",
-            "duration": 432,
+            "duration": 439,
             "distance": 2892
           }
         ],
@@ -372,7 +372,7 @@
           "distance": 1871
         },
         "bike": {
-          "duration": 421,
+          "duration": 420,
           "distance": 2039
         }
       },
@@ -400,24 +400,24 @@
       "when": "19:00",
       "group": "weekday",
       "resolved": {
-        "at": "2026-11-25T13:58:49.644Z",
+        "at": "2026-12-21T13:56:39.791Z",
         "dest": {
           "name": "La Côte Seafood Restaurant",
           "address": "Church Ln, Townparks, Wexford",
           "uri": "https://maps.google.com/?cid=1505038874505819357&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.7,
-          "ratings": 517,
+          "ratings": 518,
           "lat": 52.3388515,
           "lng": -6.4597218,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJ9arzjUMbaEgR3bQS4OH44hQ/photos/AV-0GLfqeuMvbmagLay_m13yu7gFAkj0B4iAKFm58jLgZxHDRrw42zJnPAUFDUCaV4ZlZYK717r-IMOD7Gho-8Y0XdJLIk3HrG4p63aeYG0ha9KRTFQe3xqLTN5dy9uFd5m6SNl6ZdJMAh3TMNYn4oHA6--fm1noTgU6j5ngxy2pH9mYQFrhtuelN02x-n6EUUCuGdY_Zqcuvsnb3da4D7h-LC8jUx3ApQK79o5Mtxp_bhspNjNkIA79VFTQ01YvbXpANFCQiAX2fFrZ_ygtc7ra2YArXbWGG8SMP3Kjm0rRevmsZJEdklTTKiE-lqFHKntD3-alh0-pT1mbMQbIb6qVK5tFPmN6o4LS6Cpsbm6hRVx221lmRKM7CxUYaoBQyDMccPxvFMt8CTB-QqYBvQCMHGUNDPyZTcw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ9arzjUMbaEgR3bQS4OH44hQ/photos/Af18TIqng5FkJZQu49efr8TVgm67oIGbZtzvARf0opVyTeKoK2XQpfgshM2XnDJzF_C7A49EK2-r_5aBl-GifNk5JlyziQFnGs1seugCngUVroGtsojeTVkXCasRscts9Ukh_DfkvM8LC-B8mkCz2baNA9wAIuDGAm5kWk1-iGXLUJilX78kquLFfEg76VQPDlCO1fhQCA5LtLRgfbBUNgwSl5_xiYbIQ9NSA-3BK00ikpJE2TIYVp_zC_C5xx3O09_XMClJrjbUjjD0UvWiH4T-rLgLDNJ3ni41cUtE6LTmdsY0zVBO_XTJsaTMe7JrPk2WI5-Zb9EKniWzXuUPRIxwPCzwxdY4PhQk2xsdGj_Sx7RslmVcYsM-YZUZ_totVPDSZCnbkjXyDttpvhLHhejVCMYMM41BOx0/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "La Côte Seafood Restaurant",
             "uri": "https://maps.google.com/maps/contrib/115880974753039579345"
           },
           "q": "La Cote Seafood Restaurant, Custom House Quay, Wexford"
         },
-        "duration": 441,
+        "duration": 434,
         "distance": 2607,
         "alts": [],
         "walk": {
@@ -453,17 +453,17 @@
       "when": "03:00",
       "group": "night",
       "resolved": {
-        "at": "2026-11-25T13:58:49.644Z",
+        "at": "2026-12-21T13:56:39.791Z",
         "dest": {
           "name": "Wexford General Hospital",
           "address": "Newtown Rd, Carricklawn, Wexford, Y35 Y17D",
           "uri": "https://maps.google.com/?cid=2703091205570474847&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 3.4,
-          "ratings": 213,
+          "ratings": 214,
           "lat": 52.343234300000006,
           "lng": -6.4831372,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJ1SE5gKgcaEgRX7OCPyFPgyU/photos/AV-0GLfzTP6GHCu2pH9APnoFCN_g45Xq9_05zlt_db1ED4rgorrYWtDRV0xq0ZJCYi6oHajycc3MEXbAgnPcy3uIErm9OIZh0hnjKUqy7n9ApbiJO0scMYAlwUuQGZM0TSPPUSACgjXgnXa4Bv-gujcj5Ihj0Ok2c1lxf9W1hpxyB2tSnKgyR_POKXvHdthOdgu7XiY9ASMC6SP67wkR3TjOsZeL49pzB4hyUbosduuiW6DnvG_Lb7ArCsC4mDmbf7bHfLoFYxA-im91Ea6fhyogrD5rKoktaECqsGLdY3cACB2qscBMVaSy8LM-JOrINbhAJ3RM22ImdjXT_M1vs7hB3FNCLqng3PeEXiRh91ewbzaAGQkMi2ZoNTeY3cDZJihAb7-M1koVI4mb0hffgVq3IPDDvitORpk/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ1SE5gKgcaEgRX7OCPyFPgyU/photos/Af18TIqLFK0WAF3UUUdBLehtIFPrpeDFBhGGrfcFk9H6PYUq7nXt69pSbEgho-OOyyplAVS0isfhh5YcJevqPNQHuhI3tCWuFuJg9Al2Hi5phLhHGNFT972E0BhkN9Sk4CbwbX9Bp2Ep_XWP7xPMF-JbSaorJPgQkS1V96f3dahj3JQ-0tJh_48KrgWIz5hu3W34k4ABxlPe-PjMNv0mx-L7Um61w0id0MVgdUdnNZVISGesbT3qjjyFA9afp0uIvrdAZ79rJuwN7rQ1srPW31Kd5yni1GUOXw6RdofI__nO-idlTwc0QUcEFyTdXUUGDWKRwdML8rcSEXSz6L-wZvLxAps9XoqW2k0S9DjcTGEnfFAU_nsiofIx0PLVgWJQ34GpxIC96C2jUicF8NnxhWW__VDfc_cg0K4/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Keith Kennedy",
             "uri": "https://maps.google.com/maps/contrib/116833290017099661719"
@@ -507,7 +507,7 @@
       "when": "12:30",
       "group": "weekday",
       "resolved": {
-        "at": "2026-11-25T13:58:49.644Z",
+        "at": "2026-12-21T13:56:39.791Z",
         "dest": {
           "name": "South Main Street",
           "address": "S Main St, Townparks, Wexford",
@@ -517,19 +517,19 @@
           "lat": 52.3365693,
           "lng": -6.4602719,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJG3YnU0IbaEgRD1PAUbWFsHA/photos/AV-0GLcKa2T2yOfMOGA-RJIoyU3OIwsJ5gTnLU9keAD45IQTl4GRW-81gfpIqd1WnCtOgb4bDp5pKA8RnR60vnRLtxgOUHceNXGWc9qRn_5MBhEgMdxuTffqeyAPya3K0kwi4EYf-IXuooDQjI5R35bCk24S1iDthM11BOs6Fd2L6w2RwjnRwwyUEGCr2uXVSlNdcSdnIdue67oOSq2Tut0q1KTyOfxeVj2iDdi3e0G70VOWAUK26BznehyFGjcF2Tc9pWYkp2LHugX9mACYUauO4ngv9A93Qk-WgTG0IFKDJVmupX5WigXqr5uDNyUC99SbTXuePgY2OezL7m2iPARuRAe5bW1RoV4KE0wYmQrk85cLjeCG98jxWaYOPx_FLX95sZl63dykT6Fc7PScrax-rEph9ZI/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJG3YnU0IbaEgRD1PAUbWFsHA/photos/Af18TIpJnctwohMsf9OMmBPf7g4dJXWHJ8iesskQ4PxH9OU-akc9i0HYe9PKnbr-sskuof91BVbxd6qQvKnQ2g2Jsg11vzTOtyuuI-Z0iHoO4wETqKDwmNoSmgRxS-wnQtN3HzGHg0oh-eePdHLVFLC1ChMIm9hxUYySH0Y68m15n0sBRujsj0XsJ5fblIdQcCIXSTENUd_ftEXBmmsTft8jggl29rWfEfOkLkzmIfPoWvzIzebuU5u5y1FN0n2bUBNbW_IQtzcfB1xG6hir62TBq8eY8140xxhybbJPjku3udXRDykmyXvJxk5doCS61tvo0l3oH_Gck3X_xrgkZz1gyW-vuvw4dQlPE7kKrncKFz6zwZimf49WhUOjt9Hwv0-k7IH_fIdtyQpKRmNvbndyFmtKxSU/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "thomas doyle",
             "uri": "https://maps.google.com/maps/contrib/100519205669827056483"
           },
           "q": "Main Street, Wexford"
         },
-        "duration": 385,
+        "duration": 396,
         "distance": 2511,
         "alts": [
           {
             "name": "The Bullring Market",
-            "duration": 561,
+            "duration": 517,
             "distance": 2530
           }
         ],
@@ -566,7 +566,7 @@
       "when": "15:00",
       "group": "weekday",
       "resolved": {
-        "at": "2026-11-25T13:58:49.644Z",
+        "at": "2026-12-21T13:56:39.791Z",
         "dest": {
           "name": "Reginald’s Tower",
           "address": "The Quay, Waterford",
@@ -576,14 +576,14 @@
           "lat": 52.260445999999995,
           "lng": -7.1054606,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJ4_w6JTW_QkgReBpjzTJuEPY/photos/AV-0GLfYMGL_Wl3DU-rwbB5sIooFvQ7uLH1ygktEku-L98_ZhnyBZpssK4wsJltNIAkUorulnwwzXJ9MUFa6TWcQ_AsaF4qSV0CcuC7I56tcHZyhaKvFpTJS1PCfzq0VSOQKRnnBd0YCqo-zTmUD8ikp5DsMDj6BYQwQYkOZW58MX0uWfF_OPZXLuLnFq4rEeB1omwCPc4ybqtJEH_OZMvFe6FR0S5w_y-2M5tyaMU_KcEcrlPQLJzPYKcsDryvy4z89jS4vGNjlp4D8N7h3QjT5R-aX0-4vQArPsWRpCSHshi5IAeQW4sTITb1JfeuQyXlOt_Mo6gd40bG7K5_bZhm15oFA3qElKHRUQiydTAvQtvM_avc8NBkD4yqNs96Q9HjhegqwpZTxyp2pSVYapAe3633Y7WW5/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ4_w6JTW_QkgReBpjzTJuEPY/photos/Af18TIq9a6YT-rEfqe6TA7rYeYym_f4BW_KnzuUKzi1xRaU-k7pll194kHyy26ZsjhSN4RtkGECg4fvSZ9usDzGuSk6tldlDDRstSUyaHamaH7vXvnKFXO_j-tedEzV53kIvXEM31EJR-uYU6NWnnp5ZiSJ-gcOvAnhMkqm3bBilgOqFSU0BUS1mLmc0un5Z8Kyp2LOzGi227-ukQg2hE3VQngpR_-C7VqsOsUaXu30XruWoQqSb2PhZ2nq3mg_oE8yLYze16TcGGqrYcw_HZB8WBmuCmT-lHtHlmcojyRu-R18QR081zX66Tu26ko916eK-XJ9DvQwqUZzxGd3gQ16f4ql7NfrOX20YIJ8A1OMVysbVn1YC0lBSFHbRRYam2A-QU-OBkTGhNe6p_4yoMixbqAfZtiew/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "THE EXPLORER",
             "uri": "https://maps.google.com/maps/contrib/113768639315364178628"
           },
           "q": "Reginald's Tower, Waterford"
         },
-        "duration": 3253,
+        "duration": 3251,
         "distance": 55481,
         "alts": [],
         "walk": null,
@@ -604,7 +604,7 @@
       "group": "further",
       "day": "saturday",
       "resolved": {
-        "at": "2026-11-25T13:58:49.644Z",
+        "at": "2026-12-21T13:56:39.791Z",
         "dest": {
           "name": "Saint Stephen's Green",
           "address": "St Stephen's Green, Dublin",
@@ -614,15 +614,15 @@
           "lat": 53.3369532,
           "lng": -6.259999,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJLaxzLpkOZ0gRglayQz8vRKA/photos/AV-0GLf7E7JXrkk1TL7xuyzW3POo95qbujtfxkyTd5yj7P6oX4FvrPdKvAxXdMMWRNnI6QxUCgU3xyBCWgS62PVhmbwD0PCPFSagCjvN_BtphiRJAJl27YYDDdmK5Kz89Z1IQXGNVBZJ5nSF73PrYpzbZf0v2XH7teho4YKx8jjrcWGDG6Uu39w6JQjHj3MFM3Mh92reB4Lv8dfOhO8MmiQKj67sw7enE2wYvA6KyCWUdv9s6WshIgMY8Z9xURjeugcatNQy4mdyq9y7bzBlGd5C3foNZFj6EoaQb9W-q6xOJoO25ei0JDilb1WmnYDfQ5I6dA1FcyhVnYw8mTbGiaWtoSnbtVlBMVijckSfknf6SCfsxYQ4SmskK-KheWA6dPBtnhrVPf2n0etBrSC9qKJyPn3OOQ/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLaxzLpkOZ0gRglayQz8vRKA/photos/Af18TIp6EMteZKVCq69aWlNBbApFPAECFSea79lLLCwbtFJwjFaZ5XcIkKR07LIG34svRGxQPHQYyUCnTvnJIKgboF2-Oe8nqM19b-HmENXXM-SqSyaJlh8k2bJf8v3Ki1k6sR4ezv9u2ACNf6I_fZXG0Dop3WVIAtjMLO7xd4dijRLvgNZCJ1XbkuOUEquogRB2QxKezbLNQmHeHdBiaiH3eT0R_X4oalEG5WD-JkxMlAThZOGcCUCzwOAQHxtZ4PpYCxQcd1f5RoN0zYKk9PpUb_U_0NY9BM2AfjfJ-xjQrZ783uLRV8LeKl48Hs7s1QeciKLx5awVIMOWzSK2xmmtz1FeBLEe3SjuQPdIPh4-bcrx2p_T5NM9xw8wQJ5NXZnoQW3eDoxNTpaGds_7kAf9ZX-lHw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "gary xing",
             "uri": "https://maps.google.com/maps/contrib/110591973447521297773"
           },
           "q": "St Stephen's Green, Dublin"
         },
-        "duration": 6463,
-        "distance": 136567,
+        "duration": 6503,
+        "distance": 136277,
         "alts": [],
         "walk": null,
         "bike": null
@@ -642,24 +642,24 @@
       "group": "further",
       "day": "saturday",
       "resolved": {
-        "at": "2026-11-25T13:58:49.644Z",
+        "at": "2026-12-21T13:56:39.791Z",
         "dest": {
           "name": "The English Market",
           "address": "Grand Parade, Centre, Cork",
           "uri": "https://maps.google.com/?cid=10249934499091137280&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.6,
-          "ratings": 11818,
+          "ratings": 11868,
           "lat": 51.8976635,
           "lng": -8.4750684,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJt0TfOD2QREgRAENZ1R4VP44/photos/AV-0GLcFBZTHk9rcPonjZLG_BOFltiASIA0XZ4nOOTyilMB_VmbhDP-YS9CJKq2vLSTPT4qeytUst_c7Hcxv87foZahYOrwl69eUfO7lBziZjHqZL_kleCMUoi8Jf_mb98skCQFIXx-mDVkzXfRyZurEJlmjg2GvFGtVECT7oHmxbEVpQYjvQz6maFeSvOEYoMwYmPnl6nLKCSz8WKBZl1Dy0y-gMaaZcCq2HDXqHX68jyvROOZYtrfRlZzs51d0J3g-73NyEZgf54ewshF72QFvhLdVNlgw3GsBGalgm2hsiMfK6HHeZQZj0y-p3AaDQMMT-JWSJsLp3keUTH2pNH4_fZdKZ171Abk7GmAdY0XIjnTl5WAWhOjUCy0C-ceMJBHybRmjSGKD5C4i294F7dBPx4ngCm57MM0a8gJV-shJPvLFyg/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJt0TfOD2QREgRAENZ1R4VP44/photos/Af18TIp7ISKimzz6W-kkwn_cSHVE3CWeL5I7toDeg6Mrrh00hcFlQ101N9bSEjKeDkbPtaePQ8vXOjz9fLtt6jD1umi69qssi0_9bndsSOW54_LkZ2YPd77eS--xfr2MBJMMLMq_eeeR-IYwjk6kxS-vKwWIPBLDvZc7ovaJBfBO3gss0IBh5zR4BeA5Yz8Nprfsgc9ji6TDw5dTYkmVgJbxMp3wb_zXkmmZcjaGj4Id5ZQPHBsrVjZpmI1s3sNmTfU8LRTXifOJT4VeEL-a_djFmLIcSLQ9spjgwULgXIQ3MUidz5E57oq7UrXkiPLzPhZuEfPEksHP1ss4H7eOwE_hMwXyrnZgpG3ccNNSZRERhB89BQ6GLlzKguDo6bGIMnETB1bA5d0ejXlCPnFsIlbq_M9zfPw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
-            "name": "helio paschoal",
-            "uri": "https://maps.google.com/maps/contrib/113462965105827515045"
+            "name": "Abdallah Abu Ghalyoun",
+            "uri": "https://maps.google.com/maps/contrib/117427957812332051653"
           },
           "q": "English Market, Cork"
         },
-        "duration": 8733,
+        "duration": 8681,
         "distance": 174221,
         "alts": [],
         "walk": null,
@@ -680,29 +680,29 @@
       "when": "07:15",
       "group": "further",
       "resolved": {
-        "at": "2026-11-25T13:58:49.644Z",
+        "at": "2026-12-21T13:56:39.791Z",
         "dest": {
           "name": "Wexford (O Hanrahan)",
           "address": "Wexford Railway Station Redmond Sqaure, Townparks, Wexford, Co. Wexford, Y35 FC62",
           "uri": "https://maps.google.com/?cid=4263746221154084344&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
-          "rating": 4.2,
-          "ratings": 73,
+          "rating": 4.3,
+          "ratings": 74,
           "lat": 52.3433383,
           "lng": -6.4643597999999995,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJDVnuREUbaEgR-KVNDJneKzs/photos/AV-0GLcBdth6MZA9va-pzS1qqnkDKzuXY6Odvp1WU7DOEEFZD8IGksonsfDzPQs7AQgVLYlHfRC3WsuWoX1dVHDO9fpzqiNeiQvwnWZMrRajtZeLZ-rYHrxNXgrASK1XYaJgi2CWj6sefb3QXTMQ_yUM2S3NEi_ysJQcI5U5HDf36BnEP_H-iLDypk9I0GzRcCneNJ7IXrUWlj_iyQyKZ93h5SJJcS6pyu6gGQJTlNKjuzI0X-oOU2R5f4N7fWV-KcaTJMpgtXFioxFrF0VS7dsi0uOqTYk2gHi1CiwWykFePhGQtLC8dJCwubFmQX0FJgp7JJ5TmpD_Mb8oRe57BoGO1kOTgFiqB9KhVEt4y1BzUatqhWQl3l7qfbm2hEViIRNWSkEVpIENqFTrd8_sSINHQh6y_tg/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJDVnuREUbaEgR-KVNDJneKzs/photos/Af18TIorLOHMGwk6-Y7vvHh-L8huiI5IEdY203awAwDvUNmCx9bufhqFDZjXixEyXEO1LGCFB8dgV6pLgYJPi2YGNW3aE3lGUapJreHUi8Umpv4KM3vcI0VAN9anzISUzVRADAxa9F65lng2MSCTeBh_FFiFmaHNWdGq4VfZ3Epu-ynUBD24VY0x5VnTzQPqLJFWdwEhl2fCZXcSEtiB6K1RDNp8bKnEh_C4VEgP5z-CUYzsMUYZbwewWWRA9Wt_YPEW46Pi1ea_qT0WJBycwR553Frxl1wMI90T0-t2jU_OgzoZL5Myx8shvnLTK9ITKLR9FayvYOI1IG3xvaswz6e0YcS7Sx3tVXLFNw9J8KTKLcMusZkJw0BaGgLydrbQSYX4HE1HlrBuayn6cmGIIHtVXtqo-ZU/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "スタバカ（SUTABAKA）",
             "uri": "https://maps.google.com/maps/contrib/107705833309561868785"
           },
           "q": "Wexford O'Hanrahan Railway Station, Redmond Place, Wexford"
         },
-        "duration": 264,
+        "duration": 267,
         "distance": 2011,
         "alts": [
           {
             "name": "Wexford (O Hanrahan)",
-            "duration": 264,
+            "duration": 267,
             "distance": 2011
           }
         ],
@@ -740,24 +740,24 @@
       "group": "further",
       "day": "friday",
       "resolved": {
-        "at": "2026-11-25T13:58:49.644Z",
+        "at": "2026-12-21T13:56:39.791Z",
         "dest": {
           "name": "Dublin Airport",
           "address": "Dublin",
           "uri": "https://maps.google.com/?cid=6129992510080414549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.1,
-          "ratings": 42944,
+          "ratings": 43608,
           "lat": 53.425632,
           "lng": -6.257375499999999,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJLxmTab4RZ0gRVfMlt7UbElU/photos/AV-0GLe8AC7MxoibbjkSyzuRxqsETlfEHvsL11jm4RCS7Lz58ib8uyHw64EncYnokdzTh5tdXVdo6sD3WrdTQxBb4r_PUz1O3bqVmLhR9pf5KmVswVFizs_yXQSQKsRbSsVj1hAPCCfNZJQYk5Sgqpi3Ed8mPalgKmmp6aY0TFwjVPfOYeKwI4PRTnRtok3hoajiu0C5I0fYZRAQEgFMpyO8dwpSfTc86BbOLg-pxANS-JJIvJAYjFgb7ocaeWPJ9bFvUlRvERvo_AUzR1T--KrVJRZjTHZucMb-frZmWU3Y5Fi9baZMb51gBCp0rgCaHJOE1VylU3IRpuAirlxX0QH7YQJWClKldgprtzbZZVJMP7L4vMCI1qGQKi3sbvNl4VvHUveIkLoRIgyc0hQaOw1dE8cnGMY6GxY/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLxmTab4RZ0gRVfMlt7UbElU/photos/Af18TIq3A_4GFng0_0YWI7DQNeKlywHtUDDjJCB1BfeRWgatjmJZ5_KOESOzDKEj8NvLd26LMe0XcZprOTWxWhbBcg_nurroXDLaIprJMs5Q29HPyTPt7XQ-2ZvuaJOLhykBCuGGAtW50wgWbX6YciukIOH80DwMO5NEkvKZiLhf9hYskT2gRW1F_rqii8QXISEoYv2q49rcTboR4D_G2XXKsSHoVgIvvLuJRU53OZcaxBo684peC8jho18d9VPpAseJHHVmrUOXuJ228_ThGWWMgdgOoXRTnfchVS_h_AoPjNokZVLjhmnNO6-HO7T-9VStkeac9TXQja30YCwO5CohOmFnD87HkJFrBM9KMYY483QE3hpGXPbsRnhqqtKlb6fCICPBMDE_TufMzG9LaMJb0lvCrqy1fjQ/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Stephen Cassidy",
             "uri": "https://maps.google.com/maps/contrib/114013528308167523915"
           },
           "q": "Dublin Airport"
         },
-        "duration": 6549,
+        "duration": 6578,
         "distance": 159862,
         "alts": [],
         "walk": null,

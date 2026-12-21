@@ -208,7 +208,7 @@
         }
       },
       "resolved": {
-        "at": "2026-11-25T13:56:17.752Z",
+        "at": "2026-12-21T13:55:49.326Z",
         "dest": {
           "name": "St.Colmans National School",
           "address": "Clarabricken, Co. Kilkenny",
@@ -222,12 +222,12 @@
           "credit": null,
           "q": "St Colman's National School, Clara, Co. Kilkenny R95 YW73"
         },
-        "duration": 159,
+        "duration": 156,
         "distance": 2066,
         "alts": [
           {
             "name": "St.Colmans National School",
-            "duration": 159,
+            "duration": 156,
             "distance": 2066
           }
         ],
@@ -259,7 +259,7 @@
         "basis": "St Kieran's had 100% progression to third level in the 2023 feeder-school report (Kilkenny People/Irish Independent); Kilkenny College was reported at over 100% (KCLR, 2016 tables)."
       },
       "resolved": {
-        "at": "2026-11-25T13:56:17.752Z",
+        "at": "2026-12-21T13:55:49.326Z",
         "dest": {
           "name": "Kilkenny College",
           "address": "Castlecomer Rd, Seixeslough, Kilkenny, R95 CF61",
@@ -269,20 +269,20 @@
           "lat": 52.666671,
           "lng": -7.2506926,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJgyHN9Os7XUgRjZR_s31FzUw/photos/AV-0GLcChHHHv4TlEX0PEMQk4vbFj7ur5KMMUSPm-vd6mEAdCbbO1dmm-eo9lEa2mPeH7VeGorExPh_PL8KTeGZQQRJhZJnwzB3mVskMjsNRHtdLUoNsQ47apOR7xW7FaskaUNMKWaMNuMaKlEL51bOpd--bGcxOgAyaDBzjioRFrOuOyHQcb7HHLGmgg4GaCpbsN5ixe3G8Nz55ZDOHyYd5v_YDr-ZXe3ddIeYZaZy-oFVg4yPs6HsDV9ywHqPj1RIbf2nbMPpz1fGO_LnaHQlfXvfHA1EVcREeE6CWfogdUQkKa0ac6rJXJBZ0CzNTN25G6rhvktJV9c8o4LTvScoaLLQh3e2AztrvjqaY4arfZXc55f54wZda9TD4n8ljl68V1Ms-nTavDyM7ZHc5nCkm1d5oFDE/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJgyHN9Os7XUgRjZR_s31FzUw/photos/Af18TIqqgssvsKnHRbmOzhFIT_LXiehyloj4aG8wY2V2xEIAc22WnQ2wxOOykyD1eUfvUYj6S1gJMqCYz1Vrdm9WAyyU2slc1VI5yDNyelnGdiMkb_5gEC-JnN0wMTYR-R-DfRGnwg1JpLZJW4oOxDJ00jPAJPgvnrfxnQv_R5YKPj57J-SLWdcdRNPKQZLRK_BI6cc6uVvO587jv9rvpaxnDGT7Ub2nTTEx22LsKyj8CXRnTViQt3VhJDtitI5EbI0AFlSywbXE60gN6Q5nzmOuz0o5oXjfqmKRLR3zDCya4RubhQYKxDtnxGmROXMpYDp4ofLD4ZKwVUSJNAu9qE0p7lfa1iBOetZb2FZ9TcLFI-RYbdx4yKmRxlJVALlvCE3ydAlC5hoG8X5cso6JgMcIeBgRKyE/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Murt Larkin",
             "uri": "https://maps.google.com/maps/contrib/108182887592962117817"
           },
           "q": "Kilkenny College, Castlecomer Road, Kilkenny"
         },
-        "duration": 1054,
+        "duration": 1057,
         "distance": 14636,
         "alts": [
           {
             "name": "St. Kieran's College",
-            "duration": 1081,
-            "distance": 12886
+            "duration": 1100,
+            "distance": 12881
           }
         ],
         "walk": null,
@@ -316,29 +316,29 @@
         }
       },
       "resolved": {
-        "at": "2026-11-25T13:56:17.752Z",
+        "at": "2026-12-21T13:55:49.326Z",
         "dest": {
           "name": "Applegreen",
           "address": "M9 Exit 7 M9 Exit 7, Jordanstown, Co. Kilkenny, R95 R2X6",
           "uri": "https://maps.google.com/?cid=16627908875738686538&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.2,
-          "ratings": 994,
+          "ratings": 998,
           "lat": 52.679899,
           "lng": -7.034723400000001,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJz9EDTzxGXUgRSiT4JwYzwuY/photos/AV-0GLdTOWJiJHHkr45lxWoZfdBlOqNUixXpGLM3_VTgn8HlpOcyrWKLTIpamOlUouaVSuhDTYwnQeNBfFPKkvQ0GPiQlXkYLvRCPSpUpNFYeZA1DzUHQRwphe0QXtWIBHjkxaGTySDMYyRtqERBpOxZpYl6FbYnb8RmXsaOX-yHEXx4zW4hH1qFvn8YJNzMBDXgtYzn6iJBjnK9BNiA8mm6R9CS6PFmb7amUKIDmrV84DYIA2jjJYg1m1L2OeyAm3HYD967W60ZzKFlkrRx6eyCrBA6_lJ8W5zRXdRWFe_a-QXue5R489l3Qyb3UxVA0P2ce6LAr2PKdnA6KV1u2Co3EtbTs0W5-LB_P9ZzR1gOx6YhnuKnLosPlxMlbg3MyBzlH1KWjX_mTi2UdTtoff15NPg8m6UHq1texVQalOpfuZnPPw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJz9EDTzxGXUgRSiT4JwYzwuY/photos/Af18TIqZ0KVOPCHTijMaNfoNDknHkjeiB4ak99Xi9I7iWT1MAJ4vu-S-W2b1Ym8K-C9L5DVu3dn0DzDI9gjfyWwHfUGLq7r1WZ6JmZrLgk14X8g_LQbVGUWDm_VYl6dwHb4kBPrbxP5Lo2pOMyz3SDc6zLbn-9hqpwNcc-BmMaJF3kf6xzeg5TIfdVLJstS6f8c7dwn5fHvbaMP2kHLDPaubAO_bHvmCBfx7i-xw0nV9DD6zON8comInAQia1uYs8o_mauJSYZZWu7daS3_KbXLdAOrCgR1e4XtHVbf-O3US64rLYrWg_4C-l06sfZs2jBL4FGyN-JqEl3oKnfzz7DycnjAtUUTSGTqbxOofAREGgN2p_5usUBn06XjYS_BwDx8rpDhe78k3yKilnqwAE3IM01To1sVl1ZQUTdUlnzt1efUcZw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Applegreen",
             "uri": "https://maps.google.com/maps/contrib/111609767812177955479"
           },
           "q": "Applegreen Service Area, Jordanstown, Paulstown, Co. Kilkenny"
         },
-        "duration": 659,
+        "duration": 658,
         "distance": 9601,
         "alts": [
           {
             "name": "Circle K Express Gowran",
-            "duration": 689,
+            "duration": 671,
             "distance": 9875
           }
         ],
@@ -364,35 +364,35 @@
       "note": "Kilkenny city's supermarkets, about 10 km; the Dublin Road side is closest.",
       "category": "Groceries",
       "resolved": {
-        "at": "2026-11-25T13:56:17.752Z",
+        "at": "2026-12-21T13:55:49.326Z",
         "dest": {
           "name": "Dunnes Stores",
           "address": "MacDonagh Junction Shopping Centre, Dublin Rd, Pennefatherslot, Kilkenny, R95 K3EC",
           "uri": "https://maps.google.com/?cid=14809596354405080493&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.4,
-          "ratings": 917,
+          "ratings": 920,
           "lat": 52.6551828,
           "lng": -7.242190700000001,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJYz2Ni3U6XUgRrR08c2tBhs0/photos/AV-0GLcHpLCW7C1YgATo7MQ0x6-WHaHoc04IF7DS2C4f5SPn-MPzU-FU0mhclVCqb5zwjh8032oZZCnKQpUxT4_-Q89-kZxMOd-5l4JqwMO7jANcAaDDfO1lhkyJIO6hRXZb2QC50UrDMRFsXenoy-0_qEQ2_x0j_mEMnbvFMk6gaWGF7STJkC-gSWa0-1okHmM8_mQHY5LkhXPpxqEvLoMQYwJzXmKqo1-BIj6kzZbbELOcHvZOnNxtWJgH5Fq-HrcKek2mSSyOZlKnv_KvMqDiUK_hLITtE7D07hfNNFLUKLAvT1kQOY7C8RaWHNXLAcvcGBY6cyl6Z9zfZg3lTPYejBG6xFJdryJrkUTtlf4Tq1SM767e9oQBQZzKmN4MGlO2LAXi-XAG6JnDBxK5Og83BgwJNA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJYz2Ni3U6XUgRrR08c2tBhs0/photos/Af18TIrE29drz467r3CqE9obk6t0iOAmOxk9dHdJ4b8aCmHwVoWA59n-Owu1hBEipNf-3re3oWsSot7z7dbKiJ-macjhsTMq3JqzZ41VuQPQeFWPgpIJgF-wQ9BikXvuPTkNn2e8sYKKojXw3dddJuzHavStVEV-khqw5zi7gc7eEzNmQolTqrBU5SOyRQEMMKuaQAQ1-h96ZFam7v5DakNuWXsZlC_UPDgJzEGriSbHK1sKmEPL0RDZFcI0bEj-co26wX_PJJ7ZlODhZ6-KvRBjlTJBd3A9zd_9XXIu0VYnE8lgPQll80sock-0RNPv3yr6yRgRXwUipI0lpUzHCJqSpDsHRIm7qwdcSUkM3ktvAWww4QJhLkIdLbdVWtSVhUYL00AALbwe_WvHqEUHTKlhmM30Ag/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "michael breathnach",
             "uri": "https://maps.google.com/maps/contrib/104779712925747172382"
           },
           "q": "Dunnes Stores, MacDonagh Junction, Dublin Road, Kilkenny"
         },
-        "duration": 867,
+        "duration": 872,
         "distance": 11403,
         "alts": [
           {
             "name": "ALDI",
-            "duration": 898,
-            "distance": 11929
+            "duration": 887,
+            "distance": 11923
           },
           {
             "name": "Market Cross Shopping Centre",
-            "duration": 1053,
-            "distance": 12056
+            "duration": 1043,
+            "distance": 12050
           }
         ],
         "walk": null,
@@ -416,29 +416,29 @@
       "note": "Kilkenny city: Campagne (Michelin star) or Rinuccini.",
       "category": "Eating out",
       "resolved": {
-        "at": "2026-11-25T13:56:17.752Z",
+        "at": "2026-12-21T13:55:49.326Z",
         "dest": {
           "name": "Ristorante Rinuccini",
           "address": "1 The Parade, Gardens, Kilkenny, R95 XKR7",
           "uri": "https://maps.google.com/?cid=1630376338537186632&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.6,
-          "ratings": 1555,
+          "ratings": 1557,
           "lat": 52.650284,
           "lng": -7.250723,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJkypjUZ4wXUgRSAW2TKRCoBY/photos/AV-0GLc1FkTb_zLl_si2WgVEh8SUUHNM4a1PNsj7kW-2mgTUD0aHD-SisJXsJhEZMhsQb5jZMnNXBhdzoykghsa30zUqbKHvQmI-88pLv-1r2fQlTV0l1KqJR0vdrQQ51Lm4wTWsRY7z4nQSy1JqOxJP5sX9qKwgnfDPY7M5kP20UYUHK4MrIcYu8K9QTGhOWna9pxPchRCmUlazyn0KO_LlAKPniklojalkbFHbR6__i5FhxCi957m3CmJ7brm5J14SHu5VkMuOUVSfA4QpW9btJA0lZAPEGW6baHyYze4cdaZBl7SqJlaT8caQZN_i57nmMwf8bTjmdbxAdCzfLf7-knJgl0Ft8tBDY8-MPCUVjB9B5NiN-23IiCiQAMC8QbN3Grk1x7VWhzgsNuXa_spTy0_RBQWn2QtBNjOVzeCrVoAuQw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJkypjUZ4wXUgRSAW2TKRCoBY/photos/Af18TIpsuMktNgTT5IH_NoE3x0jZFjG7YHvIKBX_gZAqogom4TXxZoGBH2xkoakHmirKrSTGKiZiPVf96aaAPna4m1FcFB1ua6mOwCA7_SB7xBnBi0qhLus-jXORlpdzFPZKs9rk7G_YkrCI6cb0WhDC5oGbzIlwWfPNhGshZgb4NvcxQpt01xoqyACRoz4w_wTq00i-EM7R-kiwi-xcZUnToB56kIOwa4E6dTEIrgY0h7jrMf0sp45s4TbXkIXYC_73KLThH149BKVM0j9Y_oZ2Aon4w5kjaKVwplou0ggw1YytXRDdKdZm6HeHuEfr9cPzciETnCjrCpWBneYkz0i6am41xNxTjYeqG-1gsTNYApKEd8Y2HInm1-tL-gcT5aUicP2x-ICc2BR-YS3SZRsMdQfXXK4RUH_9KkHFZZuPUawfcw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Ristorante Rinuccini",
             "uri": "https://maps.google.com/maps/contrib/114323967850810162439"
           },
           "q": "Ristorante Rinuccini, Kilkenny"
         },
-        "duration": 825,
-        "distance": 11673,
+        "duration": 824,
+        "distance": 11667,
         "alts": [
           {
             "name": "Campagne",
-            "duration": 826,
+            "duration": 833,
             "distance": 10655
           }
         ],
@@ -463,30 +463,30 @@
       "note": "St Luke's, Kilkenny: 24-hour ED that takes children, on the near side of the city.",
       "category": "Health",
       "resolved": {
-        "at": "2026-11-25T13:56:17.752Z",
+        "at": "2026-12-21T13:55:49.326Z",
         "dest": {
           "name": "St. Luke's General Hospital",
           "address": "Freshford Rd, Jamespark, Kilkenny, R95 FY71",
           "uri": "https://maps.google.com/?cid=12990297315117170149&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 3.2,
-          "ratings": 239,
+          "ratings": 240,
           "lat": 52.6665445,
           "lng": -7.2622519,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJ8zBZn286XUgR5f1EIpXORrQ/photos/AV-0GLezyUHmUchUdVSiE5wBLkJlKUEwG56eI62eIUFEWC5KIByZZ7VC5L1VwoFgvrJD2b0HTNXCUOUBOBW0fquVXg7XacHeYC5cTTwTZk9XUcTgHmpVoLOJA86BxxJxT3D-Ny2d4fWaL56ghfxmta9xj0o1lFV4084z1yN4ezEeNxWbvZTykzrw_p-MPrGeReb-Qatn10h9E5SD19iHpUZ7K51nZSxTqIBPu6_Dw3QO4K4QE78Er9KYWPl0YtjlPZmrG7e2PHIlbTXAHFg_6OHM0YMyD-QhNCPURE1eUghKv8BYE9FHga6XfTqZ4WFf-c9QuSB5Cb6efsdECcTZZ5-0qj8k8T5Xq61BjNZDVxpIwj7s6_3KXFI1sxClLRlC2DHIXVxj7X5HYCGhmDnfwHJ9ua_UGVE/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ8zBZn286XUgR5f1EIpXORrQ/photos/Af18TIqGxj8JRyWklI-PctEhdNQc79Vk34gYYwdQzOPt0HnDoBTKAIGXNFW_ZDBUflugAuCcOJsa4gy0l5bqrwI7luhJAtuwnTgr0w6nceAFTZBSGa82gCftw6-jDgRpyT626d9uQnCYEiG8t3uQtmvQVz___SG8_1CYK80K7O2khVAJHx-mRnsVYsXnZUFF2pv_TUt_j_U8p6XlhbAjAI1xquAVQwgnosaMuImZ86-GbpiPYj0b-R1L6cQLg-0_7N7NNirGoNS61aIYh13TcVJpeUkyVaWN14NwTWqUcpuh2sWOih8sX-oKPK_wVuNZaKxlkEwDzELadYocgY7FZfn6-OhHBOQzg1NQBfEDoiGTA-m7YEzJwRIYPE8zH2FkNrV_Scn5cYlpNCVd20WQCF_M1Tzb2t0/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Damo Collier",
             "uri": "https://maps.google.com/maps/contrib/106838707088067428534"
           },
           "q": "St Luke's General Hospital, Kilkenny"
         },
-        "duration": 1094,
+        "duration": 1085,
         "distance": 12542,
         "alts": [
           {
             "name": "University Hospital Waterford",
-            "duration": 3021,
-            "distance": 61840
+            "duration": 3003,
+            "distance": 61845
           }
         ],
         "walk": null,
@@ -519,7 +519,7 @@
         }
       },
       "resolved": {
-        "at": "2026-11-25T13:56:17.752Z",
+        "at": "2026-12-21T13:55:49.326Z",
         "dest": {
           "name": "Main Street",
           "address": "Main St, Gowran, Co. Kilkenny",
@@ -533,7 +533,7 @@
           "credit": null,
           "q": "Main Street, Gowran, Co. Kilkenny"
         },
-        "duration": 652,
+        "duration": 648,
         "distance": 9523,
         "alts": [],
         "walk": null,
@@ -557,29 +557,29 @@
       "note": "Kilkenny city, about 10 minutes per the listing; Carlow is the alternative.",
       "category": "Towns and cities",
       "resolved": {
-        "at": "2026-11-25T13:56:17.752Z",
+        "at": "2026-12-21T13:55:49.326Z",
         "dest": {
           "name": "Kilkenny Castle",
           "address": "The Parade, Dukesmeadows, Kilkenny, R95 YRK1",
           "uri": "https://maps.google.com/?cid=14479754400188434760&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.7,
-          "ratings": 15663,
+          "ratings": 15730,
           "lat": 52.6504632,
           "lng": -7.249297400000001,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJ8Rdbq58wXUgRSIkh8uhr8sg/photos/AV-0GLc6vKYrioVoaKyZTvOeqgQYZNVeV8RXdqysxVZ0F3_0QmD_Xaov4F0E0fboYlxF-Lqg95FgbH59tCAv0dYTMltyLLw54OV75YGgapEWS-vSvJknhS_cyTL1B_zF-D1CS0LdNOyKNIkNrb66VCGq3vyyjcDpdg3G5TZ_Iik9_sD4_l7BhI3OI3mzGVaBls6MjOk8OLa4JPK4lqIHCY339WXhEkKkH33lGlg6tVbcLwteP-8eVLQf16FPOb3PCQU2cxWpeTJUkjOgyvVYkbcqCGD0WeMHaie64IXb5nOV5Qqv-tG8fqBNCYlNnJGKuuEiUjFPZWWEFM-_R_lLToInrTgI_T11nAppDrZqvlvg1-hOOJMk8pGqi6osGAnM7rpqS2WNqGnp218Z9bAzMu1-UpzIWfc8/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ8Rdbq58wXUgRSIkh8uhr8sg/photos/Af18TIrnz648gI30A48ff4_NUV2BMYtHb5kZ7Hl9LNaBMZ_rx62gN0vVRzoexDRBgFeqRDyW8YFc_2pJqudcX6mblZ2466jbncwDKhrTGuO0iEaxIq_xzChI0gLbWbN8_cahLK1bj2OGZY4SHLGcGNx2-X0NFFsncPk21Zch_X0j1h4FzHLWq3fgmppXqPo-9EpEAXFum0GE_IBBsc6r0zNRlm_mYLApuYLD6NLY7dac2Wre_uWmSMzor3ZutDk62shg0wlM6Q734wj_DkT_tqG5B4EdH2iMXonJY0w7eVfzE5rpNcgIFPdPs-GwWOoGCnwix1mjMiyRbeZabdwJJCIboO2KEiLYwOgsqMWsN7fpB7IZxbzLQEPO_QCiL2Gu3IhBdi-cNgKKF8Usb_Zcjs2-T9vk3VrT/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "lahari anandur",
             "uri": "https://maps.google.com/maps/contrib/116823739187666761145"
           },
           "q": "Kilkenny Castle, Kilkenny"
         },
-        "duration": 910,
-        "distance": 11714,
+        "duration": 893,
+        "distance": 11709,
         "alts": [
           {
             "name": "Carlow",
-            "duration": 1694,
+            "duration": 1707,
             "distance": 33052
           }
         ],
@@ -604,7 +604,7 @@
       "note": "About 90 minutes by car via the M9 per the listing. The train from Kilkenny is the other way in.",
       "category": "Towns and cities",
       "resolved": {
-        "at": "2026-11-25T13:56:17.752Z",
+        "at": "2026-12-21T13:55:49.326Z",
         "dest": {
           "name": "Saint Stephen's Green",
           "address": "St Stephen's Green, Dublin",
@@ -614,14 +614,14 @@
           "lat": 53.3369532,
           "lng": -6.259999,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJLaxzLpkOZ0gRglayQz8vRKA/photos/AV-0GLcZNcNJ3YPVzIeV5Qcyv5xXOwFQl8CdyMDWpZwtMIJKA6rdQBh7tdE4YGN1U5haSW7VTALO8DEzyGIjJVEYcszn2f6Z2aquCPiie5By618CM35AgVdan8AOyIl_XA38wvEsPQWp23Mr6cmoNDBuXRmxwQ1RPauW6-argZ58CNAb-L8ZCRU8mTZWlA5Jzay4bOo_gYH-XE18roK0NbIN4CXTA7xMBpL6IiYrOQJNUOAdnOqcclYSoomUBIUC1TLaeMjctyMRCKz01kLelBVPMtTV6cGp_X1u1B3IBvYw16DKttp2sUFstf1v3IT8DrpbsT_YU3gjFNs5cjQA-kBiUC6BRbhYYBquOcdDbFHViffX2m8iUGZrt55jjQkeCDkM_JTyfqh-lUYryM-u_Bo584PZhw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLaxzLpkOZ0gRglayQz8vRKA/photos/Af18TIrOu8FGVMKJoVBSVCkehYF4J3YlnZQCyo88QrDflITA3Hdb-5SJdliRpl3TbNRa7YmE-TsXeVP4K1OONyvZszyEuL9JIx-d29gkBRbBRNrfBp9fcIILz8rxRcgrL-V1XuS57UKdt9xqI1sKg-x5Q_5RBrMYbguWWJLBk9kHvKWObDsxHLU9tTqvc1c1U3s6lIFz-hwpdP5vSw-zZYrYeLn-DBKJtv_3j5xA7F-zuk6euHUo3irz3kOif8OeP_dIqvFaYktRFBWPKi4Ba-H_oaZN9NMNsBwwH1E35mD54ZhVPqb4IAFdYFds33UvAIwBzYikuePDbY2o91iFkCZ4xUXq6qaOP27ZGWdZhrbxXPX0Jpas4aruPT9cUf27bjAyJ0LzZzxZYFyVZx1JLGNM01Tv8A/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "gary xing",
             "uri": "https://maps.google.com/maps/contrib/110591973447521297773"
           },
           "q": "St Stephen's Green, Dublin"
         },
-        "duration": 5230,
+        "duration": 5270,
         "distance": 114473,
         "alts": [],
         "walk": null,
@@ -642,24 +642,24 @@
       "note": "",
       "category": "Towns and cities",
       "resolved": {
-        "at": "2026-11-25T13:56:17.752Z",
+        "at": "2026-12-21T13:55:49.326Z",
         "dest": {
           "name": "The English Market",
           "address": "Grand Parade, Centre, Cork",
           "uri": "https://maps.google.com/?cid=10249934499091137280&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.6,
-          "ratings": 11818,
+          "ratings": 11868,
           "lat": 51.8976635,
           "lng": -8.4750684,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJt0TfOD2QREgRAENZ1R4VP44/photos/AV-0GLcdnwUknLKsKQWa_gGt_8yCLsl7-5w7xMPRb73MvL22GeAdCOZtu2Ef-i_SPn54f9ujvVK5ADPmuj2xsAkRHybvJwigzRZhSABxnNFYhZz-NwulW5GU-UttlbuegIC5RsWdXAqn_MXpKz7OW30jFo1hD7EbRFVupyKBTUd7OzoxaJh0NQ3uDw7SfudshXjmV20d2oBlVwwyJrkMTezcUP2KPLrmceZgGSvg-xrHvKznnQUleCRGjbTA1tWqmy3Y5qXVdDZd-JaO_nbV9APGiME8jxzQlGE8hpsFuL_pE7FY0QpQH-kb5BuwyQtPBrNmPGvGmhnpdy8XUcodnRIm34HPC1cX3cuzH7fk4yFXuUT54FxutXpoEZDVPsTp7_uA8AfRrdzTmX0NgYrFT4r8ATHUGf_j-70AT0rbVwrIhheXBQ/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJt0TfOD2QREgRAENZ1R4VP44/photos/Af18TIo4h_SBGSsEKhma_2uwJEnCwo26Mt-8_X2NQ6xCdEyZ7vPDvZt-ua-ipoa5KnXL-VYrZxw-Fp5cgrlVqfKGqEC39RYJwnlohC17EBUO8YsY0zVHfoKlxw0ZiqD5A4RTWa6CX6E1_zTCyKkscnUh7wePUMoaVo-OHEmJVVlF_IOgOwTGq3TcQimQVJMgUibmBqgirM6qWo72DCc7RqBMKHjDx9RQzIVd-xZoUQisf7NpPZd1d8nfLDsDekEccN3TxqOQMv8Kd1QzIHW98681wcXRsg2XlasHEdhqU752RF9NNyCC5XwxnWdPQukL8eksX-1qUAqZcyJVkHhncA7W2Fzc0HuUvwli1XI0thQ6WEmxzB4g2YDH4HA2Bbr8C20E5uAM_lqqLZAB2R59XHIFQrBthsQ/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
-            "name": "helio paschoal",
-            "uri": "https://maps.google.com/maps/contrib/113462965105827515045"
+            "name": "Abdallah Abu Ghalyoun",
+            "uri": "https://maps.google.com/maps/contrib/117427957812332051653"
           },
           "q": "English Market, Cork"
         },
-        "duration": 7392,
+        "duration": 7356,
         "distance": 172157,
         "alts": [],
         "walk": null,
@@ -680,24 +680,24 @@
       "note": "Waterford–Heuston line: 6 weekday departures to Heuston on the current timetable (07:28, 08:30, 11:45, 13:41, 15:33, 19:18), about 1h30–1h37.",
       "category": "Getting away",
       "resolved": {
-        "at": "2026-11-25T13:56:17.752Z",
+        "at": "2026-12-21T13:55:49.326Z",
         "dest": {
           "name": "Kilkenny MacDonagh",
           "address": "Highhays, Kilkenny, Co. Kilkenny, Ireland",
           "uri": "https://maps.google.com/?cid=16655989423247548520&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
-          "rating": 4.2,
-          "ratings": 75,
+          "rating": 4.3,
+          "ratings": 79,
           "lat": 52.654956999999996,
           "lng": -7.24498,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJ52tSXQo6XUgRaGBVGyL2Jec/photos/AV-0GLdqxLKS2I4PLNIfkfr5ZmxH8yniw0S-V3euTM7ND7wssl2eR8Vjr9x_NtawgzRarMQaGSeyM-D0fd3xbzEzAguEQfy21Ji9iunsuVoHeZ0g1oR2x4lNBdhMuWMqmWJotYugKexPcUo_IpvDrXWYhQkGJ8hsYOPPwK2c0WkxWAeXj5PEl31mwG5DVTtovPV6LvakW_CBmkfcLI-U7TWguUh8iRa_wUU1PGNmjA-rI2Ct1_4kE1GlCit-7fPc08SipZs1KQ03BSfp75782pHZ8V4hJjh6QZD-a8fXWryrlOIXv1eaG6K83wP7qdyl_lXYnRLwLhUNNgg98M2G4Zic3DVzYZyPX0q3LjiiQ_UK--tZAj8sS5zhSuNRteeYm4GXOQYcPiWOAK2lE50ZuRkU3QeX8z4/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ52tSXQo6XUgRaGBVGyL2Jec/photos/Af18TIpLIENPsGv1A7lpSZx8rKRJfgJHi6GGvL_NKqMFWhVDXty82odVk4BqoYSSme7-A0Ju0cALXF9OIPFpVN9CEOIHxggNRJJ9rAjRADi0fMX9ldWc5PAYOO3KHQJkSHpdOgvIop1kGtyjIbKBKFjpW17ZQt2YL5-NxoYLZKY7sBBbqw1Uy5puiJPC-I3QgSz9MAFccDO9eHINP6tE4byY3xUy7OPgIc25od3o6SmMRDNNEpBCqZtTQpJkXQ0TVppGDj-YqjqaloTbYBuTY3SIcHfyTHJ44ugj_lIV6oAKVE6cf6_82QlPV6q1Fgyd5StQliR1wJoC3zgBjQDbV6OqieJZjU5deWvoSRtSYVoxCzHiG8ICbEHz5pb0HiYAxg1gtj9KG3GfOov5DkMXIBgglRO5xEg/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "スタバカ（SUTABAKA）",
             "uri": "https://maps.google.com/maps/contrib/107705833309561868785"
           },
           "q": "Kilkenny MacDonagh railway station"
         },
-        "duration": 740,
+        "duration": 730,
         "distance": 10393,
         "alts": [],
         "walk": null,
@@ -721,24 +721,24 @@
       "note": "The trip you and your parents will make most.",
       "category": "Getting away",
       "resolved": {
-        "at": "2026-11-25T13:56:17.752Z",
+        "at": "2026-12-21T13:55:49.326Z",
         "dest": {
           "name": "Dublin Airport",
           "address": "Dublin",
           "uri": "https://maps.google.com/?cid=6129992510080414549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.1,
-          "ratings": 42944,
+          "ratings": 43608,
           "lat": 53.425632,
           "lng": -6.257375499999999,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJLxmTab4RZ0gRVfMlt7UbElU/photos/AV-0GLeyVGsze9msYHZo8UU28STv9ge2H14KUcMCuu0mchwc6Q7YJRHELweMfzFQTlQBq83PtJ3OmRvuEcNiYOHLk4vBLtOLoHnDaeDyjFOonUAcwaKdCS8UzBrnSt2nhiQiXu-miTgtxv9Q5MMVEPF2Bri3dWxW2hu2lsymvVk5oqlavSjLaJycULr0px_KNuuUw9LhuP1jBg10Isk7lBCujJK8offSwHI0SGAd8Cp1vWkpeB92Q1Q8bQUUrIQnKGqMx4P6U6sc-VH4KGLAGW18t9pAzHMzFn2hfywQmbPNboFDAh7we4_JhhzQPqr3zMFpoJf5JvTFAWAIwkcdF-VBr-7FxtauHM0Ir1D_W6dPJvb6GI8GHmo7J_hNvHusrrtV1eDkBhy-ObajwIVs_xg1TW8EKcJAipg/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLxmTab4RZ0gRVfMlt7UbElU/photos/Af18TIrHb2NLC8ldo-_jPEygWn56CFA1lKEAMHj1BJN946Qp0TbmSA1AtZp2JH8r1aQ6m-NWxSc1e2qeHJS9PbBlfg5Gr91X58B7JVeuLlbO9aN03xoZ6lxSI2DPeSFgD_DrRF023aByE0AGQs2-3GMlbxUxsqH60w-oauvp_RCphfQyJWj0PS4w9If5CUx3dVSzknY9_n1XbgaF2Rgtza4XonTxbKwgpha8MVq16VSAjG-L3E-sh3Fty0HfikYsEKTXI6MZn09IdIW1rqq4UmQuUO8aZjlPWSR7PhDXaY4VG3UvPQj5mJJkJvcJCiSo5eNVPS0gJ-2nsHwZAUvprKSW5RzjTs56weueZF2OZ2GqIXnVX_Zb7O20UNDRcivOm5hYTlnsOPI9N0QEF6ZUv02AurEZQuAwWIw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Stephen Cassidy",
             "uri": "https://maps.google.com/maps/contrib/114013528308167523915"
           },
           "q": "Dublin Airport"
         },
-        "duration": 5299,
+        "duration": 5432,
         "distance": 125711,
         "alts": [],
         "walk": null,

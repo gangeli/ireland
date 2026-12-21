@@ -200,7 +200,7 @@
         }
       },
       "resolved": {
-        "at": "2026-11-25T13:55:44.281Z",
+        "at": "2026-12-21T13:55:32.696Z",
         "dest": {
           "name": "Ferns National School",
           "address": "Main St, Castleland, Ferns, Co. Wexford",
@@ -214,12 +214,12 @@
           "credit": null,
           "q": "Naomh Maodhog National School, Ferns, Co. Wexford"
         },
-        "duration": 240,
+        "duration": 244,
         "distance": 2600,
         "alts": [
           {
             "name": "Ferns National School",
-            "duration": 240,
+            "duration": 244,
             "distance": 2600
           }
         ],
@@ -260,7 +260,7 @@
         }
       },
       "resolved": {
-        "at": "2026-11-25T13:55:44.281Z",
+        "at": "2026-12-21T13:55:32.696Z",
         "dest": {
           "name": "St. Edan's National School",
           "address": "Clone Rd, Ferns Lower, Ferns, Co. Wexford, Y21 KF25",
@@ -270,14 +270,14 @@
           "lat": 52.5844904,
           "lng": -6.4939777,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJCfLBnmf8Z0gR16htRmUi6ew/photos/AV-0GLd_Va2FQzAILYazBMzwqdA-1xMndEON4qT9Qk5MMkYqUwAbyOLEgCPoVlmDWMhIhKigh3wRQc0Ih8Ss2eKSoDTJJ8BznNSd3aRIviSW5064ARSum21WxnicRjhkxMlhIQtc7qLparbyNo1EvBwjpHc3n1ZQa4ZM53LU3gdnvB4LqER0J3i4pOt7s92Zch3bHyKRr5yY8IrY9K3uEifwnHwL2gIPjUjXuAB5YY24TO5snrCWUARCNm7hlpzNite_KzBMHYj3pPDqPE6Vz8MWyY6eW3D4ZsStyCscBvUTFWnSToreplpRbaaxXqGzfbmyc1_DzMxu-0_I4h4WpFBz-NOvzgCba3aV2lhoD6Sxjo3zK5mmSDmc67Wtoo937tPneAbacBIQAmkvb-VyCpLdR8Jg49VKhhY/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJCfLBnmf8Z0gR16htRmUi6ew/photos/Af18TIpybo8xNtZQl3ram8o2hSF6mJ3cd6fY_UC6f41jP3FdM_PhlUXoH1iFJkS4FkqO8y-XntAfk_tOmLovGYQ9u-HzwwubUb5epK0EP-gaiBKUEIuvsfGOIJEz90DI-nA0KhpH8AWmx7wCdYJqhK9baUShitGkH46BxDyL2AaWjSovb2png8D76VaU9XXuFUQyXZy-vQAKDaFNpOvoL_XfzjCvzuGEvEUssbRd9Jo6SYpOEgbTBRaKY8uJ7ZTNiMYLR4iSGQcMck_H7h6k5lPEB2jG9hUH4OpVqJ--3Lvm_fvaSFZJ9ZrCVeEYEV6U3veQ2bI5aJnAoXCVu7ip2WzJvFXCDwqPZzpgJKa3PGqKMZ5KYVpw-EqOMgW6f65sNZG1w1Bqxuo2BAOSHUGBmlt4r5gIn9t9Mt4/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "St. Edan's National School",
             "uri": "https://maps.google.com/maps/contrib/104465918470066589169"
           },
           "q": "St Edan's National School, Clone Road, Ferns, Co. Wexford"
         },
-        "duration": 311,
+        "duration": 318,
         "distance": 3510,
         "alts": [],
         "walk": {
@@ -307,7 +307,7 @@
         "basis": "A large mixed school that South East Radio's roundup of the Irish Times feeder tables named among Wexford's well-performing schools; no progression figure retrieved."
       },
       "resolved": {
-        "at": "2026-11-25T13:55:44.281Z",
+        "at": "2026-12-21T13:55:32.696Z",
         "dest": {
           "name": "FCJ Secondary School",
           "address": "Bunclody, Ballinapark, Enniscorthy, Co. Wexford",
@@ -321,7 +321,7 @@
           "credit": null,
           "q": "FCJ Secondary School, Bunclody, Co. Wexford"
         },
-        "duration": 1074,
+        "duration": 1078,
         "distance": 14707,
         "alts": [],
         "walk": null,
@@ -354,24 +354,24 @@
         }
       },
       "resolved": {
-        "at": "2026-11-25T13:55:44.281Z",
+        "at": "2026-12-21T13:55:32.696Z",
         "dest": {
           "name": "Centra Ferns",
           "address": "Main St, Castleland, Ferns, Co. Wexford, Y21 N8X7",
           "uri": "https://maps.google.com/?cid=9476677699628178238&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.5,
-          "ratings": 148,
+          "ratings": 149,
           "lat": 52.5897,
           "lng": -6.4963999999999995,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJ64LF4Gr9Z0gRPhs0gSjsg4M/photos/AV-0GLenVrxQr8vUxexhvDXVjcphH2-Ha5GV9-fdPFJt7hLzKsxu3Du9QFr11lc8vrJ8cn503m6iTmMj_ClvG2m8whkvt6wpJWfnTQGnhZs6GTJsq7qzn6ajxLTyhaurDuR8JFSQQVCfQ35SOqlmKq3pjt4vxYU7eDIwHAa2M1jHK81aK6KZbRp9RjiLaKvIZJlWfWVmhJuG3_AzUd9wSJ6ritc1gIY9LIvoRcn_gARY2fuGzAI6NeypDDLhg3Dt2kKsn4AAkg_DU_MP482sSWEfNy6PvV2aMzwWimkdnj6pGfbgSYoHvqSCoYV-h0tHsTjBEwLWtcP8C28FzwxRgjxq_c3v_8g-cDrk-cCIf4c_SZ8JGegXPqb5r5WPF5DyJHzCHUSbsY76geYltPW0XFTd0EOHMddT/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ64LF4Gr9Z0gRPhs0gSjsg4M/photos/Af18TIoVjF3F0uuV3fDneqqermwsTEKMW1BHZ5viUD8HmdhHAL29yPVSahClgtYlG-CkAlZo693Wj5br-208N-QL-K-ttmJmilob6Tk3OHFEIZJ5wo-xSAEmBMYtmRVRWYhhEOu2kfvqwoMuQnZUbP1He8OhO414SAjzLvNx0xlp-xQbEAkSdy5gO89TnDaoChioCo4ceAD7HgUbYIWM17ZVZ_q1R4KJ_ht1ImH33kuecH45YFfTW_xX6RwH6AI2vnS9c_keY1QIIeKQp7G5DGJUA8Gtd-fKxRODWeSy9lMBecdfzwUbzcEfS2aP5I44Bx-tzSGEPM6Ae3vCAN3tk7WO-2HY6P4-zzFutl2sMkNJ3f47lujoZ_1nqgbbK3muREaXK0IMPP2poFJVsaVs0AiLUyxJ2hXD/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "julea mills",
             "uri": "https://maps.google.com/maps/contrib/118441974376855479323"
           },
           "q": "Centra, Main Street, Ferns, Co. Wexford Y21 N8X7"
         },
-        "duration": 229,
+        "duration": 252,
         "distance": 2710,
         "alts": [],
         "walk": {
@@ -399,34 +399,34 @@
       "note": "Gorey and Enniscorthy are both about 15 km away; the page keeps the faster drive.",
       "category": "Groceries",
       "resolved": {
-        "at": "2026-11-25T13:55:44.281Z",
+        "at": "2026-12-21T13:55:32.696Z",
         "dest": {
           "name": "Pettitt's SuperValu Enniscorthy",
           "address": "The, Duffry Gate, Enniscorthy, Co. Wexford, Y21 R702",
           "uri": "https://maps.google.com/?cid=3908136182028007075&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.4,
-          "ratings": 484,
+          "ratings": 488,
           "lat": 52.502885199999994,
           "lng": -6.5729725,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJiePlAosAaEgRo3ahvyZ9PDY/photos/AV-0GLcReb-V-uSAHWY1CzS6tzoJboH5L8h-tOMQsafgvspc8fMQpdo0MvL0Q_YS-n-j1yEyiKU_D-rMDTq98l4P-FUkvfJCrcZAELlMikSdag29tVnvPrE4VoEVBlQvjj04i0ZedtozItqK92gz3Cd3CkHcp_RHuQngRMRSljcNFX_lSnvDX1gYO4H4gCufjDn-cAvJ_owowJW6qlhHsdOiGNJQJt3-_CuDGPsYZ4VOcQz3GOhgQd8dHYAG3s391rwOOJr0_zUs8dbS7wQQK4liQaLamy199-rFA9T5LsW7ZqAVdf3WZ_GnhvArHyn3D9K7G9p0kFwo5Yxu9P42LCoyStGEXe0YdxIydhlhm5UM7ycEeeFBwxdwBMvRwTbmUE5vNDEZ7OfTwIgHSTGLbxKDHxdUdI0D/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJiePlAosAaEgRo3ahvyZ9PDY/photos/Af18TIoP6EWgTvxp2pSQXPPZ7bE7cxXPWsMB2kG_BLEn6cMxX0QAWVfFTv6VmvCpc8NAXx1E_0E6ae8rQCH3EXrCHb6aQeHqZdGn2XkxQiZUxlbkrFiX20PBx0bNUMK8rUbQdebn_RhAOhBV8S4ro9XL8ofCa3kKWAwcrIdU8z3XluSkHRKvmapiM6w4lq6akRtCt8pBWo9nTqh20vgPS3ViiDjfq380XD9fAefXEpaFoWBbbird-h689FzNkiV749_CFe4k82_V7x0X3JYSpP1gLY8doMli4xozwetNjDbesXnjE4M0u88udy6eV1bYNa3X2kNliZxUIxR6RYzJdHWhplZifSd_wAwflTwgmOGTABE0YBK2R_jIfjLyZbrW0sq11vI2wNofBb1ABsKCBnmjkFzFVL53/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Ohh_Pauline",
             "uri": "https://maps.google.com/maps/contrib/111129946421546924239"
           },
           "q": "SuperValu, Abbey Street, Enniscorthy, Co. Wexford"
         },
-        "duration": 982,
+        "duration": 963,
         "distance": 14238,
         "alts": [
           {
             "name": "ALDI",
-            "duration": 1038,
+            "duration": 1060,
             "distance": 16815
           },
           {
             "name": "Tesco Extra",
-            "duration": 1164,
+            "duration": 1172,
             "distance": 18310
           }
         ],
@@ -461,29 +461,29 @@
         }
       },
       "resolved": {
-        "at": "2026-11-25T13:55:44.281Z",
+        "at": "2026-12-21T13:55:32.696Z",
         "dest": {
           "name": "The Courtyard Bar & Restaurant",
           "address": "Ferns Upper, Co. Wexford, Y21 WP90",
           "uri": "https://maps.google.com/?cid=3856401299809276835&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.6,
-          "ratings": 938,
+          "ratings": 942,
           "lat": 52.5907997,
           "lng": -6.496987,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJG2VV7Wf8Z0gRo5N80oywhDU/photos/AV-0GLcbb30FBjiGNJUoxdMzWvnn7TQSvNoHRBv5tmi0x4-ctYYgTwv-pbx3LMWXvkGdiBZhPzPoSjB-977nNx9p_okcb0I2U8GbKXK66EdQ3aaqJlWOVhzhsBeDsNqzIQJr8yyjG5Gv1Ba6eoVjwP4Ps-nK6n9TmbZJFgxtKLRZIMQ7y2ONL_L5xek3D6Rf9HsaU0-6b3L_Gip2KOLfFid_IBddbxX_XQvceKdcu45fejntJjYed2Lomoru7TKIWH8nkLmVjjUd-FdZ8p9QNX-_Gg2yO73hfUxGngi6avehdsClAT2QpQVuQ9wPpeBaz6SDdYYvFLiFc1yRpCv0gf-GtQd2Zj3pjHREJbdEEA6d09MlVzW_IWLqKYa1L3-JJDwe4ws8Nw4beSzaOPr5WTBIykAN-6I/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJG2VV7Wf8Z0gRo5N80oywhDU/photos/Af18TIq-t7X3Mor_ujSndPO4Ujr22rswcXxwKQ0DQsWOh1bX0FNnwgKuLc2Q0lMsHtnxDjQRrZ_7eh74TzMDa-ClR69giXni6gSq6cqZotGY8ql9hcBD-bN9oDtegJBpJnfCAS7wfBSIb4zrg8wEMQQ3mIZCys0IAJEJnoKqXbWHYoNDJv5P8U--24VXSNv1I86rGdsyTWk_Gcb_YUYpV1q9BlPO3QB4pexcBEzqKx-059B9mt6Oe5JnHxFOstfxGk1jO9Bz_sFJyfLlbN9X7a47lm2cFWVqif7qWnrKCcvC9HjaOLrhydMCWSov8PU-EPJL7X7wOKdYfwdqUCkNOGDtE2CaJyFbN6WhAoROPde-nMvwC3Jx6HhgSNbzw1kiMpm9vAtYx344p5aaAaV0lleX2c1QtzM/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Drew Heron",
             "uri": "https://maps.google.com/maps/contrib/100726208959743563335"
           },
           "q": "The Courtyard, Ferns, Co. Wexford"
         },
-        "duration": 192,
+        "duration": 191,
         "distance": 2579,
         "alts": [
           {
             "name": "Partridges Artisan Cafe & Fine Food Shop",
-            "duration": 1234,
+            "duration": 1225,
             "distance": 18395
           }
         ],
@@ -510,24 +510,24 @@
       "note": "Wexford General: the HSE lists its ED as for all ages; roughly 42 km by road.",
       "category": "Health",
       "resolved": {
-        "at": "2026-11-25T13:55:44.281Z",
+        "at": "2026-12-21T13:55:32.696Z",
         "dest": {
           "name": "Wexford General Hospital",
           "address": "Newtown Rd, Carricklawn, Wexford, Y35 Y17D",
           "uri": "https://maps.google.com/?cid=2703091205570474847&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 3.4,
-          "ratings": 213,
+          "ratings": 214,
           "lat": 52.343234300000006,
           "lng": -6.4831372,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJ1SE5gKgcaEgRX7OCPyFPgyU/photos/AV-0GLfhzEgVPi7rOJiZNbQ3SilGADiW4zbXO1lvOww-COO3WUGD_UzTNIbRT2zsShiTJd5qMT1K7jVP6R7EinxmFe11JV6rpCVXhj_wRFpfbAWh3Nns-qeKlUIVTIKiMb8WWU683q7KxEvyp94WGbzm_kX9g5c_oYEaaeYQ3DDcuK-i0oTQ18DxNufOWedQnRW63_y67Qhr-GarpbdgeY_9Y8Vj_ExHdBwX7AkQUiOGQurn491Kn-GNupvgeZ6nH24c6aJ5EMO9wQFD8XS7ruGLeyEVDSjt6EFrknoO26GWrUIAm1_IpBuXvfvvM52ciUtnrMGK9BwJVoT7i8N7GYXTh54LoiVaIFYLqZ5bF09MUY2F5kFFfy-FkTV92IrHSvgrOgMg1Aflmjk-GfRw0BkY_NM-UQIuA2w/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ1SE5gKgcaEgRX7OCPyFPgyU/photos/Af18TIqJNpoj_yOWDkqT_rOYh7qlRDZVmNlRpOi6tnZUAiA4RC6KGq-Pcvhq_Y8GnmlXniXJEkBAadLAMXIcHJmgGEH8K58V2_F0rINUpqdmG6gxcr2SytjC-2My7OruLmkfkAezdO307bwP2tBw4IoPAfJRwdFTMqHQLbHOTcT1uD8MV2Z4zB0814iVQOPoOznBXjzhKfWZh0ZiSdnnsKx0CrS1vzM3GMwDM_eSlpTqTMNAAmTYJmwHFNk_TIqGJSJPbchYXZGXVEyhduanjF7cdlEc039My7K8PK8sO3X4OCCAaSbIxKwJ-JlCYSpcMblUKFU1fRnrIrcskakgyvooiquvNOqG8PAuk_EMle2j5FxvZW5aNmWDAh9rJDxlgrfRUod8a4YHHXpA0NBrmxdDJZvKTUmr6p0/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Keith Kennedy",
             "uri": "https://maps.google.com/maps/contrib/116833290017099661719"
           },
           "q": "Wexford General Hospital, Newtown Road, Wexford"
         },
-        "duration": 1780,
+        "duration": 1806,
         "distance": 36976,
         "alts": [],
         "walk": null,
@@ -548,7 +548,7 @@
       "note": "Gorey is under 20 minutes per the agent; Enniscorthy is about the same distance south.",
       "category": "Towns and cities",
       "resolved": {
-        "at": "2026-11-25T13:55:44.281Z",
+        "at": "2026-12-21T13:55:32.696Z",
         "dest": {
           "name": "Market Square",
           "address": "Market Square, Enniscorthy, Co. Wexford",
@@ -558,19 +558,19 @@
           "lat": 52.5019662,
           "lng": -6.5689938,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJy9MA-IoAaEgRU9XWhIjmBlY/photos/AV-0GLeoxaLW7Q_UDTSnS20uYxFTWXR3sd0YxxX7h6wABesLl7QZlF2VOjSVkWNCDq_VCRwZse3cGK-CEv8GOWlmPf-6ZLI-NMwQuOWenOrPe6gTURrXfMV_XiXSB2YTBVUxtJ4G9TBqhNIvSaQDkqsa-43puPkXWsQ5neCC62wlyW6XU07eXIZTbmQoO9D757TWKvfVxX5wJ6lbBX3lW1MHinL5iZcPgdX4KO9f3B7qhsfWiBDlHCb487QIyhzzftqQe45k1N9RCoLyQNxO3AKE9slMPiYs_z0QpY6VfyC2zF_noJ2kDzX4Pmnvo848lysOa-DPt-jFyYxgMiWtxKBZxJaLN3srwFGEr_lTUqfdKKpHpkWaDxdgwEpJfQm3ij_pBNhP0pk3D17agrlEiaNPuY6EKkFY/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJy9MA-IoAaEgRU9XWhIjmBlY/photos/Af18TIrqe_7rS6K7qmk5_KKdEH76VKtUNxMXfAV05iq8sF0NDMKGAptUgzHQjTh4p3W_JR9dwlTiEwE_DPT9lZyMlH8yMkFYscMSmkq7EYhK7dxT5T1et17o4EctKgoCpLUJw5HjR_5pu1N2zIO8WMH1OxtL8EXepxp4EF7fHQku3guElixDMlhNDdLGh0d4Zh2oZrNEssf3ioGJJ2srBgh5wRAeZffusxxtCHG9HxCBw4DMGJBddMEeVu9yC4L0KBzkkKn_WD-d5Xhzl1Y_xeiuTipgyzuq4ljzkGoC0mH3XOS2cRTvdeYbcXwDbAlgN1phZ1RUo5gaWODzGOkKl8srO9wR86Bu3KFlta9kPWtrnN--YtBP3mLjhX8zFJqQAVmlACWFWjOAlAKXSnh467R7UibvSeRG/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Kevin Breen",
             "uri": "https://maps.google.com/maps/contrib/110676205157200649499"
           },
           "q": "Market Square, Enniscorthy"
         },
-        "duration": 1059,
+        "duration": 1044,
         "distance": 14534,
         "alts": [
           {
             "name": "Main Street",
-            "duration": 1259,
+            "duration": 1243,
             "distance": 18216
           }
         ],
@@ -595,27 +595,30 @@
       "note": "Wexford town is closest; Kilkenny is the nearest city.",
       "category": "Towns and cities",
       "resolved": {
-        "at": "2026-11-25T13:55:44.281Z",
+        "at": "2026-12-21T13:55:32.696Z",
         "dest": {
-          "name": "North Main Street",
-          "address": "N Main St, Townparks, Wexford",
-          "uri": "https://maps.google.com/?cid=11522806528969873353&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "name": "South Main Street",
+          "address": "S Main St, Townparks, Wexford",
+          "uri": "https://maps.google.com/?cid=8120137141956137743&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": null,
           "ratings": 0,
-          "lat": 52.3397664,
-          "lng": -6.4624939,
+          "lat": 52.3365693,
+          "lng": -6.4602719,
           "how": "named",
-          "photo": null,
-          "credit": null,
+          "photo": "https://places.googleapis.com/v1/places/ChIJG3YnU0IbaEgRD1PAUbWFsHA/photos/Af18TIrdxiBoepIftE6FV9XhSdRc8W0Eam_RhFPucIWFZKGeRSqhdBEZZ3F_uZmF2cdtZ8kVL_c542PeqI6RU_bP_VRJoiAeJ1uMdRRxdJ3KA98eg-Enl8Cvu7J17I-7UuCD70Zv0hlu-kSSBZkWGlXiMiZdzfV-5KbR7cfEBbhvRYWBxeXZqarez1RrcHX78qAMZMjfvqHiogkXRTbYdlRsHoJ6K7wSeosS34oZ-uTxBprJYx5dCg-pABJE4WDLjyrz-JeSlyRf634Gb8tGDK7hP9x5vR73_MigtB7QtyeEGwIu2FKgC69briF3MAU4aCsfXLAi8D89_y95MvLGa_in1jPX0fcl0fC0TAwDU_eBYojl_zLehKR_V1fthZu25hN8LBFhso4SWaz6jvKutM-hVjtAnlQ/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "thomas doyle",
+            "uri": "https://maps.google.com/maps/contrib/100519205669827056483"
+          },
           "q": "Main Street, Wexford"
         },
-        "duration": 2205,
-        "distance": 38256,
+        "duration": 2266,
+        "distance": 38618,
         "alts": [
           {
             "name": "Kilkenny Castle",
-            "duration": 4049,
-            "distance": 77967
+            "duration": 4058,
+            "distance": 77961
           }
         ],
         "walk": null,
@@ -636,7 +639,7 @@
       "note": "City centre by car, via the M11.",
       "category": "Towns and cities",
       "resolved": {
-        "at": "2026-11-25T13:55:44.281Z",
+        "at": "2026-12-21T13:55:32.696Z",
         "dest": {
           "name": "Saint Stephen's Green",
           "address": "St Stephen's Green, Dublin",
@@ -646,15 +649,15 @@
           "lat": 53.3369532,
           "lng": -6.259999,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJLaxzLpkOZ0gRglayQz8vRKA/photos/AV-0GLfkdbaIPZLeWU65XSMxttHr5nOhL0VjaEaGiA37lsuoeq1cUO-dpRSchYmqZrFsOKXpB-lo7OgXZvLlOWPzqrb89YsAylLJXF_RbOkjvxuJ1Taves4hk0Rv9lGu1R4O8Ty8ggXohY-8eizbb8uhfAHCoV0eUmlU1zzODRvZz8zjliQvzMIb08x-F4pcheBANCSmow5SRrB4KDgNnVCiK5nyY4HB_KcM-VaapR-6eu4Syo8zxXEcLAh1UO6KKJQyaZJ5JpX-pFrHDYaFlF3DmUg9o_Ik2mVSs1pIzYpNt8PL0DYT8NtlGVNl4Nb8So0QE7l8h9yeYCK74Xt3eYA_yPOU3tU-LwXugTnEJiI9dYODSthG4_bOtxWEMlwo2wt1cXa7nJZzcN_rlsdLbhmKhFk_vw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLaxzLpkOZ0gRglayQz8vRKA/photos/Af18TIrvINs8U5mN847rlMxiQs3FLZQquB-A0shb4tgtQK45-ENw7W5Tbs7LV_zNYKKhpWDxkdVhMgupDI5hNVPqD1rcBVxEgmPcI9gjC5CcJbEHtUJ5mMnRgAjIOSYuehMubS4zxNOyGoMFMRG0FHAwMyDtEB5oxBAAc2Ls63XA0mJogmyqaPLHbpcaOpxyaPRHvKMoJvPN7T8hruFCd1sqtG85HvZe-PD1rn6grBRGIvamBCoIpR52s6DWGVjvpVPOtM8TvrA7OMv3m2oWaomimhwdeAbYBjmYceA3oUcGCfQciAzSvlvkoMRBZTn1M3I1ditU0yvHsd-9EiEkuhlcb6v_hpxnWnjPD61xHp6C5aeZw0IVgh1Xzwf6ZQllTO0r6lpjcU88VsCxdxRat2BzTkYcbA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "gary xing",
             "uri": "https://maps.google.com/maps/contrib/110591973447521297773"
           },
           "q": "St Stephen's Green, Dublin"
         },
-        "duration": 5384,
-        "distance": 106679,
+        "duration": 5448,
+        "distance": 106389,
         "alts": [],
         "walk": null,
         "bike": null
@@ -674,24 +677,24 @@
       "note": "",
       "category": "Towns and cities",
       "resolved": {
-        "at": "2026-11-25T13:55:44.281Z",
+        "at": "2026-12-21T13:55:32.696Z",
         "dest": {
           "name": "The English Market",
           "address": "Grand Parade, Centre, Cork",
           "uri": "https://maps.google.com/?cid=10249934499091137280&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.6,
-          "ratings": 11818,
+          "ratings": 11868,
           "lat": 51.8976635,
           "lng": -8.4750684,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJt0TfOD2QREgRAENZ1R4VP44/photos/AV-0GLewlcQ85HaBOd0vxxj93EX7TwxDE_3kGY4cnzPIz2G0TtTClE_lp1PQZp0jgW4Dp8RPsutqAnirmy0uNN58aPM_1DKdPUEV55vNhbkZYTGX4xlIwSXIs-KHF3XojNRyCv7kuaO71pfiiM4KYWHCZX_0JBIOum3LC8q7Smu6nSNtdIatFLOXmu6AMX6Tl4TNd3m-UIuCoeOgFThtEdUL_MW0dm9atbd2vXtyQR8Z_MZvDmeZD57bf9DhANn2KxatXlRlD-fjHVyR-3sFSSgFTvQSgxzzo6dSSwxtMTz3JJpI0xchYvZvaC2ndnHtp1N04NufUByISPRt1FNWQrYiDvlzgPNxPT9MBBXVq-W22KjlqMq_e7maOrsXDocjII42gD52IvqhXpzW3PRuEOHoq-AcaRYNwAEenheVMbRYaAynuA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJt0TfOD2QREgRAENZ1R4VP44/photos/Af18TIqs54IqgCjzqrryKjoxylVRH7r9fbZhEd6_aERrTmILgdA2s4znmvQrKZu-Mw9A_K1tEV5aIiMzdG0FL-_1rcAkkOVcC2oHX9yyyGO34tP5HmkGNLUCD6X6aFmHCjZjeFE9di1K6LUYOAQIOkzyyul5HRvMDpL_c1xXvIF72Mh_PfnFHqDXFoOAsE_wK3M8ZLXHSoNRtHxzDqRt76ivECrtCAnbKipBF1m4HvCTGcsuz2-QUurfORjfeMZ7VKL2SisK83orQGiJV1bq2I4MyCB2D5EEQnUIJa5KegPVX3oAbHJmeYs6pUNTs82hkiYaiEVGYtRmcTp_mRzTiMWJeGBQeLO6k8MZ9GXuVyRpDYwCP7XVmS1soC2WC4zOU3t1SuL4lVlBaihdn5cMGE8lH78e4aM/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
-            "name": "helio paschoal",
-            "uri": "https://maps.google.com/maps/contrib/113462965105827515045"
+            "name": "Abdallah Abu Ghalyoun",
+            "uri": "https://maps.google.com/maps/contrib/117427957812332051653"
           },
           "q": "English Market, Cork"
         },
-        "duration": 9317,
+        "duration": 9281,
         "distance": 185430,
         "alts": [],
         "walk": null,
@@ -713,29 +716,29 @@
       "note": "Rosslare–Dublin line: 5 trains each weekday calling at Gorey and Enniscorthy; the fastest from Gorey takes about 1h43 to Connolly.",
       "category": "Getting away",
       "resolved": {
-        "at": "2026-11-25T13:55:44.281Z",
+        "at": "2026-12-21T13:55:32.696Z",
         "dest": {
           "name": "Enniscorthy",
           "address": "Templeshannon, Enniscorthy, Co. Wexford, Ireland",
           "uri": "https://maps.google.com/?cid=18036724350518378643&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.3,
-          "ratings": 24,
+          "ratings": 26,
           "lat": 52.5044428,
           "lng": -6.5662642,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJnQGO5IsAaEgRk0BJ8DtRT_o/photos/AV-0GLduB9dMvaGtjuJTNFboWbyJnGFcomi6eSDOyqMA4toooOBK8tgqIbeZ-kU77a-H8hdjr__N1OUQ4_PBClQjJhJjk3GFurRr4-k65SJweTe_RfiuA6Cx2bPwPpVIaZPNFsbLjywSyY0zxHGxFx8ggl2_WudCpXI5mN4WKTdD_TPuxTmkW06_k04wYfj3R6JPj_kOyjXqls5RZqoOFRFvjhyTGmDujgPB3uJgcGnilgeJL1YFWu2q8LfTLc8UwTw-5IPOcjgehVceAG4WWLCf4rFN6Dy9C_OqID-zjl5215Py44qciw8hIYyIwTwlySTwohRiIS6dUV9B1xddEI75v3KPpyBBBaacbF0atHFzUGXZ2dTp93WhQ4L_kOtgs5r3LWp04QKlmW-pOXcW0Z1_JmCa6vnMo5Q/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJnQGO5IsAaEgRk0BJ8DtRT_o/photos/Af18TIqSzdVao4Fg3ewoqvY7_WSxrrOVp7F2l3pkeDdoVLf2rrVuwbGWDU-ED1vsC4t1fi0cSjK-bgeO5arh-_Nw0BFSXjd9oYbyTPd7aPBZ7NtDxhF2COTKfAElT9cBffnMm48PI3qGU859UzDxgaAJKpIF3Qi1dRlG_8gqdebuU-2Dt6w-QF0AkaHXR1KJbZAO4hGBJv8oKVqVK0TVnhLZbiLFnvhXARxJ3DCybEByyJD9vggEAcc8VMM5xz08L9jOk4xV0I71rf1REmu48zDnaJNCkXJ1UmURdfOw66hkQh3qLyTvDSJ3KizoXJTMZPGUqVewVbk3DoCF9soIEan1qd0ZyEEHUjx4dwRZ4dZwRBr_-MjmW-bVY-5ydZMSjRKrsvlr5Db1RaPbBKJboZYUlWxUoyl8fog/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Jack Greagsbey",
             "uri": "https://maps.google.com/maps/contrib/100504599613947561220"
           },
           "q": "Enniscorthy railway station"
         },
-        "duration": 932,
+        "duration": 973,
         "distance": 14620,
         "alts": [
           {
             "name": "Gorey",
-            "duration": 1166,
+            "duration": 1190,
             "distance": 18568
           }
         ],
@@ -759,24 +762,24 @@
       "note": "The trip you and your parents will make most.",
       "category": "Getting away",
       "resolved": {
-        "at": "2026-11-25T13:55:44.281Z",
+        "at": "2026-12-21T13:55:32.696Z",
         "dest": {
           "name": "Dublin Airport",
           "address": "Dublin",
           "uri": "https://maps.google.com/?cid=6129992510080414549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.1,
-          "ratings": 42944,
+          "ratings": 43608,
           "lat": 53.425632,
           "lng": -6.257375499999999,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJLxmTab4RZ0gRVfMlt7UbElU/photos/AV-0GLdJl1ZnN38D0R-9o3RqBLpxZJwECLE8dG8bB5-XQZwVme-CWs5avsXLftzrx-iY2P38Dvgw2CMLKUOzR706Mel06M4fOzDBru3aV3yWHLZgst0XxRYGPLZZrKO_UWslFHhLlzfMiWWTJmaavUU4bZFUlY5G2Vs4e5Me_zkr5u_nwx9rMHe226NT9ppXH64hw395zb-H-LCKvM-gLQvrxgK8MlhkYR9YEab7RyTDP6tNyY3EvbbuFYyA_lLn_d4_Zz0gdidcQnJsKOpaniAR1DXEz0pzGDSYUj4AJKqFcAPNCr1EMLw-KI6C-vCjr8JyKA8Q7unlKo13asXto7u8qT9cRUda076Y8FtmTkl6-gFkiruzysQZb_VVgTu_Ro3Cv_9mI4PQo4kbmW0zBDFOFMph3HubwRA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLxmTab4RZ0gRVfMlt7UbElU/photos/Af18TIoMJjfqfQ3hnZgHRCDhwCftcRnUd4pDmX0Tq27fM6zN-RQYfqBuHrerI11lFMAiQs4oz0lpI9zD-5xF19J4QPW13VawSAHXgLlQYmW65Vc4qNanWRsZ78AZWoN3-ksaNX9fzCtZQaadQAdi47vM5U0LE7HXEr6vYGZOCsqT4Lpa0XHMhuLdVewN4WxNHSEmtVj2DEE9mEL5w7aVQY49KSQdpv9NWCNGLE76UOEQ6dJLTfDLLPOjdv6eZACFpVJjrsgg9O7vJDbRKkMZCaDpj72h9jgMQm2HZx7o1p62NeEnHTb2M3pguV3wPStF85bUcvkhrPCnENEurwkFbXioT1swNJFWNyNH_yghW5WGd-bY3YpW6NufcDX0Ojv8ytB_YzTKQQ9QyXMtnT-AudqnFKMKrj32xo4/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Stephen Cassidy",
             "uri": "https://maps.google.com/maps/contrib/114013528308167523915"
           },
           "q": "Dublin Airport"
         },
-        "duration": 5438,
+        "duration": 5440,
         "distance": 129974,
         "alts": [],
         "walk": null,
