@@ -535,17 +535,17 @@
       "recheck": true
     },
     {
-      "id": "ballinkillen-bagenalstown",
-      "name": "Ballinkillen",
-      "left": "2026-12-19",
-      "reason": "bumped by Dollardstown, Beauparc (3.0, AI only, no ratings yet) vs Ballinkillen 3.0 (AI 3.0 + Gabor 3 + George 3); tie, new finds win; Ballinkillen was the longest-standing rated incumbent at 3.0 (on since 2 Dec). Still for sale at €450k",
-      "lastPrice": 450000,
+      "id": "tankardstown-ballylynan",
+      "name": "Tankardstown",
+      "left": "2026-12-21",
+      "reason": "re-ranked out 21 Dec: score fell to 2.67 (AI 3.0 + Gabor 3 + George 2: 'Too small, and the neighbor is too close. The truck yard is also too close') below archived Ballinkillen (3.0, still for sale). Still for sale at €385k",
+      "lastPrice": 385000,
       "aiStars": 3,
       "human": {
         "n": 2,
-        "avg": 3.0
+        "avg": 2.5
       },
-      "listingUrl": "https://www.daft.ie/for-sale/ballinkillen-muine-bheag-co-carlow/6676559",
+      "listingUrl": "https://www.daft.ie/for-sale/knocknarea-tankardstown-ballylinan-athy-co-kildare/6746249",
       "recheck": true
     }
   ]

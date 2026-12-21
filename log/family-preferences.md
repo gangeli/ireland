@@ -107,3 +107,12 @@ Gabor agreed with the 2.5 scores for the 2 Nov charm near misses (Dairyland Cott
 - Rathmoley 5 (Gabor 3): "I like the house, its size and floor plan. It provides fairly separated areas for two families, one small and one large. The yard is decent size. Needs dog fence for the front grass area, and perhaps a 'corridor' for the dogs to get there from the house. Heating should be double-checked; it may be flimsy."
 - Garryvadden 4 (Gabor 3): "Nice, secluded, modern, well designed house, decent yard. Two bathrooms only; one is badly missing in the bedroom wing."
 - Lessons: a layout that gives the parents their own semi-separate zone (their bedroom + bath + a living room or playroom with its own door) is a big plus for George — reward "two families under one roof" plans. Fenced dog runs from the house to the garden matter (the parents' dogs). Bathroom placement matters as much as count: each sleeping wing needs its own. Secluded, well-designed modern houses on decent plots score well with him even when plain-ish.
+
+## George's six ratings (21 Dec)
+- Bregorteen 4: "Large house and ground. Not much character, but quite convenient; two bedrooms with en-suite, two others relying on a big bathroom. Large common areas, extra WC."
+- Dollardstown 4: "Large house with enough room for all 6 of us. The yard seems to be fenced, but not too big. One neighbor is very close."
+- Featherbed Lane 3: "Very nice modern house with reasonable grounds, but the floor plan is not convenient. The neighbor is way too close."
+- Field View Lodge 3: "No floor plan, the ground floor bedroom is very small. Neighbor very close."
+- Sea View Lodge 3: "Large enough house and grounds. Convenient floor plan, but not much common area - unless the sunroom can be properly heated. Separate WC for the coming areas. Yard may need additional fencing for the dogs."
+- Tankardstown 2: "Too small, and the neighbor is too close. The truck yard is also too close."
+- Lessons: room for all six is what lifts a house to 4 for him, even plain and with a close neighbour (Bregorteen, Dollardstown). A close neighbour caps an otherwise good house at 3; close neighbour plus small house plus a vehicle yard is a 2. A very small ground-floor bedroom counts against a house. A sunroom only counts as common area if it is properly heated. He checks whether the yard is fenced for the dogs.
