@@ -165,7 +165,7 @@
         "basis": "Mixed Catholic school of about 133 pupils with special classes (2026 advert); no DEIS status or inspection report found, as gov.ie's report search is behind a verification check."
       },
       "resolved": {
-        "at": "2026-11-26T14:05:48.864Z",
+        "at": "2026-12-22T13:54:16.345Z",
         "dest": {
           "name": "Glynn National School",
           "address": "Carrigmannon Woods, Bolabaun, Enniscorthy, Co. Wexford, Y21 DX47",
@@ -179,12 +179,12 @@
           "credit": null,
           "q": "Glynn National School, Glynn, Co. Wexford"
         },
-        "duration": 513,
+        "duration": 514,
         "distance": 5605,
         "alts": [
           {
             "name": "Glynn National School",
-            "duration": 513,
+            "duration": 514,
             "distance": 5605
           }
         ],
@@ -225,7 +225,7 @@
         "basis": "Named among Wexford's well-placed schools in the Irish Times feeder tables (South East Radio, Dec 2019) and on an older Sunday Independent best-performers list; no recent percentage found."
       },
       "resolved": {
-        "at": "2026-11-26T14:05:48.864Z",
+        "at": "2026-12-22T13:54:16.345Z",
         "dest": {
           "name": "St. Peter's College Secondary School",
           "address": "Summerhill Heights, Townparks, Wexford, Y35 P8WT",
@@ -235,14 +235,14 @@
           "lat": 52.3352216,
           "lng": -6.473201899999999,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJrbzUybEPZ0gRxIduSWzoC90/photos/AV-0GLd0GsXTSZOMLqq12YFOK2Vm0j3ArOZhU1RUlt_o5Y2GP67FjCCAGq3K9SRpKVTObRkvMnyEGhcUNN5XLD67UsAiATmARSlJHEWL8bl0vOLNpPonC70kMR4Fele9E_m4hgLOOSE4x9C1k3Fejnlb-EBlRy0A3z_tcGJBhOlizifYrpB31beHNE4v-o3BR95mn2AX69gvFHRcsjPN3m8i5TVl9VlO6POzi17CgHTDLunntaSoXhe6NCF82rP5Qptl4kDuTT8mWk8gP7JnHhZTB_iAjI6yIGHS-CJa2cOaQiGARrWACcGeitLCCJ2ZZsYvCpGybyabILBg1Dv9Na55DH9oPT7hcJg8z3JpYemB7LPz3mW1KkpCibL6EC85IFBE-MTJhSZoS9YP9ENqisKM0B0T2YQ/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJrbzUybEPZ0gRxIduSWzoC90/photos/Af18TIqHgm7D55wVvqhdgHbIXeoJZeXeCydrMV6I95lWECcWnhhLwH5QjXil0VljW3dovbaoGcwYBP-_-_PXFDvjAHH_PA5A7zyBwjA1wISaV8qLykiPom4zvIcBDTko7_4UJJo88MQuQShn0nqoKDwJ4JFQC7fgSFF5AadgUNoMjHBSQM035nyZrHwJu9hF8hZF8MOmMTxuG6uhgXnRgYBFyBV7_wn0An2YpgTiEwqZHJ93SXUjvq-tpSoKJxb9Bv7VqmnYo-VS4utvnBywwFLR2eKMMeFkpKLImMU30tGhNfbSL2cZUSP5Yk4UXa4hAeL3awiBFXVqonPHQiBrwlgDs8Pt7XuI0Nuem-rhToZjAXJLHZQr2GCFJmBbc0Mc0ROmqZqTypNzDP51ghJEHLDqvu_eP-Y/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Mairead Coleman",
             "uri": "https://maps.google.com/maps/contrib/117150877286568789860"
           },
           "q": "St Peter's College, Summerhill, Wexford"
         },
-        "duration": 918,
+        "duration": 1002,
         "distance": 9972,
         "alts": [],
         "walk": null,
@@ -266,7 +266,7 @@
       "note": "Family-run Londis at Larkin's Cross in Barntown; the Mother Hubbards fuel stop on the N25 at Ballyhine is closer.",
       "category": "Groceries",
       "resolved": {
-        "at": "2026-11-26T14:05:48.864Z",
+        "at": "2026-12-22T13:54:16.345Z",
         "dest": {
           "name": "Mother Hubbards",
           "address": "Larkins Cross, Ballyhit, Larkins Cross, Co. IE",
@@ -280,7 +280,7 @@
           "credit": null,
           "q": "Mother Hubbards, Ballyhine, Barntown, Co. Wexford"
         },
-        "duration": 241,
+        "duration": 237,
         "distance": 2652,
         "alts": [
           {
@@ -322,24 +322,24 @@
       "note": "Wexford town's full supermarkets, about 8–9 km east.",
       "category": "Groceries",
       "resolved": {
-        "at": "2026-11-26T14:05:48.864Z",
+        "at": "2026-12-22T13:54:16.345Z",
         "dest": {
           "name": "Tesco Extra",
           "address": "Distillery Rd, Townparks, Wexford, Y35 AD98",
           "uri": "https://maps.google.com/?cid=9758262122462699949&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.2,
-          "ratings": 657,
+          "ratings": 668,
           "lat": 52.332302399999996,
           "lng": -6.4609839,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJlWizQ2gbaEgRreGJ6rJPbIc/photos/AV-0GLfniVEmDx8Z6xzGp2R6X9r6EuG8zAKeu-OHsj3DnkcPxTDsH2sASHXFKWqOAmDmilNCMK4nlU1CDAl-jdRB1UQd0950dF5BScyjRhdPBUvG644RoIkfKRTjuo1zV6As-j5Jqhm6Rd8kxnfEOKEBLHk_GnYh5HNhKhpBuwkJ2v0YEkYQv8KF71XUXNCkEERS2FDPyJL9fNOMecxyC_b7r0i5cWptcsQmSKgKZmBn2hMvtRMvo4CJiyeefQCItiYRDabyKBFXs0SsRJ9tfwWTK49IH9JNOIHMNDnFnT08wX1eKd4YVHaVywtSm3G2XpkMkKmk8IM2q5eg6WSb0hN8ep_d19F3F_q4SWunz4PlYOtDQZFAVTWr15vxQcKHrIbUYqJ8hKKJSqkaAHW4ZEEeaI_q70BhBIY/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJlWizQ2gbaEgRreGJ6rJPbIc/photos/Af18TIoMmXOy4TQlJ5OXnRuTu4amFheqp1iL-ND36aBsbC4bjAvDDDwpjgMimATiy-huLuT6gXD60aG0-m1wm6TllV8TTqNuPE_fZ-Ah5I_0_O4P8UXZ5fvTOqPoiNvkcbI2MuOnULQlrsPr1HkAjLdsUApJNcxvDkPDuuHR1CtrCdmk_Jcn3XvJP1tTyO179p-1abZo3EcSBbmOzvuZt5F1eHffDxtgFKhzzzUav4qRNlFsvMJnqdeZysUfYsz41TEbPd6uT0Wa_Ah5xy_r1jH2EvyZUfngyyFiT6hrKfusONNE4mIc4puS4dZx6-VUs0uFEny0ne8FVBUYTUL73QGH8rP3SjHPUL7tRCTbIdHpYFS0wAY-XEvhUUT6khgzpAoAl9kBsQWy63wTaQt5tvKlfUtrpOI8ubg/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Greg S",
             "uri": "https://maps.google.com/maps/contrib/113682781732724541407"
           },
           "q": "Tesco Extra, Clonard Road, Wexford"
         },
-        "duration": 881,
+        "duration": 876,
         "distance": 11085,
         "alts": [],
         "walk": null,
@@ -362,24 +362,24 @@
       "note": "Best restaurant in Co. Wexford at the 2026 Restaurant Association Awards, on the quay in town.",
       "category": "Eating out",
       "resolved": {
-        "at": "2026-11-26T14:05:48.864Z",
+        "at": "2026-12-22T13:54:16.345Z",
         "dest": {
           "name": "La Côte Seafood Restaurant",
           "address": "Church Ln, Townparks, Wexford",
           "uri": "https://maps.google.com/?cid=1505038874505819357&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.7,
-          "ratings": 517,
+          "ratings": 518,
           "lat": 52.3388515,
           "lng": -6.4597218,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJ9arzjUMbaEgR3bQS4OH44hQ/photos/AV-0GLchyU-jF0R7ESSqO7XhjHvvmUvAY1Pw9mdAzq6PqFqiFAjWUW8Wqg_OLU9V9vbEf2DXFr9dAPzQJVSYBvy8Stua9ojrEUOcuaGf_dQ08gWoLlamYqtaMVA-PySdj3kRZ8BLYy_ZIsIjycv8JnkLxtB3ME1GnwcMhL-sqOSh5_w1O3BlMpBT63ZXHGU0MhCkvbJXAKW84O3ymRAqrkSBQyX-rlsaINZTu3Czzc1Jv6YNnAqqTRodrC-decgnpkLxfRH6JuBfmnrcQIVNQFJEigCdlWSXRhFxyKd-fvD-H3wmHVgutgYjh-MTUq8hWzvxIepui4epqR_HdTgjca_E4yl_V1Ex4669Btf0NNKpPkkpDhWX54Jd6MErFbJEbmM5JjZxao2pRE6hDyOr0KxhbN_2Bjyr9WA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ9arzjUMbaEgR3bQS4OH44hQ/photos/Af18TIrbt4qeMpu6gQXCURPvjrOmgusj9gjI-60xPS2wPjPkMcjw6uVSv-7DZpOp64QwWEzJigW-s_FdS5E-ZC51PGD3kvvltFszV2Znnygt60yr6b4uX_6jfxjILz99yD6vlKxlimMpu8sA56mpTzL96v_zfkMyj1DpcIotIAT_RnZk742grayZhMpzNph0hkXTUS3QnY0DK0822tK8BaCjkcbz6ci8izoa7HYmb718XDINnSBlB9V7Q-PDRM0X6GW17QMPPUsFmxqZY6CGB0mQRRdiBhwZFvUna4ZvvV414ZfBfYStglBnuaSaE4aK0WOQxgu_RgeD9jmVV0YmuDJvXxZ1nJuOU8NpeLbCtcU-sYhzY0n9WiXZb6Mse4NXedVcuKMtzz4PBRGTdIQyfcEpNnKJ4kA5gpg/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "La Côte Seafood Restaurant",
             "uri": "https://maps.google.com/maps/contrib/115880974753039579345"
           },
           "q": "La Côte Seafood Restaurant, Custom House Quay, Wexford"
         },
-        "duration": 932,
+        "duration": 935,
         "distance": 10481,
         "alts": [],
         "walk": null,
@@ -402,24 +402,24 @@
       "note": "All-ages 24-hour ED, about 8 km east in a straight line on Newtown Road.",
       "category": "Health",
       "resolved": {
-        "at": "2026-11-26T14:05:48.864Z",
+        "at": "2026-12-22T13:54:16.345Z",
         "dest": {
           "name": "Wexford General Hospital",
           "address": "Newtown Rd, Carricklawn, Wexford, Y35 Y17D",
           "uri": "https://maps.google.com/?cid=2703091205570474847&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 3.4,
-          "ratings": 213,
+          "ratings": 214,
           "lat": 52.343234300000006,
           "lng": -6.4831372,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJ1SE5gKgcaEgRX7OCPyFPgyU/photos/AV-0GLcWlNc_HbfC9GyXldi0oMrSgos44mrXnJrIJsI5yasAQCDfjmCcxpgX1B1NHj-IsfCXeEmumuiMcXt1DIAgGO9pIa9F2DiWCd5Z7HSu7j9xVBaPtdUSO_XDvidXm5HJuydt9rbXOBMr0BW8u6KPc-KnEC6W09iKIz92Bwewn6hSTIV-uT3O36o_N3egE0y82TPXHNWVAtiT4WW40wVsNHoXPBd8OZj94LEEyXfUHZ7BvZ4AtzsCb85IWb8Iv7vQPJvofnC-DI6-i4fXyyei4J5PRL6bL5VSqThwp910Rt9Lp1QIdaPCg6TNuR4orrghHqoPRVPJ5PSCsdq28GL5o61SwhQr7xP8G4wTBVIrLmvTc3eK9yg3kpp4TIzv-xcNoE59ExLnw7M69ezS6ei-Q793jCn9pB4/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ1SE5gKgcaEgRX7OCPyFPgyU/photos/Af18TIp9vKtKGrsIzA02jtMEJmUeEMyada5iaz42VSXIbUYvFbTrQc4Xydpca8q8zbpoh3Gj5nlf2VgsSO7MHOoHigQsSdMwWr2izWXLQ8yjcV_WBEiaJt-dO44hPm9nMZKPxuA_05ZeoQrEVnJSBiy3QJzekck-jsacnhVqmpmRAcTf23aTO1ji2qsnwQ2jeymHYWdPaNOcxmyyhk5EvlaZQIAAg6mnZ3wU_jG7QbjPOL8sawOTFJtl1F4I_cPiE6-QNYzfr8aXAwstF1MfTOKN2fJZUVa4KcwF0JKB32XJ-BZM6a_HDuhcHkmc7qXEVrh7pJu1xP-FVdG3oPqMI9YTt8ZqzW5ke_s9zRUbq5cIjJ_KWdPmLvJfWxPRmy9BgGOApDmfLpICIA9zH7PZeeY6Xjpya9KL6hw/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Keith Kennedy",
             "uri": "https://maps.google.com/maps/contrib/116833290017099661719"
           },
           "q": "Wexford General Hospital, Newtown Road, Wexford"
         },
-        "duration": 609,
+        "duration": 610,
         "distance": 8588,
         "alts": [],
         "walk": null,
@@ -443,7 +443,7 @@
       "note": "Wexford (county town, about 21,000 people), about 9 km east via the N25.",
       "category": "Towns and cities",
       "resolved": {
-        "at": "2026-11-26T14:05:48.864Z",
+        "at": "2026-12-22T13:54:16.345Z",
         "dest": {
           "name": "South Main Street",
           "address": "S Main St, Townparks, Wexford",
@@ -453,19 +453,19 @@
           "lat": 52.3365693,
           "lng": -6.4602719,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJG3YnU0IbaEgRD1PAUbWFsHA/photos/AV-0GLe2kfgEmHKeE5zczDUitA0NtnC3vbbS-f_VrqiMKaCG2IvG2D8I9zrOxnyg18Cghi0kc-RLqWAJrhviYr3AQ7ZUU-KTWiVXkkCQ6Joi8O-lNG1EiBHXNtO5uAPjnmd80tKe6zXXAV9uidOGFnqWyborbkw1RX_v7FjetoPa6O4F0YbSNzSnDs0bDAgowR6nOmPo6bf0KRyAoTZm1DjSQA0drH5OS-EHWHTogspqZlm2A0czUG6ZH2DDCDDCXu8_Ded_Xqm3Qr22LNbxou6i0EQpsS9h0gt9Zx4FqaRP6mS9TZPSbKpZusivf4-fb4CJhqAAQnCxCtEcoOPyoxph2v4mWrUav0gHh3Ai9F0oaiEoIIJDXrEPqCh161-hP9TKoqbtE_kAyn4qA8gDvAv2eSEWua8/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJG3YnU0IbaEgRD1PAUbWFsHA/photos/Af18TIofj_uZ4ZEYSloHa0XVqJ7RvbeVYoj1TOQrOrDaiKxW2efTkyFGnl7tYFYtf1ze2qExmsDHK_iAM-M6JKVWhkjNx6tcEPzFcvaq0wMeYVt3gOUxoMgkDx-n_Aos_tvg-Q0nk2IB7I4joN4CP_FS5cw-dKyNb60J-Kd6MHQlpQO65lZne5RR7uZtk2YqFcddMhxuukSDk7kZqkzs_xqdRBYN-1HXxGsoLH3Odk6vfVE4kv6P9PIlRUgj9BSCEVHBedZa8xi8Q6N15YhyLT_FKYCzTa6QZPDDY3CvKg6DzwOfCROsSXdHQrKBQoht8aRAEHJetFsEagAlVBzow82FEGtfiqn39IXHdOUUJ1j7GZL0b5tgePD2OQdwml0SY-xU15gnBjFjAnRY90YxQmITndM1s_w/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "thomas doyle",
             "uri": "https://maps.google.com/maps/contrib/100519205669827056483"
           },
           "q": "Main Street, Wexford"
         },
-        "duration": 955,
+        "duration": 952,
         "distance": 10468,
         "alts": [
           {
             "name": "The Bullring Market",
-            "duration": 1087,
+            "duration": 1021,
             "distance": 10405
           }
         ],
@@ -489,7 +489,7 @@
       "note": "Nearest city, roughly 50 minutes west via the N25 and New Ross.",
       "category": "Towns and cities",
       "resolved": {
-        "at": "2026-11-26T14:05:48.864Z",
+        "at": "2026-12-22T13:54:16.345Z",
         "dest": {
           "name": "Reginald’s Tower",
           "address": "The Quay, Waterford",
@@ -499,14 +499,14 @@
           "lat": 52.260445999999995,
           "lng": -7.1054606,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJ4_w6JTW_QkgReBpjzTJuEPY/photos/AV-0GLftURXIj7tsR_g-08avv5U35p3edPsex1t60TvpCnlI6YBKFa30njYnJVwpmkeUcqTIWhY806mjMGIDtSDyt8hw3k389OD_jC8l_-vq7tLBUepxxeXnlnEvsMKkv4frWjuYfMO2LrumEr8kJ3NHY6IyLCJi-45Gh2pEGygAr-d3Bpw_oag9x67gi6qmryDGBPV55peIL6RF_xEIzWBQyKb_QK4td94g-3tWEvuRDtvO_qGsYQXB-4FDNig-mXyovd2DEfk_K1ksz7izHJb3xi8dB2ZA3hA5sw_ZKQrBTUosPsqL9VDWFJWDSsF6EyoWdL_zOq3gAZk9nxZl4OCyRNSRzLBgZe91yEz0OBtDK6zv3EYD4NZgQ8ybGglCXN56cFWx95PWYq6c5ceQgZwzvQMIv0Gk/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ4_w6JTW_QkgReBpjzTJuEPY/photos/Af18TIqtUBied8YJROMxNgvLD4z9GT7u7-lP44hDJfxuhIGHCXO6fTfOQUBzpRsmPnDarlwLvSZy5aBaGMBE2ItPy4CJ6_hF6fxZAg1Vmyjw7rrogcrlBrgDGx-q8D2uW8Cq6g_1vKdTJMg8OTXq92ondC2o_erV41uwuGZay7DWBPpFmhCDDfXe3GgjzyWEW_THy_SvqJ2Z8KUxrELSedlaa6mF8XyYBZ_nH9o1RanR_YbUUYDGSN4Y_mtO4fygPwoyNVfsuzKuOOO-uFRUVPhn1c6obWpKNbrGGCpDaHxf_9h8-zBXct4o6sbp6QswOUnN-Y0ZTwdNdaBBuSYMdD-AFBjmRh4gczKcDVSdYhK0pG_Hcw2jLW2sam2oAmNuUop3WbToNMSleVaa9vtpMG7aauawLq6r/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "THE EXPLORER",
             "uri": "https://maps.google.com/maps/contrib/113768639315364178628"
           },
           "q": "Reginald's Tower, Waterford"
         },
-        "duration": 2822,
+        "duration": 2813,
         "distance": 49066,
         "alts": [],
         "walk": null,
@@ -527,7 +527,7 @@
       "category": "Towns and cities",
       "day": "saturday",
       "resolved": {
-        "at": "2026-11-26T14:05:48.864Z",
+        "at": "2026-12-22T13:54:16.345Z",
         "dest": {
           "name": "Saint Stephen's Green",
           "address": "St Stephen's Green, Dublin",
@@ -537,15 +537,15 @@
           "lat": 53.3369532,
           "lng": -6.259999,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJLaxzLpkOZ0gRglayQz8vRKA/photos/AV-0GLf1XvvO5yxnjxZ3-H-SbWfjlQB8NUXQFhFDyDGQxqG02_mY_9VTi4XBsZcBAUuKR-qjSfASQcMUmjtS_gCr7gj8xBaoDxj-eSE5dlPmtZ7oTJqBKY9XWjDjHAJ9_lIcz5i4zP79Win6xLyo0HhPvCLD7UgW3lCwYVzdEiREJXMQcLRMEY1yM0pTAdfbVEGfOxYv42NegA6m4FzqYVj13ZQR8YAe8WjeTO_JB2VZsk-8RCsWEhGWP7WiOKgt4SHpoUQbV5NF-uTY6pOQCPAbVJBIVqF8v_AZZFNBgMxE1-dgMN5pJ4VTKOZZf2NYe1o77wC1GFhs1Wyz3laGsGpxX8fJtMxEXu8SD7BrCBbPJ50p7WwgPXCy6-ROwbgDtGzoYp-SYnZO3EWJEf_BfAa1nsqXNQ/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLaxzLpkOZ0gRglayQz8vRKA/photos/Af18TIoBKA1WlSXoXNvoTHyNHk55KM0wTD5AX1b-P6odLm9YflOqtzayJIFO98BTZRAYbwRsKQ_8-Wrcz6vT30EojfENYclxY0xWI4Tn8BdTS0PEp_bYaCANDih6H1Gl4KJBbbohW8pp2oNRCBJkeEloBCkM1MgjB5sO9fOnJ9uAkuc0YC0quQkFE7VylFlVuoNy7jKfAh3ibnpUj9IqG9cXZAAAkEGtYORvMklJoU3K1pvXMWpGcKmHj4qNYqOfxNpC4wkyhWWtqbuoxrLrhccB5geE22TLAUopNfnq1trsjWCpjvmQI6iiF1yymA-seuUXL1pguecYquMLnZKcLQc9sWTraGV8z6baoO2EguvAnda8Ge2hITfZQdRERWYg1jdwBb77yy0Sn2CWOZAW-ahNETcRRQ/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "gary xing",
             "uri": "https://maps.google.com/maps/contrib/110591973447521297773"
           },
           "q": "St Stephen's Green, Dublin"
         },
-        "duration": 6562,
-        "distance": 139823,
+        "duration": 6597,
+        "distance": 139533,
         "alts": [],
         "walk": null,
         "bike": null
@@ -565,24 +565,24 @@
       "category": "Towns and cities",
       "day": "saturday",
       "resolved": {
-        "at": "2026-11-26T14:05:48.864Z",
+        "at": "2026-12-22T13:54:16.345Z",
         "dest": {
           "name": "The English Market",
           "address": "Grand Parade, Centre, Cork",
           "uri": "https://maps.google.com/?cid=10249934499091137280&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.6,
-          "ratings": 11820,
+          "ratings": 11872,
           "lat": 51.8976635,
           "lng": -8.4750684,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJt0TfOD2QREgRAENZ1R4VP44/photos/AV-0GLcBHzRWH25hXKpEEUgWdMtbh9rVo3YMjb3yayQqZqzwmTjm4wFL2wNLz24Ky2g5GOj4cD1mabkiWBODpGuTo5TnySEn6D2-fCvI1zLZ3ogQeAWZNPSS7_-GlbaC3Zr-TuZGOW2CbuABTUwmJ5XpMVZkRkCcd5KAGOY2OqSvuIEjhVomICHOetoYN5UneAAQfXJ-9qZBDdmJdAXME6mc813n082Y-P3apHZ1sE6EKpnk15cNMb1hyMw89P6vVTxxdqtzZZ1iFoMLHIAWEhXfl1kmZdl0dcdQpPBjf5ILseEl3cNxggH-1tWre5BEkyzOKQqxNWI40WeOxBHjuIUWEKRnVmWZ6jIV8KgWS21ilh_f8uwKIMhFyJWm7Eh03Yb7oqebNp026tdvhNo4mKo2pTN0BAY2-zW-ewitwazoS_K75Q/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJt0TfOD2QREgRAENZ1R4VP44/photos/Af18TIqdmTiQw392EnDVZjNQmGN5UpmKkta51WoT8BKhYQxYRMEw7WxfY5zca0O4rPc3dvYJvLD80UBZuy-Q97qABUULOSk_O6bdnSXqiOcKxKyOVRHT1Xw1UcL7COPCx_IhtaRVk4XKA_WBluR2HAP_llL_GYtq22TMMgEa_wO50QFDRBLmWNAtspDHhuYoiNj8uDpcDDivBRViFDFvwaJJxKcj6hkPv0xOBHATklb2_Ohu2b1dQ-jGrfJN7P-KEFFdV7ok0XaTmC0xAeTtBMonF-uIumQf55vpLytZUi4J7DAdmqkwxCoxutL6Ey3aZVHEELv4DVSMAmzKDqqR0URW2vqEgOGqeVrI5IoQ_NTXSq0ELMJWW-RiIRotk4waPxJfCRi08XHYPmvunl1VWY5jpi3lMoA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
-            "name": "helio paschoal",
-            "uri": "https://maps.google.com/maps/contrib/113462965105827515045"
+            "name": "Abdallah Abu Ghalyoun",
+            "uri": "https://maps.google.com/maps/contrib/117427957812332051653"
           },
           "q": "English Market, Cork"
         },
-        "duration": 8299,
+        "duration": 8251,
         "distance": 167807,
         "alts": [],
         "walk": null,
@@ -604,29 +604,29 @@
       "category": "Getting away",
       "day": "weekday",
       "resolved": {
-        "at": "2026-11-26T14:05:48.864Z",
+        "at": "2026-12-22T13:54:16.345Z",
         "dest": {
           "name": "Wexford (O Hanrahan)",
           "address": "Wexford Railway Station Redmond Sqaure, Townparks, Wexford, Co. Wexford, Y35 FC62",
           "uri": "https://maps.google.com/?cid=4263746221154084344&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
-          "rating": 4.2,
-          "ratings": 73,
+          "rating": 4.3,
+          "ratings": 74,
           "lat": 52.3433383,
           "lng": -6.4643597999999995,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJDVnuREUbaEgR-KVNDJneKzs/photos/AV-0GLdzWKUdek5vqzFu9n9PcRGzrZG1rokXbsIFbe01deBd42Zbf6r5v5TCKtQPbkQV7NuH_t-1jJc7mjB063O09yMjRQ5vucSJPVETG_k6IsGp56-yEa24fXJqrIq7zBRAKC-0Ikh56KHotUXDQFksO9G5LKtU7LWQSPqu1oQBQrgRBh0pOPNwagv5dWEoJidcLcHt5BuNeOkTwV-0I9Sbg3XkokkuNGNczdku4LwqavhMMZMirOznGwBCU6ErI2qidoJ092Eq3-VR_lg76hQLWGl-qKchyk-t0cAXT3L31b-N1aCWCe134Mhg8ZY3sWRlYqpOOi2ywxXK0mfnxrm-VQqojk2_fV-W2jIPSVJJPsXhK-XGPYZ0Mx-zZYa9YcggTogzdxXEgh0ail25CVZke5xsG0c/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJDVnuREUbaEgR-KVNDJneKzs/photos/Af18TIo-lUWHJFm9P1DMTMSTVYKHSsHN85SXUJMFqMlBYUeVZoXTMDcq2tuubtgVaGTZIoFCxJ8QUk_Crr8kArhn4USv0rrqs7ypNeOyXp5RZ34y8CG2pGQ37vJlRS-jJfkhkKW8HFGq5wcJxlwYlKnyCqGwAdvcwUXH48cqm7CDpgqJ4EQ4yuC45LMkCDwJJB8nulH2MMuBH2FVCYK7EVEXLpYMYO06w7Pxd0U_BXf6ET7qrHvI5050Uyap5aZeOP_8QAeiirL3YC8u35OBmxQunUhM81a02i27kLj3SJ57ibUnoscrxhWrfROf0MCKxnqxQVrFdukSkCv76pFP5bbF1NmgHGQtp3h9gmQjlNaNPEq2v5ebRNyMCbHR-nvJGXgmsIjthQwHUxmSB5uyBe-mgRqNxJQ/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "スタバカ（SUTABAKA）",
             "uri": "https://maps.google.com/maps/contrib/107705833309561868785"
           },
           "q": "Wexford O'Hanrahan Railway Station, Redmond Place, Wexford"
         },
-        "duration": 731,
+        "duration": 748,
         "distance": 9886,
         "alts": [
           {
             "name": "Wexford (O Hanrahan)",
-            "duration": 731,
+            "duration": 748,
             "distance": 9886
           }
         ],
@@ -651,24 +651,24 @@
       "category": "Getting away",
       "day": "friday",
       "resolved": {
-        "at": "2026-11-26T14:05:48.864Z",
+        "at": "2026-12-22T13:54:16.345Z",
         "dest": {
           "name": "Dublin Airport",
           "address": "Dublin",
           "uri": "https://maps.google.com/?cid=6129992510080414549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
           "rating": 4.1,
-          "ratings": 42969,
+          "ratings": 43650,
           "lat": 53.425632,
           "lng": -6.257375499999999,
           "how": "named",
-          "photo": "https://places.googleapis.com/v1/places/ChIJLxmTab4RZ0gRVfMlt7UbElU/photos/AV-0GLcpjHc9c4Xdpvzd_SCw09er9aEe_6rfCRgfeUoDfO39WJM_8lY_A2DIBHuxGsgpCgEaFmE4oKKS2WvQy-d0RyPcY41wkUIp0I5tYbspT9y-huReFSGVkkHFt2VhDUXNd-TrCgKwWnP-9gGQZV45nL-v0pHQdj5Y8s0CVEkJbh9eVbWR1ldZ7K5qYNKoWZJsCEQce2L6aoj1s6tTF_2usqOp3Sv_dShnoi3YQLFnzvGeXcMo161Ia75_RSjYLUDqfI-YBUNJ03B83x2hlUHB3BuI1ifrusSU2QKxbHcD5Yii5X1g19Rlu9xHo5S87F2BKFxwcGKQb_YBiYqaG1Bdq0uruU2IbKUd0_jjFfrqJhrV_OMNeoHn78db7qp2LZdbuRwTOe2zJL9c7oz5levw7J9POaFnTdU/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLxmTab4RZ0gRVfMlt7UbElU/photos/Af18TIqC9GMVlsauxn_TAMa1keeSPkD4aHEVQnkwWfbCOtkZniZzztAinPY_G-3jWu95FVWUh4AT_6KAZrtNk2Mz-8zpYGn422ohEjgNqfc8FV0gVEvb9pMT72vR1AZOTtX4bQ4FWCMNTLkbpBz4Yv9ziNrkH11irLwNGo7Ev-eSfgUnvbAJ4Lg3RgurneagusJfgQInVKGX4mRWRk9su80SoXZx1CFUA7wNS_aapitXtIRBN7kavSikzFNHjBrdjNnHtqIrtIoi2cYJBKJ3kdwNR1lfUpDFNyuHS5VFjUlRQj4qLBnZstxTuAv3Kaf5sWHRGYTxKL9lAkQtcWRjqR-DbOepouq_dJbNpYHDUrMWb-3hs-rZIazsaK4wZBH7oISaNvij5HowUGXGSFcgdJaLr5ugnNlghEc/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
           "credit": {
             "name": "Stephen Cassidy",
             "uri": "https://maps.google.com/maps/contrib/114013528308167523915"
           },
           "q": "Dublin Airport"
         },
-        "duration": 6651,
+        "duration": 6682,
         "distance": 163118,
         "alts": [],
         "walk": null,
