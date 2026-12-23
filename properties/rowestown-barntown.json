@@ -1,0 +1,733 @@
+{
+  "id": "rowestown-barntown",
+  "name": "Rowestown",
+  "address": "Rowestown, Barntown, Co. Wexford",
+  "eircode": "Y35 W860",
+  "lat": 52.332024,
+  "lng": -6.567508,
+  "listingUrl": "https://www.daft.ie/16747041",
+  "status": "Considering",
+  "added": "2026-12-23",
+  "area": "Barntown, Co. Wexford",
+  "agent": "Aisling McGrath, Sherry FitzGerald Radford, Wexford",
+  "agentPhone": "053 914 6046",
+  "questions": [
+    "Can you send a floor plan? The listing gives room sizes but no plan; we'd like to see how Bedroom 3 (the en-suite) sits relative to the other bedrooms and whether it has its own way out to the garden.",
+    "The family bathroom is listed with a bath but no shower, and the en-suite has an electric shower. Is there a shower in the main bathroom, and is there room (and drainage) to add a third bathroom on the ground floor?",
+    "The upstairs rooms are described as 'storage rooms' that could be bedrooms subject to planning. Do they have planning or a compliance cert as habitable space, and is the 238 m² measured with or without them?",
+    "What is the central heating system (oil, LPG or heat pump) and its age, and is the house on mains water or a well, with a septic tank or treatment unit? Is NBI or eir fibre connected?",
+    "Aerial imagery shows a neighbouring house about 30 m to the south-west and, beyond it, a yard with vehicles and stacked materials about 60 m away. What is that yard used for, and is there any planning activity next door?"
+  ],
+  "ai": {
+    "stars": 3,
+    "why": "A light-filled, architect-designed 238 m² bungalow from 2004 with big common rooms and an en-suite ground-floor bedroom, on 0.75 screened acres about 12–15 minutes from Wexford General, at €475k. Held back by only two bathrooms for six (the family bathroom has no listed shower), upstairs 'storage rooms' reached by a spiral stair, and a neighbouring house about 30 m away with a yard beyond it."
+  },
+  "services": {
+    "electricity": {
+      "status": "likely",
+      "detail": "Likely mains; not stated, but a lived-in 2004 house with overhead lines crossing the front garden in the aerial photo."
+    },
+    "water": {
+      "status": "unknown",
+      "detail": "Unknown; not stated on Daft or MyHome. Ask whether mains or a private well."
+    },
+    "sewer": {
+      "status": "likely",
+      "detail": "Likely septic; not stated, rural one-off site. Ask its type, age and certification."
+    },
+    "internet": {
+      "status": "check",
+      "detail": "Likely fibre; not stated in the listing, and BuyerIQ's broadband data is behind its paywall. NBI surveyed Barntown townlands and its Wexford rollout ends in 2026; check the Eircode on nbi.ie/map.",
+      "type": "Fibre",
+      "speed": "up to 1 Gb (unconfirmed)",
+      "provider": "NBI / open eir (check)"
+    }
+  },
+  "groundFloorBedroom": {
+    "status": "ok",
+    "detail": "All four bedrooms are on the ground floor; Bedroom 3 (4.8 × 3.6 m, double-aspect) has a 2.3 × 2.3 m en-suite with an electric shower and a 2.3 × 2.1 m walk-in wardrobe, a sound parents' suite. No floor plan is published to show where it sits."
+  },
+  "price": 475000,
+  "type": "Detached bungalow with upper rooms",
+  "beds": 4,
+  "bedsNote": "4 ground-floor bedrooms (Bedroom 1, 3.5 × 2.9 m, used as a study); upstairs via a spiral stair, 'storage rooms' (main room 8.1 × 4 m with skylights, a mezzanine, a work room/studio) that the agent says could become bedrooms subject to planning; no bathroom upstairs",
+  "baths": 2,
+  "floorM2": 238,
+  "landHa": 0.3,
+  "landAcres": 0.75,
+  "ber": "B3",
+  "berKwh": 130.35,
+  "heating": "Not stated: a large stove in the living room and a corner stove in the kitchen/living area; central heating type not given (gas hob, probably LPG)",
+  "listed": "2026-12-23",
+  "views": 231,
+  "stampDuty": 4750,
+  "tagline": "An architect-designed 238 m² bungalow from 2004 with a glazed gable and a double-height hall, on 0.75 acres of mature planting in Rowestown, about 1.2 km from Larkin's Cross and 10 km west of Wexford town.",
+  "photos": [
+    {
+      "url": "https://photos-a.propertyimages.ie/media/0/4/9/5045940/16a84d06-af4c-4de3-b6cc-0182bb37b533_l.jpg",
+      "role": "facade"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/0/4/9/5045940/c9768ee2-6a4a-45e8-bd06-917361c094ef_x.jpg",
+      "role": "garden"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/0/4/9/5045940/a6fd1dad-779c-4979-8265-68f5e7ca6b37_l.jpg",
+      "role": "interior"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/0/4/9/5045940/7ac7b90f-6e38-4e1b-aad9-1067af2b6fc3_l.jpg"
+    },
+    {
+      "url": "https://photos-a.propertyimages.ie/media/0/4/9/5045940/8905a2f1-ca2f-4625-88c2-8faac498a631_l.jpg"
+    }
+  ],
+  "pros": [
+    {
+      "text": "Architect-designed, with light and character",
+      "weight": 2,
+      "detail": "A 2004 design with a full-height glazed gable, a double-height entrance hall with a gallery above, skylights throughout and two corner windows in the kitchen; slate roof and render, not a stock bungalow."
+    },
+    {
+      "text": "238 m² with big common rooms",
+      "weight": 3,
+      "detail": "An 8 × 6.5 m split-level kitchen/dining/living room with a corner stove, a 5 × 4.6 m living room with a large stove, a snug off the kitchen and a utility and store; plus an 8.1 × 4 m skylit room upstairs."
+    },
+    {
+      "text": "En-suite parents' bedroom on the ground floor",
+      "weight": 3,
+      "detail": "All four bedrooms are on the ground floor; Bedroom 3 is 4.8 × 3.6 m with a 2.3 × 2.3 m en-suite and a walk-in wardrobe."
+    },
+    {
+      "text": "€475k, under budget",
+      "weight": 2,
+      "detail": "Offers over €475,000, about €1,996/m², with stamp duty about €4,750; €75k below Bregorteen and Cappoge Lodge."
+    },
+    {
+      "text": "0.75 acres of mature, screened planting",
+      "weight": 2,
+      "detail": "A south-east-facing rear lawn running into woodland, open fields to the north and east, patios and a detached double garage; trees screen most sides (see neighbour con)."
+    },
+    {
+      "text": "Wexford General's ED about 12–15 minutes; far from the N25",
+      "weight": 3,
+      "detail": "All-ages 24-hour ED about 6.5 km east in a straight line; the N25 is about 0.9 km north (OpenStreetMap), against about 60 m at Cappoge Lodge, and Larkin's Cross shop is 1.2 km per the listing."
+    },
+    {
+      "text": "BER B3, 2004 build",
+      "weight": 1,
+      "detail": "130.35 kWh/m²/yr (BER 119860328), filed as 'B' on Daft; a relatively modern build with timber and solid-wood floors in the main rooms."
+    }
+  ],
+  "cons": [
+    {
+      "text": "Only two bathrooms for six",
+      "weight": 3,
+      "detail": "A 3.5 × 2.4 m family bathroom listed with a bath but no shower, and the en-suite to Bedroom 3; if the parents take the en-suite, the rest of the family share one bath-only bathroom, and there's none upstairs."
+    },
+    {
+      "text": "A neighbour about 30 m away, and a yard beyond",
+      "weight": 2,
+      "detail": "Satellite imagery and OpenStreetMap show another house about 30 m south-west (centre to centre, partly behind trees; blurred out of the agent's aerial) and, about 60 m south-west, a yard with vehicles and stacked materials of unknown use."
+    },
+    {
+      "text": "Upstairs is 'storage' up a spiral stair",
+      "weight": 2,
+      "detail": "The agent lists the upper rooms as 'storage rooms' that could be bedrooms subject to planning, reached only by a spiral stair from the kitchen; not usable for the parents, awkward for small boys, and possibly counted in the 238 m²."
+    },
+    {
+      "text": "Heating, water, sewage and broadband not stated",
+      "weight": 2,
+      "detail": "Neither Daft nor MyHome states the central heating, water source, drainage or broadband; only two stoves and a gas hob are mentioned."
+    },
+    {
+      "text": "No floor plan; carpet in bedrooms",
+      "weight": 1,
+      "detail": "Room sizes are listed but there's no plan to show the bedroom wing; the living room and Bedrooms 1–2 are carpeted, and Bedroom 1 is a modest 3.5 × 2.9 m."
+    },
+    {
+      "text": "Slow Dublin trains",
+      "weight": 2,
+      "detail": "Wexford O'Hanrahan, about 10 km, has about 4 direct trains a weekday to Connolly, taking about 2 h 40 min."
+    },
+    {
+      "text": "Overhead lines and a 0.75-acre plot",
+      "weight": 1,
+      "detail": "Overhead lines cross the front garden in the aerial photo; 0.75 ac is a good garden but smaller than Bregorteen's 2 ac or Cappoge's 1.3 ac, and fencing for the dogs isn't described."
+    }
+  ],
+  "trips": [
+    {
+      "id": "school",
+      "group": "weekday",
+      "when": "08:20",
+      "label": "School run",
+      "kind": "Primary school",
+      "title": "Scoil Mhuire, Barntown",
+      "candidates": [
+        "Scoil Mhuire Barntown National School, Barntown, Co. Wexford",
+        "Barntown National School, Barntown, Wexford"
+      ],
+      "note": "Co-educational Catholic primary (roll 17913Q), about 336 pupils; 1.8 km on Daft's list, 2.5 km in the description. Glynn NS (138 pupils) is 4.6 km.",
+      "category": "Schools",
+      "rating": {
+        "level": "Unknown",
+        "basis": "Co-ed Catholic school of about 336 pupils with two ASD classes; no DEIS status found, and no inspection report could be read because gov.ie's report search is behind a verification check."
+      },
+      "resolved": {
+        "at": "2026-12-23T14:07:44.320Z",
+        "dest": {
+          "name": "Barntown National School",
+          "address": "Barntown, Co. Wexford",
+          "uri": "https://maps.google.com/?cid=10509044260179865724&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 52.3377443,
+          "lng": -6.5429857,
+          "how": "named",
+          "photo": null,
+          "credit": null,
+          "q": "Barntown National School, Barntown, Wexford"
+        },
+        "duration": 314,
+        "distance": 2529,
+        "alts": [
+          {
+            "name": "Scoil Mhuire Barntown",
+            "duration": 395,
+            "distance": 4379
+          }
+        ],
+        "walk": {
+          "duration": 2036,
+          "distance": 2495
+        },
+        "bike": {
+          "duration": 479,
+          "distance": 2529
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "ok",
+          "note": "2.5 km, 34 min: quiet lane for ~1 km, then a footpath most of the way to the school; long for small children"
+        },
+        "bike": {
+          "level": "ok",
+          "note": "About 10 min; quiet lane then a road with a footpath, no cycle lane"
+        }
+      }
+    },
+    {
+      "id": "secondary",
+      "group": "weekday",
+      "when": "08:05",
+      "label": "School run",
+      "kind": "Secondary school",
+      "title": "St Peter's College",
+      "candidates": [
+        "St Peter's College, Summerhill, Wexford"
+      ],
+      "note": "Boys' diocesan secondary of about 782 pupils on the west side of Wexford town, 6.5 km per Daft; Selskar College (mixed ETB, 6.9 km) is the mixed alternative.",
+      "category": "Schools",
+      "rating": {
+        "level": "Good",
+        "basis": "Named among Wexford's well-placed schools in the Irish Times feeder tables (South East Radio, Dec 2019) and on an older Sunday Independent best-performers list; no recent percentage found."
+      },
+      "resolved": {
+        "at": "2026-12-23T14:07:44.320Z",
+        "dest": {
+          "name": "St. Peter's College Secondary School",
+          "address": "Summerhill Heights, Townparks, Wexford, Y35 P8WT",
+          "uri": "https://maps.google.com/?cid=15928080058911983556&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 52.3352216,
+          "lng": -6.473201899999999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJrbzUybEPZ0gRxIduSWzoC90/photos/Af18TIrCDo-Pp-4GQgQyP3T9D_djzQ23LT_2By6ZrRucqBruN4L0rVdE__ytHDnJQfMaV2gjL_W_jRysQGblZcQUvtg-R6csbnW8EXmef4j6EMr-cT1-elVlOK3Z8UMOfirn4SVxTpZuTiN2hb7-D_XNhzc4Ohj984iAQ43RdHEwM4Le2qex963WeoockeCQm7RO1izWwt-R6cU3C7FIaHX_XMtNUlsfIe8QiODtQXwdmk_qaRPeOnbSBGJ5Y3hD5fLum3sjEGJjksrl-Rpl-TwaTcRrKLOKB9kwo2Eg2VkGoEkz5FPuID7SJpT9IPssUpRibUeLSyV_1LmHwwkqo2-zICqUC9pMTX3cnot7tonq6S0KeVPu-gFU9om03gsPx5A643dW-aXjQG0Aw7_64wVv7-nw_O0/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Mairead Coleman",
+            "uri": "https://maps.google.com/maps/contrib/117150877286568789860"
+          },
+          "q": "St Peter's College, Summerhill, Wexford"
+        },
+        "duration": 1003,
+        "distance": 8442,
+        "alts": [],
+        "walk": null,
+        "bike": {
+          "duration": 1812,
+          "distance": 8217
+        }
+      }
+    },
+    {
+      "id": "shop",
+      "group": "weekday",
+      "when": "09:15",
+      "label": "Milk and the paper",
+      "kind": "Village shop",
+      "title": "Londis, Larkin's Cross",
+      "candidates": [
+        "Londis, Larkin's Cross, Barntown, Co. Wexford",
+        "Mother Hubbards, Ballyhine, Barntown, Co. Wexford"
+      ],
+      "note": "Family-run Londis at Larkin's Cross, 1.2 km per the listing; the Mother Hubbards fuel stop on the N25 at Ballyhine is the alternative.",
+      "category": "Groceries",
+      "resolved": {
+        "at": "2026-12-23T14:07:44.320Z",
+        "dest": {
+          "name": "O'Brien’s Londis",
+          "address": "O'Brien's Service Station, 2 R738, Barntown, Larkin's Cross, Co. Wexford, Y35 TR2A",
+          "uri": "https://maps.google.com/?cid=11438911875001202445&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4,
+          "ratings": 22,
+          "lat": 52.339320199999996,
+          "lng": -6.564596300000001,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJmZIDhtccaEgRDbdxjr4tv54/photos/Af18TIrd9mDS27rkCgAupiV5VFlKfv-6ETDXx6FfBMOLqBkyOzlNBQHrn9bkckD_ohkgiiFSz-JnPuqaABGk2LPfMVd965DuuQV8zNiiFvb8FSNXmDlyVGGNxTW-liOWcyCKJOGZMY-a9sClMEAM42jchw_CMfn_fuSKK1SZv36Ty4R9ptw3_i3jaBH4998pe6AlYFQ7skV-nuP7ffgpzTgeNXtxKdr1s2ijDeXk47GVDZoELKKbjqrpZNv1IeRVtjkFOl30D_1a-BbvqXpqdBHG79LVB92us4y1g0kiDlcXmlCYqKR2MX2iMwiJhoAEkrwbPbfjWkoUnH5vfFjS1zQoe9LvJhxDCy97wRFtFJzqS-vJt0QLzIjgybmn7aTU3K5ha4g2WiUklaazfLZWAD-Yo_6zEi-Gp7YUGUwzvIVgI3XV/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Ellen O’Brien",
+            "uri": "https://maps.google.com/maps/contrib/104048772405714668290"
+          },
+          "q": "Londis, Larkin's Cross, Barntown, Co. Wexford"
+        },
+        "duration": 195,
+        "distance": 1125,
+        "alts": [
+          {
+            "name": "Mother Hubbards",
+            "duration": 212,
+            "distance": 1048
+          }
+        ],
+        "walk": {
+          "duration": 788,
+          "distance": 991
+        },
+        "bike": {
+          "duration": 199,
+          "distance": 1125
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "ok",
+          "note": "1 km, 13 min: quiet hedged lane with no footpath for ~900 m, then a footpath to the Londis"
+        },
+        "bike": {
+          "level": "good",
+          "note": "About 4 min on a quiet lane"
+        }
+      }
+    },
+    {
+      "id": "bigshop",
+      "group": "weekday",
+      "when": "10:30",
+      "label": "The big shop",
+      "kind": "Supermarket",
+      "title": "Aldi Wexford",
+      "candidates": [
+        "Tesco Extra, Clonard Road, Wexford",
+        "Aldi, Clonard Road, Wexford"
+      ],
+      "note": "Wexford town's full supermarkets, about 8–9 km east.",
+      "category": "Groceries",
+      "resolved": {
+        "at": "2026-12-23T14:07:44.320Z",
+        "dest": {
+          "name": "ALDI",
+          "address": "Wexford Retail Park, Clonard Rd, Clonard Little, Wexford, Y35 E440",
+          "uri": "https://maps.google.com/?cid=14805667893043719320&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.4,
+          "ratings": 1168,
+          "lat": 52.324584699999996,
+          "lng": -6.490935299999999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJp_sJfpMcaEgRmOxGQ4FMeM0/photos/Af18TIqacvwoh2HGe_TTp0z_S3fcdep-T1G-799t0pRhDtVhoz4IaW9j49M3usu3sS2st7JU5GBt7SCV3pWkGyKegBOvNom7ZJOJe04VWoQhuHEqwCu6jcAkoxzJfubbTAxjTJRQITUeJsg7Qgyjoy4kQH_ZnbtsdIpN4RNNwwqwUsA3Sdk1vJLcrEs45DU-vYCfU5U4mUXa-1iIez6sBIR1jEGzJruzDmo4x7n65jy30pxCPwMUHkK9Yhb7UZqV6M19Rql0-a_vkCTjBXwuN2dYm4lLv0Dn4ndx8lE58VZG6EqRp79qtypca4vq8Quexu5yHIyHKze6rLEABhM6_5ulfEkVgDX6BjohwmmmWEBGpujq4Cid0Eq9qa7Gkajhy_fZzWBlLRzeL6jDK1vnP7tr7qHsoatKN8M/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "thomas doyle",
+            "uri": "https://maps.google.com/maps/contrib/100519205669827056483"
+          },
+          "q": "Aldi, Clonard Road, Wexford"
+        },
+        "duration": 664,
+        "distance": 7376,
+        "alts": [
+          {
+            "name": "Tesco Extra",
+            "duration": 876,
+            "distance": 9554
+          }
+        ],
+        "walk": {
+          "duration": 5925,
+          "distance": 7234
+        },
+        "bike": {
+          "duration": 1864,
+          "distance": 7645
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "poor",
+          "note": "7 km, too far to walk"
+        },
+        "bike": {
+          "level": "poor",
+          "note": "7 km on busy roads into Wexford, no cycle lane"
+        }
+      }
+    },
+    {
+      "id": "dinner",
+      "group": "weekday",
+      "when": "19:00",
+      "label": "Dinner out",
+      "kind": "Restaurant",
+      "title": "La Côte Seafood Restaurant",
+      "candidates": [
+        "La Côte Seafood Restaurant, Custom House Quay, Wexford"
+      ],
+      "note": "Best restaurant in Co. Wexford at the 2026 Restaurant Association Awards, on the quay in town.",
+      "category": "Eating out",
+      "resolved": {
+        "at": "2026-12-23T14:07:44.320Z",
+        "dest": {
+          "name": "La Côte Seafood Restaurant",
+          "address": "Church Ln, Townparks, Wexford",
+          "uri": "https://maps.google.com/?cid=1505038874505819357&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.7,
+          "ratings": 518,
+          "lat": 52.3388515,
+          "lng": -6.4597218,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ9arzjUMbaEgR3bQS4OH44hQ/photos/Af18TIoO9G3kGsVdLvOhUPRolzykPY7fO5LarwTJdl2egmuOeuunv4sZ9ZbST5mNJYwLkCXk8SLwDMRGCF_X35UZhkpjkEjP4Y_S5XW66tPb4rISrXG-BFh3ghMDD-sKGa2uwAEqbroMToYZA9llqVvAfFU4QomDDuiTlaLz6dY79rUKb3yZDKbqyR_y84GQEXzoHssa2gykAhIpE30S2SvYWmeCSaV9Ipb9MrzVOc3EjbSl6DaGsJXahc2O1I_eQBvCY-c9HyyHpd3Y_vc9iPua_DJik7cxnH6enN4sukmC4e8uysvQjh_jhziErIb3qyaWWmVsWdBUkFwEjCJ_umuE4JUFEO7P3jcPEGj0Yo5MiiSdiFFQnrdb57FGeljjjFZ--dw167GsD0HeF0nZQ_5VSgnpchGv9N0/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "La Côte Seafood Restaurant",
+            "uri": "https://maps.google.com/maps/contrib/115880974753039579345"
+          },
+          "q": "La Côte Seafood Restaurant, Custom House Quay, Wexford"
+        },
+        "duration": 932,
+        "distance": 8951,
+        "alts": [],
+        "walk": null,
+        "bike": {
+          "duration": 1866,
+          "distance": 8742
+        }
+      }
+    },
+    {
+      "id": "hospital",
+      "group": "night",
+      "when": "03:00",
+      "label": "The 3 a.m. trip",
+      "kind": "Emergency department",
+      "title": "Wexford General Hospital",
+      "candidates": [
+        "Wexford General Hospital, Newtown Road, Wexford"
+      ],
+      "note": "All-ages 24-hour ED that takes children, about 6.5 km east in a straight line on Newtown Road.",
+      "category": "Health",
+      "resolved": {
+        "at": "2026-12-23T14:07:44.320Z",
+        "dest": {
+          "name": "Wexford General Hospital",
+          "address": "Newtown Rd, Carricklawn, Wexford, Y35 Y17D",
+          "uri": "https://maps.google.com/?cid=2703091205570474847&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 3.4,
+          "ratings": 214,
+          "lat": 52.343234300000006,
+          "lng": -6.4831372,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ1SE5gKgcaEgRX7OCPyFPgyU/photos/Af18TIqgyVUZ_15lQip2xyow74PNkk4xP2Tv3Bw8-D68GzDdDTC4KEkjvhh6Bs_fTbLaZKFPJC22WPXPeuhtyjEYrdzh4aQt0n6DWJu7aJ5V_rQRjreL09_OKnlTN16fPBt4FcwCPiJPdKa1JBuKkMfZu1BZdXtGOu0NIT4MA0UVQOnbpUpdD8BOnNtVe-GbxO8xc-d201SugEM2ipk0KcdiBo2L-fYgtFjLgeS7Xio1Mt0UPgjmgfiG69K8J8G1jgfpYZaW2oc_GN2W0RwupcG1lW3wvRyWpOpKL3Gb-O_gUBD8Cniwbp6P6LxuNUzNH3bAlYy3lm-2TkoX1pKhIvMxj-P1QWE23w7UxTby-bZ46-NwsK2vmWZtDnnOY_bSaM0h09Ixv8ev2jRDdKqWAlkx2FJ7D8Rnq_4/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Keith Kennedy",
+            "uri": "https://maps.google.com/maps/contrib/116833290017099661719"
+          },
+          "q": "Wexford General Hospital, Newtown Road, Wexford"
+        },
+        "duration": 605,
+        "distance": 7058,
+        "alts": [],
+        "walk": {
+          "duration": 5719,
+          "distance": 7013
+        },
+        "bike": {
+          "duration": 1511,
+          "distance": 7012
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "poor",
+          "note": "7 km, too far to walk"
+        },
+        "bike": {
+          "level": "poor",
+          "note": "7 km on busy roads, no cycle lane"
+        }
+      }
+    },
+    {
+      "id": "town",
+      "group": "weekday",
+      "when": "12:30",
+      "label": "Errands in town",
+      "kind": "Small town",
+      "title": "Wexford town centre",
+      "candidates": [
+        "The Bullring, Wexford",
+        "Main Street, Wexford"
+      ],
+      "note": "Wexford (county town, about 21,000 people); the listing puts Main Street just under 10 km away.",
+      "category": "Towns and cities",
+      "resolved": {
+        "at": "2026-12-23T14:07:44.320Z",
+        "dest": {
+          "name": "South Main Street",
+          "address": "S Main St, Townparks, Wexford",
+          "uri": "https://maps.google.com/?cid=8120137141956137743&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 52.3365693,
+          "lng": -6.4602719,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJG3YnU0IbaEgRD1PAUbWFsHA/photos/Af18TIqLfl9mMKTCNzHKPIrf9eJGdM08xkTXaMqGlzPKWedzelCK_tytuE5MRo8Yt7Iir4h9nRWk97ZYa9UFmPMVfh6PZGNDmp6jFASDgcnVKYwAtO3eRCCQEiL5KO-Ci4c2TGWQoK2UNA0NyVDMVEoVG0bBgZiBexE47bxPms72-Y98czSdmhFiPVlMAipgPUJ0SMVZV-SMweoOU2SNaYzn3IaIvid_Cm9xb3zucMvNHazLK91GSOakHH5dPB_DB3Ej53IXlvUQophbG7DvWEjEU8hotrgQYbEU8YPeqqd9YzMSpcNj9T68dxbvKe4WjTJgpLD29jLwwk1ZkViTU4ANtAc3rtBKZxw4ASVpEoneNEpRZd0dGAjtgfLHpoVYLwzj2B-OTOohFrQMmrbWQa-Qi_1Xyno/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "thomas doyle",
+            "uri": "https://maps.google.com/maps/contrib/100519205669827056483"
+          },
+          "q": "Main Street, Wexford"
+        },
+        "duration": 959,
+        "distance": 8938,
+        "alts": [
+          {
+            "name": "The Bullring Market",
+            "duration": 1028,
+            "distance": 8875
+          }
+        ],
+        "walk": null,
+        "bike": {
+          "duration": 1883,
+          "distance": 8813
+        }
+      }
+    },
+    {
+      "id": "city",
+      "group": "weekday",
+      "when": "15:00",
+      "label": "Into the city",
+      "kind": "City",
+      "title": "Waterford",
+      "candidates": [
+        "Reginald's Tower, Waterford"
+      ],
+      "note": "Nearest city, roughly 50 minutes west via the N25 and New Ross.",
+      "category": "Towns and cities",
+      "resolved": {
+        "at": "2026-12-23T14:07:44.320Z",
+        "dest": {
+          "name": "Reginald’s Tower",
+          "address": "The Quay, Waterford",
+          "uri": "https://maps.google.com/?cid=17730792897430887032&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.6,
+          "ratings": 643,
+          "lat": 52.260445999999995,
+          "lng": -7.1054606,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJ4_w6JTW_QkgReBpjzTJuEPY/photos/Af18TIqKlzmbP4__0E-mfLGatuwAKXE09KgjCjI-sQjsZ9f-MDi_WQlfKWtmTRaDok2g_j780jzITpbQ_ZQMBA20XHOLSECHr92qdeyI4eZCITHrW0ki2aHXsFWGsONWxXxeFxB68SnHTUleBDh77b3h5k-YO7YpMIkfh3yDeOY1mMwQE-P2Qh3UFiO7vuOQPZe6B07JH_DWer5bnRz3ddBOBBhFYQ1NrNMwBmXkZsWYMACjmqlG9fsoxRHatF3qKDtnYWy3KgE_wZSoRSGzSR6pt88AtcyL4T7frBN7dGSXIySgDwXrojZxzvcRtpUWjk3M2MrgUOnMlnXTk2F_xyNSWdlomQ4O8myAFGW2zJIywsPqNFWYcwgrWHEVGm6mMoNCtW5IahgdZcGCPB-B6dIy1B8EMXFy/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "THE EXPLORER",
+            "uri": "https://maps.google.com/maps/contrib/113768639315364178628"
+          },
+          "q": "Reginald's Tower, Waterford"
+        },
+        "duration": 2962,
+        "distance": 50411,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "dublin",
+      "group": "further",
+      "when": "09:30",
+      "label": "Day in Dublin",
+      "kind": "Capital",
+      "title": "Dublin city centre",
+      "candidates": [
+        "St Stephen's Green, Dublin"
+      ],
+      "note": "By car via the N11 and M11.",
+      "category": "Towns and cities",
+      "day": "saturday",
+      "resolved": {
+        "at": "2026-12-23T14:07:44.320Z",
+        "dest": {
+          "name": "Saint Stephen's Green",
+          "address": "St Stephen's Green, Dublin",
+          "uri": "https://maps.google.com/?cid=11548407293250000514&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 53.3369532,
+          "lng": -6.259999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLaxzLpkOZ0gRglayQz8vRKA/photos/Af18TIqjX0yjW638K37OKODtFPPtavyba7w1ve-v35zRa6sAjiW3uZC1qrDVbLSjdiToGunRahEsP9bz6YVefllQNW9hvOJGRvOV1pGLlyO3-e74jiE_rsVDPbe_pgLmzU-ybz3dL_3xsUYx12X2gjhL8jt16QlusJMdcxKOnVWjKDpogwDK-7yVzwxWE2lCpK9i5Qn9wv_oKZBfT6BrlkBQm--OPLgkubfHQZ2gzbt95FVi8WmZOletVXXHCjI79mBm_Rs8gwthX6PxDfqITZlcwcGklzzU8adsTtzwnnURhu8MRJng9SRd15XnlW8Sp5MPTOCjj-lvkLeiGwxbTO6I3-uRuzeZKaC2t82hXdjmu3HKHyCJ-5mNMq-PjIKuski2qPIJf9OPkO0T8YhfBotzYEhkbA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "gary xing",
+            "uri": "https://maps.google.com/maps/contrib/110591973447521297773"
+          },
+          "q": "St Stephen's Green, Dublin"
+        },
+        "duration": 6595,
+        "distance": 138003,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "cork",
+      "group": "further",
+      "when": "09:30",
+      "label": "Weekend in Cork",
+      "kind": "City",
+      "title": "Cork city centre",
+      "candidates": [
+        "English Market, Cork"
+      ],
+      "note": "",
+      "category": "Towns and cities",
+      "day": "saturday",
+      "resolved": {
+        "at": "2026-12-23T14:07:44.320Z",
+        "dest": {
+          "name": "The English Market",
+          "address": "Grand Parade, Centre, Cork",
+          "uri": "https://maps.google.com/?cid=10249934499091137280&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.6,
+          "ratings": 11877,
+          "lat": 51.8976635,
+          "lng": -8.4750684,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJt0TfOD2QREgRAENZ1R4VP44/photos/Af18TIpsUJJoyx7R1duO1lo6lzUjqekFr1-e1p68_xONssj3D82z8TwykO5Hs68rtSURtGlWZ8kwWxOZgkiOSnHSjrrMJdnYOASf_HImGKYQRr-lFS09QmJps3MqRriHJIVlv-qQBbfK3-3qu0SCyZCY_J7a7ggDVEQ4-zlFvJgSe809-b30IrJMA6jjzH-eCbtliE8NgyUK270G8Im1vQm05Z_zgcpzWCtdBPatjAC_mf4BI8-TNwSW3j_ucz8NMUJk1hgtxpS9sBrGRI4rm3dwte6zcRZdBA6BqsNGoJrEnj1y4jOedBrqlBrq3NqWUoAfZxrcSbf2BNuFe7T9bHfl3ptcPP0oXSSKboeZjwPTgrAu7_cUGQj7Y6kPQAl5K8VBlN_cg9eUbIzIDyypIn55qF3yUWs/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Abdallah Abu Ghalyoun",
+            "uri": "https://maps.google.com/maps/contrib/117427957812332051653"
+          },
+          "q": "English Market, Cork"
+        },
+        "duration": 8388,
+        "distance": 169152,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "train",
+      "group": "further",
+      "when": "07:15",
+      "label": "Train to Dublin",
+      "kind": "Station",
+      "title": "Wexford O'Hanrahan station",
+      "candidates": [
+        "Wexford O'Hanrahan Railway Station, Redmond Place, Wexford",
+        "Wexford Train Station, Wexford"
+      ],
+      "note": "Rosslare–Dublin Connolly line: about 4 direct trains a weekday, about 2 h 40 min; about 10 km east.",
+      "category": "Getting away",
+      "day": "weekday",
+      "resolved": {
+        "at": "2026-12-23T14:07:44.320Z",
+        "dest": {
+          "name": "Wexford (O Hanrahan)",
+          "address": "Wexford Railway Station Redmond Sqaure, Townparks, Wexford, Co. Wexford, Y35 FC62",
+          "uri": "https://maps.google.com/?cid=4263746221154084344&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.3,
+          "ratings": 74,
+          "lat": 52.3433383,
+          "lng": -6.4643597999999995,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJDVnuREUbaEgR-KVNDJneKzs/photos/Af18TIoabub4v1yCZwtF5FwifMEnXmLxxc57nlpsR-Q4pLw8xLRkZ_pCuQl5iSp1wlp83D1x2M5kdxJLz9XdAwsFre0NSJyF2boqtGmGI3fUCNrp8t-XByvEYNKqwnO8IJKTI6ZoF9OwHvvRrVP6fxWdfxtBtTRs4jS6BPJAewU80q1Mco3uQzuXic5-KammVytCbuUEXzYGOa0Q-5hyjNJQeoYE3cErLB9c-OuGA3MZvlH56Nw1jWkTU2GrUCzyRKHcz3xLtsytFFSNzX1nEyUZpeFpmYLiIWbad_JMV3Grs64zL5ncZfmwWuZPk12HXP5UDqabwNJz8lvW6Ht2gGdJ8jR09MPAi8TLVsl9GtotpqZh4idq_7oo8X5iYqHxKjdY0AKIETUo9DBIgSg-A7FplFra7fs/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "スタバカ（SUTABAKA）",
+            "uri": "https://maps.google.com/maps/contrib/107705833309561868785"
+          },
+          "q": "Wexford O'Hanrahan Railway Station, Redmond Place, Wexford"
+        },
+        "duration": 745,
+        "distance": 8355,
+        "alts": [
+          {
+            "name": "Wexford (O Hanrahan)",
+            "duration": 745,
+            "distance": 8355
+          }
+        ],
+        "walk": null,
+        "bike": {
+          "duration": 1724,
+          "distance": 9337
+        }
+      }
+    },
+    {
+      "id": "airport",
+      "group": "further",
+      "when": "06:00",
+      "label": "Flight home",
+      "kind": "Airport",
+      "title": "Dublin Airport",
+      "candidates": [
+        "Dublin Airport"
+      ],
+      "note": "The trip you and your parents will make most.",
+      "category": "Getting away",
+      "day": "friday",
+      "resolved": {
+        "at": "2026-12-23T14:07:44.320Z",
+        "dest": {
+          "name": "Dublin Airport",
+          "address": "Dublin",
+          "uri": "https://maps.google.com/?cid=6129992510080414549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.1,
+          "ratings": 43680,
+          "lat": 53.425632,
+          "lng": -6.257375499999999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLxmTab4RZ0gRVfMlt7UbElU/photos/Af18TIp2JPpBZTNxZrber-MURQTiBTIDM5lYPfl74zcEd0Kevv4c1Uj2OUG_cGZ8ljisQgSlWnHr-vLHPO2BA_uw2gGGwoeOV7O_4VSgV8WzvuKEaHCLeKIdFT7RF5f6O1Ke5TK1VHp4XZmRBbI1vpWikcfjH4YCIyqRROzGZkPMRuArpBSgwoU3mKeukAa42D-fbiPgS90Gr41iZrw1gLsC7hvOUqtHmvn_K6vaEOb0C71L5YY1y1lloHPC3oa25YfgxOmC9fzAU4SYaUWZQ3BUrxiUIB3jElwy1ay1298s3kUbs1o_DR0xgoPtbfqm1_ZP4Uv45GU18PuSmLarqShNCcTzM8iBDqYQep_nU2k3f9d9xgZfhNDpeVu3SizLRAcXJurdK6XWvdo2qseGF-CcMl2-ComKJ_8/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Stephen Cassidy",
+            "uri": "https://maps.google.com/maps/contrib/114013528308167523915"
+          },
+          "q": "Dublin Airport"
+        },
+        "duration": 6692,
+        "distance": 161588,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    }
+  ],
+  "categories": [
+    "Schools",
+    "Groceries",
+    "Eating out",
+    "Health",
+    "Towns and cities",
+    "Getting away"
+  ]
+}

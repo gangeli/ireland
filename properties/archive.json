@@ -547,6 +547,20 @@
       },
       "listingUrl": "https://www.daft.ie/for-sale/knocknarea-tankardstown-ballylinan-athy-co-kildare/6746249",
       "recheck": true
+    },
+    {
+      "id": "featherbed-lane-oilgate",
+      "name": "Featherbed Lane",
+      "left": "2026-12-23",
+      "reason": "bumped by Rowestown, Barntown (tie at 3.0, new finds win; longest-serving tied house, on since 3 Dec). Still for sale at €650k",
+      "lastPrice": 650000,
+      "aiStars": 3,
+      "human": {
+        "n": 1,
+        "avg": 3.0
+      },
+      "listingUrl": "https://www.daft.ie/for-sale/detached-house-featherbed-lane-millands-oilgate-co-wexford/6735808",
+      "recheck": true
     }
   ]
 }
