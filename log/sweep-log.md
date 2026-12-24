@@ -914,3 +914,12 @@ Append-only. One entry per daily sweep; see `SWEEP.md` for the procedure. Newest
 - Watch: Ballytarsney, Mooncoin €420k (6714338; "coming soon", 211 m², 4 bed / 3 bath, no layout or plot yet) — added to the daily recheck.
 - Considered, not added: Davidstown, Glynn €475k (6691868 / MH 5045938; 158 m² bungalow, 3 baths + WC, all on one level, 0.57 ac gated; small for six, plain — 2.5; agents split 2.5/3.0); Tanglewood, Monart €425k (6691284; 177 m², 0.84 ac, views, 2 baths, ~25 min to ED — 2.5); Oldcourt, Adamstown €449k (6718070; 161 m², 2 baths — 2.5); Shandara, Barntown €410k (6713796; 153 m² dormer, near the N25 — 2.5); 9 Colliers Lane Upper, Kilminchy €695k (6747844 — 2.5); 5 The Willows, Allenwood €500k (6707349 — 2.5); Arodstown, Summerhill €745k (MH 5045875; 337 m², over size and cap — 2.5); Well Spring, Dundalk (6707616 — 2.5); Foulksmills new build POA (MH 5045984 — no layout); plus estate/apartment stock and older backlog.
 - Shortlist now 20.
+
+## 2026-12-24 sweep (scheduled Routine, 13:53 UTC)
+- Bar: 3.0 (Field View Lodge, Leavalley, Sea View Lodge, Ballinkillen at 3.0; Genista pinned). Sources: core five Daft all-property pp1–2, houses pp1–2, sites p1 + MyHome recent pp1–2; Daft Kildare/Meath/Louth/Laois + Wexford; MyHome Kildare/Meath/Louth/Wexford; north-Dublin towns; Wexford fringe; charm keyword searches; Kildare town cross-checks. WebFetch only. Missed: none (7 429s, all fine on retry). Christmas Eve: very little new stock.
+- Human ratings: 90 (snapshot log/ratings/2026-12-24.json). New: Gabor 5 on Rowestown, Barntown (→4.00, now joint #2).
+- No trips due for re-bake.
+- Rechecked live + archived/unlisted/near misses: no price or status changes. Ballytarsney, Mooncoin still "coming soon" (watching). Killimy viewings from 4 Jan; Tankardstown and Alta Villa open viewings Sat 9 Jan.
+- Added: none. Archived: none.
+- Considered, not added: Ridge Road, Portlaoise €725k (6721775 / MH 5045781; 248 m² dormer, 6 bed / 3 bath, three ground-floor bedrooms + shower room confirmed on the floor plan, 1.53 ac well screened, walk to station/schools/ED — but €725k, modest common rooms, railway ~80–100 m — page built (scratchpad) at 2.5, about 3.5 before price; revisit on a price drop); Lanes End, Portlaoise €300k (6748787 — 2.0–2.5); 1 Ashgrove, Carlow (6748803 — 2.0); 30 Church St, Skerries (6748874; 88 m² period terrace — 2.0); Tanglewood, Monart relisted under 6741591, price unchanged; plus estate/apartment stock and backlog.
+- Shortlist now 20 (unchanged).
