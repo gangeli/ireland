@@ -923,3 +923,12 @@ Append-only. One entry per daily sweep; see `SWEEP.md` for the procedure. Newest
 - Added: none. Archived: none.
 - Considered, not added: Ridge Road, Portlaoise €725k (6721775 / MH 5045781; 248 m² dormer, 6 bed / 3 bath, three ground-floor bedrooms + shower room confirmed on the floor plan, 1.53 ac well screened, walk to station/schools/ED — but €725k, modest common rooms, railway ~80–100 m — page built (scratchpad) at 2.5, about 3.5 before price; revisit on a price drop); Lanes End, Portlaoise €300k (6748787 — 2.0–2.5); 1 Ashgrove, Carlow (6748803 — 2.0); 30 Church St, Skerries (6748874; 88 m² period terrace — 2.0); Tanglewood, Monart relisted under 6741591, price unchanged; plus estate/apartment stock and backlog.
 - Shortlist now 20 (unchanged).
+
+## 2026-12-25 sweep (scheduled Routine, 13:53 UTC)
+- Bar: 3.0 (Field View Lodge, Leavalley, Sea View Lodge, Ballinkillen at 3.0; Genista pinned). Sources: core five Daft all-property pp1–2, houses pp1–2, sites p1 + MyHome recent pp1–2; Daft Kildare/Meath/Louth/Laois + Wexford; MyHome Kildare/Meath/Louth/Wexford; north-Dublin towns; Wexford fringe; charm keyword searches; Newbridge/Drogheda cross-checks. WebFetch only. Missed: none (about 23 429s, all fine on retry).
+- Christmas Day: no listing added on either portal since the 24 Dec sweep (newest Daft ID 6748874, newest MyHome date 24 Dec).
+- Human ratings: 90, unchanged (snapshot log/ratings/2026-12-25.json).
+- Re-baked Genista Cottage (30 Nov trips, separate commit); the dinner trip now resolves to Wine House, Swords, matching its title (was The Old Schoolhouse).
+- Rechecked live + archived/unlisted/near misses: no price or status changes. Ballytarsney still "coming soon"; Ridge Road still €725k.
+- Added: none. Archived: none.
+- Shortlist now 20 (unchanged).
