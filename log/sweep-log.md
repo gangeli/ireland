@@ -932,3 +932,11 @@ Append-only. One entry per daily sweep; see `SWEEP.md` for the procedure. Newest
 - Rechecked live + archived/unlisted/near misses: no price or status changes. Ballytarsney still "coming soon"; Ridge Road still €725k.
 - Added: none. Archived: none.
 - Shortlist now 20 (unchanged).
+
+## 2026-12-26 sweep (scheduled Routine, 13:53 UTC)
+- Bar: 3.0 (Field View Lodge, Leavalley, Sea View Lodge, Ballinkillen at 3.0; Genista pinned). Sources: core five Daft all-property pp1–2, houses pp1–2, sites p1 + MyHome recent pp1–2; Daft Kildare/Meath/Louth/Laois + Wexford; MyHome Kildare/Meath/Louth/Wexford; north-Dublin towns; Wexford fringe; charm keyword searches; Newbridge/Drogheda cross-checks. WebFetch only. Missed: none (about 17 429s, all fine on retry).
+- Stephen's Day: almost nothing listed — two Nenagh terraces (out of area) and a Summerhill apartment block.
+- Human ratings: 90, unchanged (snapshot log/ratings/2026-12-26.json). No trips due for re-bake.
+- Rechecked live + archived/unlisted/near misses: no price or status changes. Ballytarsney still "coming soon"; Ridge Road still €725k.
+- Added: none. Archived: none.
+- Shortlist now 20 (unchanged).
