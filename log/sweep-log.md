@@ -940,3 +940,11 @@ Append-only. One entry per daily sweep; see `SWEEP.md` for the procedure. Newest
 - Rechecked live + archived/unlisted/near misses: no price or status changes. Ballytarsney still "coming soon"; Ridge Road still €725k.
 - Added: none. Archived: none.
 - Shortlist now 20 (unchanged).
+
+## 2026-12-27 sweep (scheduled Routine, 13:53 UTC)
+- Bar: 3.0 (Field View Lodge, Leavalley, Sea View Lodge, Ballinkillen at 3.0; Genista pinned). Sources: core five Daft all-property pp1–2, houses pp1–2, sites p1 + MyHome recent pp1–2; Daft Kildare/Meath/Louth/Laois + Wexford; MyHome Kildare/Meath/Louth/Wexford; north-Dublin towns; Wexford fringe; charm keyword searches; Newbridge/Drogheda/Maynooth/Laytown cross-checks. WebFetch only. Missed: none (about 20 429s, all fine on retry; Rathmoley's Daft link stayed 429 through the recheck agent's 5 tries and 3 more, then loaded on the orchestrator's last retry — still a Killenaule search page, still withdrawn).
+- Human ratings: 90, unchanged (snapshot log/ratings/2026-12-27.json). No trips due for re-bake.
+- Rechecked live + archived/unlisted/near misses: no price or status changes. Ballytarsney still "coming soon"; Ridge Road still €725k.
+- New stock still thin after Christmas: 12 Lower Main St, Portlaoise €175k (6749232 / MH 5046019; town terrace, 1 bath — 1.5–2.0); 49 Rail Park, Maynooth relist (6728039; 90 m² estate bungalow — 2.0).
+- Added: none. Archived: none.
+- Shortlist now 20 (unchanged).
