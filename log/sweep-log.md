@@ -948,3 +948,12 @@ Append-only. One entry per daily sweep; see `SWEEP.md` for the procedure. Newest
 - New stock still thin after Christmas: 12 Lower Main St, Portlaoise €175k (6749232 / MH 5046019; town terrace, 1 bath — 1.5–2.0); 49 Rail Park, Maynooth relist (6728039; 90 m² estate bungalow — 2.0).
 - Added: none. Archived: none.
 - Shortlist now 20 (unchanged).
+
+## 2026-12-28 sweep (scheduled Routine, 13:53 UTC)
+- Bar: 3.0 (Field View Lodge, Leavalley, Sea View Lodge, Ballinkillen at 3.0; Genista pinned). Sources: core five Daft all-property pp1–2, houses pp1–2, sites p1; Daft Kildare/Meath/Louth/Laois + Wexford; north-Dublin towns; Wexford fringe; charm keyword searches; Drogheda/Newbridge/Laytown cross-checks. WebFetch only. Daft 429s (about 22) all fine on retry.
+- MISSED: all of MyHome.ie — the site returned "The MyHome.ie website is temporarily unavailable." for the whole run (subagents retried for ~25 min; orchestrator retry at the end still down). Not checked: MyHome recent pp1–2 for Kilkenny, Carlow, Tipperary, Laois, Westmeath, Kildare, Meath, Louth, Wexford; Genista Cottage (live, pinned), Slaney Vista, Posey Cottage, Main Street Stoneyford, Rathmoley MyHome. Next sweep to catch up on MyHome rows since 25 Dec.
+- Human ratings: 90, unchanged (snapshot log/ratings/2026-12-28.json). No trips due for re-bake.
+- Rechecked every Daft listing (live + archived/unlisted/near misses): no price or status changes. Rathmoley still off Daft.
+- New on Daft: 42 Millbank, Sallins €425k (6749523; 124 m² estate end-terrace — 2.0); 327 Berryridge Ave, Portlaoise €395k (6749493; 114 m² estate semi, no ground-floor bedroom — 1.5); Apt 47 Cluain Dara, Leixlip (6749496 — 1.0).
+- Added: none. Archived: none.
+- Shortlist now 20 (unchanged).
