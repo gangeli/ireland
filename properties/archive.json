@@ -561,6 +561,20 @@
       },
       "listingUrl": "https://www.daft.ie/for-sale/detached-house-featherbed-lane-millands-oilgate-co-wexford/6735808",
       "recheck": true
+    },
+    {
+      "id": "field-view-lodge-castlebellingham",
+      "name": "Field View Lodge",
+      "left": "2026-12-30",
+      "reason": "bumped by Glenlahan, Portlaoise (tie at 3.0, new finds win; longest-serving tied house, live since 10 Dec). Still for sale at €575k",
+      "lastPrice": 575000,
+      "aiStars": 3,
+      "human": {
+        "n": 1,
+        "avg": 3.0
+      },
+      "listingUrl": "https://www.daft.ie/16739753",
+      "recheck": true
     }
   ]
 }

@@ -1,0 +1,828 @@
+{
+  "id": "glenlahan-portlaoise",
+  "name": "Glenlahan",
+  "address": "Glenlahan, off the Stradbally Road, Portlaoise, Co. Laois",
+  "eircode": "R32 KF3P",
+  "lat": 53.03248,
+  "lng": -7.285782,
+  "listingUrl": "https://www.daft.ie/16749888",
+  "status": "Considering",
+  "added": "2026-12-30",
+  "area": "Portlaoise, Co. Laois",
+  "agent": "Hume Auctioneers, Portlaoise (John Dunne)",
+  "agentEmail": "info@hume.ie",
+  "agentPhone": "057 868 1111",
+  "questions": [
+    "The listing is Price on Application: what is the guide price or AMV? (Our working figure is an estimate of about €700k, range €625k–775k, from Portlaoise comparables.)",
+    "Does the ground-floor en-suite bedroom have a shower (walk-in or step-free?), and how big are that bedroom and the home office beside it? Can you send the floor plan with room sizes?",
+    "How close does the stream at the bottom of the garden come to the house, has the house or garden ever flooded, and is it insurable for flood? BuyerIQ shows an OPW fluvial flood zone about 50 m away.",
+    "Where exactly are the boundaries of the 'almost one acre' (folio map), is the stream inside them, and is the garden fenced or could it be made dog- and child-proof along the water?",
+    "When was the house built, and what is the exact BER kWh/m²/yr figure? Are the 10 large residential planning applications about 400 m away (BuyerIQ) on the fields west of the garden?"
+  ],
+  "ai": {
+    "stars": 3,
+    "why": "A roomy 238 m² period-style house with an en-suite ground-floor bedroom beside a home office and guest WC (a parents' zone), all four bedrooms en-suite, on almost an acre of mature garden a few minutes' walk from Portlaoise's 24 h ED, schools and the Dublin train. Held at 3.0 by the unknown price (Price on Application; we estimate about €700k, range €625k–775k, above the ~€650k town-edge ceiling), a stream with a mapped flood zone at the bottom of the garden, two storeys, and neighbours about 35–45 m away in the enclave; 3.5 if it comes in at or under €650k."
+  },
+  "services": {
+    "electricity": {
+      "status": "likely",
+      "detail": "Likely connected; not stated, but a lived-in town house with gas heating."
+    },
+    "water": {
+      "status": "likely",
+      "detail": "Likely mains; not stated, but a residential enclave inside Portlaoise town."
+    },
+    "sewer": {
+      "status": "likely",
+      "detail": "Likely mains; not stated, town-edge enclave beside housing estates. Confirm it isn't on a septic tank."
+    },
+    "internet": {
+      "status": "ok",
+      "detail": "Fibre; the listing says 'High speed fibre broadband is at your doorstep'. BuyerIQ says gigabit broadband reaches 99% of premises nearby; provider not stated.",
+      "type": "Fibre",
+      "speed": "up to 1 Gb",
+      "provider": "open eir / Siro (check)"
+    }
+  },
+  "groundFloorBedroom": {
+    "status": "check",
+    "detail": "The listing places an en-suite bedroom on the drawing-room side of the ground floor, beside a home office and guest WC (a semi-separate parents' zone); whether that en-suite has a shower, and its size, are not stated and no floor plan has been seen."
+  },
+  "price": 700000,
+  "type": "Detached two-storey house (period style)",
+  "beds": 4,
+  "bedsNote": "4 bedrooms, all en-suite (one on the ground floor); a sitting room could become a playroom or fifth bedroom; drawing room, formal dining room, home office, kitchen-conservatory, utility, guest WC; garage of almost 500 sq ft (~46 m²)",
+  "baths": 5,
+  "floorM2": 238,
+  "landHa": 0.38,
+  "landAcres": 0.95,
+  "ber": "B3",
+  "heating": "Gas central heating",
+  "listed": "2026-12-29",
+  "views": 1092,
+  "stampDuty": 7000,
+  "tagline": "A 238 m² period-style four-bed, every bedroom en-suite and one on the ground floor, on almost an acre down a tree-lined drive off the Stradbally Road in Portlaoise. Price on Application: the €700k shown is our estimate (range €625k–775k), not an asking price.",
+  "photos": [
+    {
+      "url": "https://media.daft.ie/eyJidWNrZXQiOiJtZWRpYW1hc3Rlci1zM2V1IiwiZWRpdHMiOnsib3ZlcmxheVdpdGgiOnsiYnVja2V0IjoibWVkaWFtYXN0ZXItczNldSIsIm9wdGlvbnMiOnsiZ3Jhdml0eSI6InNvdXRod2VzdCJ9LCJrZXkiOiJ3YXRlcm1hcmstZGFmdC1sb2dvLXNtYWxsMy12NC5wbmcifSwicmVzaXplIjp7ImZpdCI6ImNvdmVyIiwid2lkdGgiOjE0NDAsImhlaWdodCI6OTYwfX0sIm91dHB1dEZvcm1hdCI6ImpwZWciLCJrZXkiOiIwXC85XC8wOTFiMDRmNS0xZjAzLTQ0MzQtYmEyZS0xYmY1ZGZlNDA0MGYuanBnIn0=?signature=036e37af7cde56d4842d78078c3fbd6f04c4496eb73a6dceeb91116c4fd5f8b7",
+      "role": "facade"
+    }
+  ],
+  "pros": [
+    {
+      "text": "A parents' zone on the ground floor",
+      "weight": 3,
+      "detail": "An en-suite ground-floor bedroom on the drawing-room side beside a home office and guest WC, the kind of semi-separate 'two families' layout George rated Rathmoley 5 for (shower not yet confirmed)."
+    },
+    {
+      "text": "Room for six: 238 m², four reception rooms",
+      "weight": 3,
+      "detail": "238 m² (over 2,500 sq ft) with a 'truly massive' drawing room, formal dining room, sitting room (could be a playroom or fifth bedroom) and a kitchen-conservatory, plus a utility and a ~46 m² garage."
+    },
+    {
+      "text": "Every bedroom en-suite: five bathrooms",
+      "weight": 2,
+      "detail": "4 bedrooms all en-suite plus a guest WC, so each sleeping floor has its own bathrooms."
+    },
+    {
+      "text": "Walk to the ED, schools and the train",
+      "weight": 3,
+      "detail": "Midland Regional Portlaoise's 24 h all-ages ED (with a paediatric section) is about 370 m away (BuyerIQ); Maryborough NS and the Summerhill primary campus about 520 m, Dunamase College 930 m, and Portlaoise station about 2 km, with Dublin trains roughly hourly (about 1 h 10 min–1 h 30 min to Heuston)."
+    },
+    {
+      "text": "Almost an acre of mature, screened garden",
+      "weight": 2,
+      "detail": "Big lawns, mature trees and patios down a tree-lined private drive; from above, a belt of mature trees screens the house from the estate to the north and fields lie to the west across the stream."
+    },
+    {
+      "text": "Period character",
+      "weight": 1,
+      "detail": "A bespoke mahogany staircase, corniced ceilings, a chimneypiece and parquet in the drawing room, and big picture windows; BER B3 with gas heating."
+    }
+  ],
+  "cons": [
+    {
+      "text": "Price on Application: about €700k estimated",
+      "weight": 3,
+      "detail": "No guide price is published. €700k is our estimate (range €625k–775k) from Portlaoise comparables: Ridge Road 248 m² asking €725k, 9 Colliers Lane Kilminchy 186 m² asking €695k, 6 The Downs, Stradbally Road (5 bed) sold €554k in June 2026, and a 298 m² 4-bed 180 m away on the Stradbally Road sold for €875k in March 2026 (BuyerIQ). Likely above the ~€650k ceiling for town-edge houses."
+    },
+    {
+      "text": "Stream at the bottom of the garden; flood zone about 50 m away",
+      "weight": 2,
+      "detail": "A 'shallow babbling brook' runs along the end of the garden, a hazard for two small boys and the dogs, and BuyerIQ puts an OPW moderate fluvial flood zone about 50 m from the address."
+    },
+    {
+      "text": "Neighbours about 35–45 m away",
+      "weight": 2,
+      "detail": "From above, the house is one of about five detached houses in the enclave on separate plots, with the nearest two about 35–45 m away through trees, and a housing estate about 60–80 m to the north; screened by mature trees, but not isolated."
+    },
+    {
+      "text": "Two storeys, three bedrooms upstairs",
+      "weight": 1,
+      "detail": "Only one bedroom is on the ground floor; the boys' rooms are up the stairs, and it isn't the single-storey layout Gabor prefers."
+    },
+    {
+      "text": "Ground-floor shower and floor plan unconfirmed",
+      "weight": 1,
+      "detail": "The listing doesn't say whether the ground-floor en-suite has a shower or give room sizes, and no floor plan has been seen (MyHome was down)."
+    },
+    {
+      "text": "Development pressure nearby",
+      "weight": 1,
+      "detail": "BuyerIQ lists 10 large-scale residential planning applications about 400 m away; the open fields west of the garden may be among them."
+    }
+  ],
+  "trips": [
+    {
+      "id": "school",
+      "group": "weekday",
+      "when": "08:20",
+      "label": "School run",
+      "kind": "Primary school",
+      "title": "Portlaoise Educate Together NS",
+      "candidates": [
+        "Maryborough National School, Summerhill, Stradbally Road, Portlaoise, Co. Laois",
+        "Portlaoise Educate Together National School, Summerhill Downs, Stradbally Road, Portlaoise, Co. Laois"
+      ],
+      "note": "Mixed Church of Ireland primary of about 96–100 pupils on the Summerhill campus, about 520 m (Daft); the campus also has Portlaoise Educate Together (about 420 pupils, mixed) and Gaelscoil Phortlaoise.",
+      "category": "Schools",
+      "rating": {
+        "level": "Unknown",
+        "basis": "Small mixed school (roll 14838N, about 52 girls and 44 boys in 2025/26); no inspection report found, as gov.ie's report pages are behind a verification check."
+      },
+      "resolved": {
+        "at": "2026-12-30T14:04:23.180Z",
+        "dest": {
+          "name": "Portlaoise Educate Together",
+          "address": "Downs, Portlaoise, Co. Laois",
+          "uri": "https://maps.google.com/?cid=5952961469575336233&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 53.0288025,
+          "lng": -7.2841451,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJs4-Zl8wNXUgRKRGgm-oqnVI/photos/Af18TIoHi4y6E4ajRLSF8tJ7nY7ykXC9c8kuaMGnpui4iLqe25gj4wyCpLjuUmhw2l2UxVfe4nD3Mcc75qGdNKHFpOFFx4rYEVaDo_W0mxtlcYddqk7oIBsE6sVmc0RL71LRznHkQz2cuIDC6NQD-dStytki9n1xpo6DbzsvI3EkcIfevHZ0A2KOmoLWws7GvajlQcXBTsEq7Xwc7CDpH1j0UMxC7ersBLFpWsL17W0rmXsy4lWm8DUwKx2AbN_9pPertFw3ArhTW9K1swkI-x0Eset2a4qCNFghLkOZVDln9UW4DXG6WAvlup8eHgEuqZtPjHar2ukmNa2H1tGy1ezqaD4RQSJn1iEpOF4bdrs0k9dKBlts5GvoEXZI7iRtPvlwKebW65f5tD-on4lYh909WUMBwnHoA28/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Rozz Lewis",
+            "uri": "https://maps.google.com/maps/contrib/116092173027359080497"
+          },
+          "q": "Portlaoise Educate Together National School, Summerhill Downs, Stradbally Road, Portlaoise, Co. Laois"
+        },
+        "duration": 315,
+        "distance": 1623,
+        "alts": [
+          {
+            "name": "Maryborough National School",
+            "duration": 397,
+            "distance": 1895
+          }
+        ],
+        "walk": {
+          "duration": 1273,
+          "distance": 1558
+        },
+        "bike": {
+          "duration": 379,
+          "distance": 1668
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "ok",
+          "note": "1.6 km, about 21 min; footpaths all the way along the Stradbally Road into town"
+        },
+        "bike": {
+          "level": "good",
+          "note": "about 6 min on quiet residential roads"
+        }
+      }
+    },
+    {
+      "id": "secondary",
+      "group": "weekday",
+      "when": "08:05",
+      "label": "School run",
+      "kind": "Secondary school",
+      "title": "Dunamase College (Coláiste Dhún Másc)",
+      "candidates": [
+        "Dunamase College, Railway Street, Portlaoise, Co. Laois"
+      ],
+      "note": "Mixed LOETB secondary of about 506–554 pupils, about 930 m (Daft). The 'Portlaoise S S' that Daft lists at 490 m is a special school, not a secondary.",
+      "category": "Schools",
+      "rating": {
+        "level": "Unknown",
+        "basis": "Newer mixed ETB school, non-DEIS; no progression figure or inspection report retrieved."
+      },
+      "resolved": {
+        "at": "2026-12-30T14:04:23.180Z",
+        "dest": {
+          "name": "Coláiste Dhún Másc",
+          "address": "Railway St, Maryborough, Portlaoise, Co. Laois",
+          "uri": "https://maps.google.com/?cid=14351199337505645061&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 53.0351109,
+          "lng": -7.2992873,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJEzwvf8sNXUgRBWLY9MKzKcc/photos/Af18TIoVnWUmsKsKQRT992QLSnjxHM3KvUWU-SWHR4KC-eub86uZND9_unGyZLM-tyoQw3jbu4-5M5xYEdfuEzBAqXgoI1kX1e_s_PSjhyumnaoj3HFy8SKW4ObYBqop6PFPHOLNWK1qZ9ILI0uX0cVUqc4j2fzz_RJ3vYU3GBSPOzbd8SJUQVimTcvGRyCY_7mj5jbj0WAEhAmX5hOx8eK5Ja3dktj6A7FPVDfFcPe-fczCZq21ClOXcDwFohLhy6cObHw_3wS1d_-Cap017vGtiEnbgCCBlZLLTng-n-DAmwSJEbggmsHdvli26nQMUj_icS1HHl1m-6p4Uq0SgdA2SmWAD5i-VzeQcP-1xjwCHf7wridNsdqmoB2XWx1X1LXfDTedZ-caFAQA0dnTPoj4zD0er4s/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Elaine G",
+            "uri": "https://maps.google.com/maps/contrib/104047547220591483181"
+          },
+          "q": "Dunamase College, Railway Street, Portlaoise, Co. Laois"
+        },
+        "duration": 392,
+        "distance": 2256,
+        "alts": [],
+        "walk": {
+          "duration": 1169,
+          "distance": 1413
+        },
+        "bike": {
+          "duration": 371,
+          "distance": 1616
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "ok",
+          "note": "1.4 km, about 20 min; footpaths all the way along the Stradbally Road into town"
+        },
+        "bike": {
+          "level": "good",
+          "note": "about 6 min"
+        }
+      }
+    },
+    {
+      "id": "secondary-good",
+      "group": "weekday",
+      "when": "08:05",
+      "label": "School run",
+      "kind": "Good secondary school",
+      "title": "St Mary's CBS",
+      "candidates": [
+        "St Mary's CBS, Borris Road, Portlaoise, Co. Laois"
+      ],
+      "note": "Boys' secondary of about 850 pupils, about 1.8 km (Daft).",
+      "category": "Schools",
+      "rating": {
+        "level": "Good",
+        "basis": "Established boys' school, the largest in Laois, with a solid local reputation; an exact Irish Times progression figure wasn't retrievable, so 'Good' is moderate-confidence."
+      },
+      "resolved": {
+        "at": "2026-12-30T14:04:23.180Z",
+        "dest": {
+          "name": "St. Mary's CBS",
+          "address": "Borris Rd, Borris Great, Portlaoise, Co. Laois",
+          "uri": "https://maps.google.com/?cid=8396723080882317429&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 53.0499161,
+          "lng": -7.279241,
+          "how": "named",
+          "photo": null,
+          "credit": null,
+          "q": "St Mary's CBS, Borris Road, Portlaoise, Co. Laois"
+        },
+        "duration": 509,
+        "distance": 3191,
+        "alts": [],
+        "walk": {
+          "duration": 2514,
+          "distance": 3068
+        },
+        "bike": {
+          "duration": 683,
+          "distance": 3211
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "poor",
+          "note": "3.1 km, about 42 min"
+        },
+        "bike": {
+          "level": "ok",
+          "note": "about 12 min; cycle lanes on the ring road for much of it"
+        }
+      }
+    },
+    {
+      "id": "shop",
+      "group": "weekday",
+      "when": "09:15",
+      "label": "Milk and the paper",
+      "kind": "Village shop",
+      "title": "Mulhall's SuperValu, Portlaoise",
+      "candidates": [
+        "Centra, Portlaoise, Co. Laois",
+        "Mulhall's SuperValu, Kellyville Centre, Portlaoise, Co. Laois"
+      ],
+      "note": "BuyerIQ puts a food shop about 600 m away; Portlaoise's town-centre shops are a short walk.",
+      "category": "Groceries",
+      "resolved": {
+        "at": "2026-12-30T14:04:23.180Z",
+        "dest": {
+          "name": "Mulhall's SuperValu",
+          "address": "Kellyville Centre, Kellyville Park, Maryborough, Portlaoise, Co. Laois, R32 Y429",
+          "uri": "https://maps.google.com/?cid=6327757588123688176&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.4,
+          "ratings": 438,
+          "lat": 53.033174100000004,
+          "lng": -7.3000187,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJd5loDcwNXUgR8BzlIAC20Fc/photos/Af18TIp7NPD3Q0fDy9W7CZWi9ZMbUA_dZG6YtjwVBCkWBW1iRwhTuQsfjb1Luj4-OXO373wyXWeTPpLVfIoQ92pyA4OPq-VVjSnyC7O5V8kxa6ge5EO5DD2lcfpSqmqsiwlYuCIh07UdmYjNUkrhA82hUuaQw2k8smQMp8PB_5483WvnKATusY7afz1_24gPUa6xklUD8Cp2MvV5rzR-TbjyiLLb5wd9PEV5RymavwmRO9xN9DaUhjwbIPhqVx2LSTlIZC6sNw5RWo2TUE-tgSN0i7csplpGAM7K85UyfIbAw7Eska8je5_BjAg5oQsxdenbCGOsKhKz-OJ0xZhmH3nfeOtgB3lttFN0GvQjUWHMJz0pM0cvt1VhmEvvRI2E8H1v_p36mTaLADtCE7N86Ny6ZRHT34dkHBE/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Gerry Walsh",
+            "uri": "https://maps.google.com/maps/contrib/101834866140345141690"
+          },
+          "q": "Mulhall's SuperValu, Kellyville Centre, Portlaoise, Co. Laois"
+        },
+        "duration": 335,
+        "distance": 1561,
+        "alts": [
+          {
+            "name": "Centra Portlaoise Texaco Dublin Rd",
+            "duration": 447,
+            "distance": 2352
+          }
+        ],
+        "walk": {
+          "duration": 1202,
+          "distance": 1438
+        },
+        "bike": {
+          "duration": 369,
+          "distance": 1545
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "ok",
+          "note": "1.4 km, about 20 min; footpaths all the way along the Stradbally Road into town"
+        },
+        "bike": {
+          "level": "good",
+          "note": "about 6 min"
+        }
+      }
+    },
+    {
+      "id": "bigshop",
+      "group": "weekday",
+      "when": "10:30",
+      "label": "The big shop",
+      "kind": "Supermarket",
+      "title": "Tesco Extra, Laois Shopping Centre",
+      "candidates": [
+        "Tesco Extra, Laois Shopping Centre, James Fintan Lalor Avenue, Portlaoise, Co. Laois",
+        "Mulhall's SuperValu, Kellyville Centre, Portlaoise, Co. Laois",
+        "Lidl, James Fintan Lalor Avenue, Portlaoise, Co. Laois"
+      ],
+      "note": "Tesco Extra, SuperValu, Lidl, Aldi and Dunnes are all in Portlaoise town, about 1–2 km.",
+      "category": "Groceries",
+      "resolved": {
+        "at": "2026-12-30T14:04:23.180Z",
+        "dest": {
+          "name": "Tesco Extra",
+          "address": "James Fintan Lalor Ave, Kylekiproe, Portlaoise, Co. Laois, R32 YP86",
+          "uri": "https://maps.google.com/?cid=9600998630680376597&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 3.9,
+          "ratings": 282,
+          "lat": 53.0312901,
+          "lng": -7.2970614,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJU_DHZMkNXUgRFTW35mKZPYU/photos/Af18TIrbgQ0teJ1qVo1uTi7DHp1t9E-Z5xau1AgkhfOgmx8WbJxFH2wtDX2TXacbkZBkW6l0Y__yIKaYxeny6HyT4IpbBr3GpZm8v1BGJxAsAJiDxeLV0zw4Bu0v6zpAnzho-oeokzcMz4qI_uGCj62ccmI8cMpAowNb688FQv49u69OsjbuPqvB5LyIhTU-t402BCzZxVEzKLTSTrMDNbNM228RsiinbkSFD7DuigFnPPYkhRJ96LfjCtz7M8d1xv1oCYRcnx6w6JnxZw6pxXKG6GTWpriYH5nzX2sEppIjEq2wYxyr4xeYE3cop6qNLwv_vwrRH4DAmhV7V0YyvGXagUZp13Wx5t2HeYgIBej5kBzceOCh6b4hJRkH-Ti4mr6QOEDOsx2mDjWn4182kp9cEeGFR9ZzKVs/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Henry Hilliard",
+            "uri": "https://maps.google.com/maps/contrib/111766784803683499829"
+          },
+          "q": "Tesco Extra, Laois Shopping Centre, James Fintan Lalor Avenue, Portlaoise, Co. Laois"
+        },
+        "duration": 291,
+        "distance": 1588,
+        "alts": [
+          {
+            "name": "Lidl",
+            "duration": 305,
+            "distance": 1519
+          },
+          {
+            "name": "Mulhall's SuperValu",
+            "duration": 348,
+            "distance": 1561
+          }
+        ],
+        "walk": {
+          "duration": 1292,
+          "distance": 1583
+        },
+        "bike": {
+          "duration": 364,
+          "distance": 1703
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "ok",
+          "note": "1.6 km, about 22 min; footpaths through town to Laois Shopping Centre"
+        },
+        "bike": {
+          "level": "ok",
+          "note": "about 7 min through town traffic"
+        }
+      }
+    },
+    {
+      "id": "dinner",
+      "group": "weekday",
+      "when": "19:00",
+      "label": "Dinner out",
+      "kind": "Restaurant",
+      "title": "Kelly's Steakhouse, Portlaoise",
+      "candidates": [
+        "Treacy's Pub & Restaurant, Portlaoise",
+        "Kelly's Steakhouse, Portlaoise"
+      ],
+      "note": "Treacy's and Kelly's are among the best-reviewed places to eat in town.",
+      "category": "Eating out",
+      "resolved": {
+        "at": "2026-12-30T14:04:23.180Z",
+        "dest": {
+          "name": "Kelly's Steakhouse",
+          "address": "Jessop St, Maryborough, Portlaoise, Co. Laois",
+          "uri": "https://maps.google.com/?cid=13674185826234828207&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.5,
+          "ratings": 843,
+          "lat": 53.034797000000005,
+          "lng": -7.3026718,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJyS7xAc0NXUgRr4VoXY93xL0/photos/Af18TIqn-MQV56x1pPTNtZKNmi-QXyYLi6IDe5j4k5F6nqab9SrpB_K8YkRRO4DHfpTZZ_aNa2zZVb4n7kxYtT8Kw98va6Aa4iTmSFcc6qRywy0cjOlrx8gLQdNa3kO-HQmMLn86r2HjqXABRAuu21TeXXzMg3JYr_et_h3wfGg_NQPvQntKEmqlq73vQ_5Uww7FuoYdw5Znv64f535wVJ5UGQJz61ZcjfQAs-8fN5WXmnNdCtAMW-upPasnYCkG-BDV4DW7jshut7D84eWSog0J404hPODj-uSy-TCexNdTLqF4vmTcIFTJD63T7xOitg7FSvG07HsZo7MN9fIc7leZmoTuVJF7-yle0zKdYoMmBS7-P89iRChWg7bhZ9FyMA5alKj2O0WRM2p2eV0MWlBTMyQZ3zmhOEygaeq4pRW2E-PlFg/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Kelly's Steakhouse",
+            "uri": "https://maps.google.com/maps/contrib/108426532402957010253"
+          },
+          "q": "Kelly's Steakhouse, Portlaoise"
+        },
+        "duration": 320,
+        "distance": 1842,
+        "alts": [
+          {
+            "name": "Treacy's Pub and Restaurant",
+            "duration": 613,
+            "distance": 7075
+          }
+        ],
+        "walk": {
+          "duration": 1366,
+          "distance": 1651
+        },
+        "bike": {
+          "duration": 395,
+          "distance": 1842
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "ok",
+          "note": "1.7 km, about 23 min; footpaths all the way along the Stradbally Road into town"
+        },
+        "bike": {
+          "level": "good",
+          "note": "about 7 min"
+        }
+      }
+    },
+    {
+      "id": "hospital",
+      "group": "night",
+      "when": "03:00",
+      "label": "The 3 a.m. trip",
+      "kind": "Emergency department",
+      "title": "Midland Regional Hospital Portlaoise",
+      "candidates": [
+        "Midland Regional Hospital Portlaoise",
+        "Midland Regional Hospital Tullamore"
+      ],
+      "note": "24-hour ED for adults and children (adult and paediatric ED extension, opened 2026), about 370 m away; Tullamore is the backup.",
+      "category": "Health",
+      "resolved": {
+        "at": "2026-12-30T14:04:23.180Z",
+        "dest": {
+          "name": "Midland Regional Hospital Portlaoise",
+          "address": "Block Rd, Kilminchy, Portlaoise, Co. Laois",
+          "uri": "https://maps.google.com/?cid=7142762024074450881&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 3.7,
+          "ratings": 202,
+          "lat": 53.038208399999995,
+          "lng": -7.2760839,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJDzP436wNXUgRwZcbiDcwIGM/photos/Af18TIrgi6rGKbYDYe08NWj10Kj5Sh-ZJ7Cdy4aTlnkRZ0WrvBUtufTSRpl3hFx52u7xKCigPivIyehvJzMPs08YhLu36pdcqpfSewd7oX7wOlpduQeUd8GaOys4jALayuD0nweyB1UBF2OQOojLs1l-voDVWjnC0i1GV-f6jntpA2GJgYiSZxWxZOYa2F6dTcN3tU0v3SvP-K5ohnkGm7n5Jeru8kKXcjOogkhPpToFZO2a48_mseaRkstNXzHA8WmDNtRmLRnw1jkyDlj5eJEezkU-2SemmPfiRSO4J7TqxiXCCVfCh3WqD2USLLTw4I-zmEP5Lg-CnnR3uCo9k_2OuqhlpWaB11gqFgWtr4XBkch7tl0WtegzxIBqua1Ll6pttwdNDNptUtXHPcexd-zjJynsUYBK34cQ-9XTwNEBSiocnQ/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Nilesh Mishra",
+            "uri": "https://maps.google.com/maps/contrib/116976963245334691980"
+          },
+          "q": "Midland Regional Hospital Portlaoise"
+        },
+        "duration": 306,
+        "distance": 1775,
+        "alts": [
+          {
+            "name": "Midland Regional Hospital Tullamore",
+            "duration": 2334,
+            "distance": 38777
+          }
+        ],
+        "walk": {
+          "duration": 1287,
+          "distance": 1528
+        },
+        "bike": {
+          "duration": 476,
+          "distance": 1608
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "ok",
+          "note": "1.5 km by road from the drive entrance (about 21 min), footpaths all the way"
+        },
+        "bike": {
+          "level": "good",
+          "note": "about 6 min, partly on cycle lanes"
+        }
+      }
+    },
+    {
+      "id": "town",
+      "group": "weekday",
+      "when": "12:30",
+      "label": "Errands in town",
+      "kind": "Small town",
+      "title": "Portlaoise",
+      "candidates": [
+        "Main Street, Portlaoise"
+      ],
+      "note": "You're on the edge of it: the county town, about 1 km to Main Street.",
+      "category": "Towns and cities",
+      "resolved": {
+        "at": "2026-12-30T14:04:23.180Z",
+        "dest": {
+          "name": "Main Street",
+          "address": "Main St, Maryborough, Portlaoise, Co. Laois",
+          "uri": "https://maps.google.com/?cid=9447945854632279417&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 53.0341354,
+          "lng": -7.2986645,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJaV5pkMsNXUgReT17irLYHYM/photos/Af18TIqcd-60JXcxlMkOIlM1-38T-phljzLzO-zSKOFKSmYSBzHIS8VsAdyffDPWK6Jz00XwSJtTg2HbsaSexR-Jm24sEgBFMk9vP40ttBC-OStvuQUPNmD3ZjToU8XfG-OmPcJl9k7vHOeh28aCgUGCc2MPP0gkXy1_wh5avnl4CYMapUA9FCA8plZT07eY06QKotzBnD2l2Z1bSH3C3MBCW1hBhH-NusvwyzL0KV9v00nYkckXQ0Fc36Z6jidot3R66rHAHYJOj_NCG3nJVcv6cvf5S8TTREyDUpLuOPgQAYtwLd42etVY29R0DefCzD2IM_MLhb9GOw_VjXNHrlC1lp7wORW3aQwVZxIucyf1P7PDywpx4FMaB7_y4Bp9rKRXucxgcTY9jvsMQc3kpGgNMBHpYg/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Elaine G",
+            "uri": "https://maps.google.com/maps/contrib/104047547220591483181"
+          },
+          "q": "Main Street, Portlaoise"
+        },
+        "duration": 476,
+        "distance": 2141,
+        "alts": [],
+        "walk": {
+          "duration": 1078,
+          "distance": 1297
+        },
+        "bike": {
+          "duration": 366,
+          "distance": 1569
+        }
+      },
+      "active": {
+        "walk": {
+          "level": "ok",
+          "note": "1.3 km, about 18 min to Main Street; footpaths all the way along the Stradbally Road into town"
+        },
+        "bike": {
+          "level": "good",
+          "note": "about 5 min"
+        }
+      }
+    },
+    {
+      "id": "city",
+      "group": "weekday",
+      "when": "15:00",
+      "label": "Into the city",
+      "kind": "City",
+      "title": "Carlow",
+      "candidates": [
+        "Kilkenny Castle, Kilkenny",
+        "Carlow town centre"
+      ],
+      "note": "Kilkenny via the M7/M9 or N77, with Carlow as the alternative.",
+      "category": "Towns and cities",
+      "resolved": {
+        "at": "2026-12-30T14:04:23.180Z",
+        "dest": {
+          "name": "Carlow",
+          "address": "Carlow",
+          "uri": "https://maps.google.com/?cid=270857047093713158&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 52.8359963,
+          "lng": -6.924607399999999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJEWEVYFFdXUgRBpnunAxHwgM/photos/Af18TIrLW7F6WcRUDsqRx5p9EUQcFrxrwVkB8DbcPH3FYNLGdeeRFDQzQhMYEM7TAAdP618IkvBxFVxATiMXpEZUiDazhr-fYIjyx9U-kF5aopbRfnGGYFBoXJUjDIR8OWiLCHcnoxyFQMTGQvtSiPadIoXKXDgBbK0H6PEcydAomoBhKnY0jkzK7QPHcAcYvY1Ly8sf0ngD2i4g7pAhmGV-xYe9QcpBrC8gQKRzvWSkk8G8LS6emj_eJR3BCSTnPA9eUF02SRSa7A58ZurleY8zlLgPBvZta4a1GfGYSO6ON9iB-p29dqqESWimnQKYFTYkSXlyj5zHN-WPMTskr_-32ZVmC22UlHRSFseOyoW0_Vuyrq0-dOfzzqk632UKNJAGPWPci6O0nCG-epWPuw_5slLBXJA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Martynas Sirusas",
+            "uri": "https://maps.google.com/maps/contrib/113754189526240808290"
+          },
+          "q": "Carlow town centre"
+        },
+        "duration": 2409,
+        "distance": 38359,
+        "alts": [
+          {
+            "name": "Kilkenny Castle",
+            "duration": 3665,
+            "distance": 54413
+          }
+        ],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "dublin",
+      "group": "further",
+      "when": "09:30",
+      "label": "Day in Dublin",
+      "kind": "Capital",
+      "title": "Dublin city centre",
+      "candidates": [
+        "St Stephen's Green, Dublin"
+      ],
+      "note": "The train from Portlaoise is the easy way in.",
+      "category": "Towns and cities",
+      "day": "saturday",
+      "resolved": {
+        "at": "2026-12-30T14:04:23.180Z",
+        "dest": {
+          "name": "Saint Stephen's Green",
+          "address": "St Stephen's Green, Dublin",
+          "uri": "https://maps.google.com/?cid=11548407293250000514&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": null,
+          "ratings": 0,
+          "lat": 53.3369532,
+          "lng": -6.259999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLaxzLpkOZ0gRglayQz8vRKA/photos/Af18TIqozCCGyGb7Ctxz9wNkwt8uPPx3ifUgHD_fakRQpywsN4x3QIM5IlhjqdspsGzXxAt3HkdffUvluA0YMo59S7BuW5wSgRh3Drl5UG_P_EdKLgz0KQDaXUKzibKIeNyXB0XLOWDUs-9xPLfWoYj6UCz8BagoxZCxhlQsl2P2U18DYNgYT0B0-CXlsfbaRsKiR3mTrYue8L5qf-KcdY2b2tkCrk26B61MvIHSwAEE81h155-a7S7UOKVdN20WZ4aPnwtfOQKlap5Sqv5kmrp2uEKe_FV9cwJiuBc5s5glXBQSm0LJhuQ8JcJFqQ4T4dlEn6xOhzYAaPjAKrPHKpzTda84vf_prImk1hWdPpm38q_xbcK24utzekRk1sTYf42LSbhSJaqUQACiFQjoXWLUBchhBA/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "gary xing",
+            "uri": "https://maps.google.com/maps/contrib/110591973447521297773"
+          },
+          "q": "St Stephen's Green, Dublin"
+        },
+        "duration": 4209,
+        "distance": 83031,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "cork",
+      "group": "further",
+      "when": "09:30",
+      "label": "Weekend in Cork",
+      "kind": "City",
+      "title": "Cork city centre",
+      "candidates": [
+        "English Market, Cork"
+      ],
+      "note": "",
+      "category": "Towns and cities",
+      "day": "saturday",
+      "resolved": {
+        "at": "2026-12-30T14:04:23.180Z",
+        "dest": {
+          "name": "The English Market",
+          "address": "Grand Parade, Centre, Cork",
+          "uri": "https://maps.google.com/?cid=10249934499091137280&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.6,
+          "ratings": 11898,
+          "lat": 51.8976635,
+          "lng": -8.4750684,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJt0TfOD2QREgRAENZ1R4VP44/photos/Af18TIo-UNXssPE1EaEDRDqmoEnvtLDyXCuZxStO6E18yLRlRnrU9WV07N4RQaGXDRjP-9Pox7eFlk7xvQnHJwkrsupZ8QwVfs6OIGt0rHQ7pvxjB4Rzd_MlDTOnavS_8-UzH5l0lFKJkj01ikOH49wRS4YUM_GebS6SZ-nDfD0UF9pOn1ktS3VjqtBac3cqWo21XG_Vn-6GyZD3Gh1N-yMruKGrhxzwm5fWgyMJ1d7EGkRFo6xOS-xB1aU8s1tSbOKZRmyycndjrsapYjXH0En49RzW-Ly5kDHmQg54MJcyfgZqlNllJ5sv2cIE-ck7CS_zo8UdfwSt_Pjbgnc53EzJ6zTgwIL0bpp3stE41tNv6f_ResRuhj0gu2b3TKmabkhJUkrCyqRSKK1TKGuOznS2dSpC_QY/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Abdallah Abu Ghalyoun",
+            "uri": "https://maps.google.com/maps/contrib/117427957812332051653"
+          },
+          "q": "English Market, Cork"
+        },
+        "duration": 6674,
+        "distance": 176684,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    },
+    {
+      "id": "train",
+      "group": "further",
+      "when": "07:15",
+      "label": "Train to Dublin",
+      "kind": "Station",
+      "title": "Portlaoise station",
+      "candidates": [
+        "Portlaoise railway station",
+        "Portlaoise Train Station, Railway Street, Portlaoise"
+      ],
+      "note": "Dublin–Cork/Limerick line plus Portlaoise commuters: roughly hourly or better on weekdays, about 1 h 10 min–1 h 30 min to Heuston (fastest Cork-line trains under an hour); about 2 km.",
+      "category": "Getting away",
+      "day": "weekday",
+      "resolved": {
+        "at": "2026-12-30T14:04:23.180Z",
+        "dest": {
+          "name": "Portlaoise Train Station",
+          "address": "Iarnrod Eireann, Maryborough, Portlaoise, Co. Laois",
+          "uri": "https://maps.google.com/?cid=16747479946104308485&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.2,
+          "ratings": 158,
+          "lat": 53.0364453,
+          "lng": -7.3022656,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJtfVbMPUNXUgRBYOGbkcAa-g/photos/Af18TIqgHAXyemIT0cPLwoucyokKLd3CZawkfOpXXbxr2rvY2WURwbp_p3E-nAU0vKxtsc6raNVqRALK1KiTWjWJJ8xTbH-7TJQgUUxFdxePdiNIbIGzx1FwmOXS4w7eJ2rvMwjPgevmRSuX-LYsnqfXIgiHbFprLWV5c9Bx0oG1z4WuuZsNiT-0tmjM2jqT16kAnT4r7h8gl6ZHdWIyGHJk2mn9EdrfMS7q5H2tYLNyMC4Ycc6z8YRe57Uo88aZYeGUy9YcpApLa9a3n3mUw55k-jlQeE_TGWTYvxrSQICs8Yy46QVJLFvy1NmNQtSSVCOOzUpn33gYpHcRLvO5auWH0EoFkMi_La9V-BtTQSElJVfgw7ytM8sPni6LvVefWo3g1y_109iwABjyRppaORJIaTq4HXI1/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Hetty IRL",
+            "uri": "https://maps.google.com/maps/contrib/103698200867243397208"
+          },
+          "q": "Portlaoise railway station"
+        },
+        "duration": 330,
+        "distance": 2226,
+        "alts": [
+          {
+            "name": "Portlaoise Train Station",
+            "duration": 330,
+            "distance": 2226
+          }
+        ],
+        "walk": {
+          "duration": 1603,
+          "distance": 1940
+        },
+        "bike": {
+          "duration": 503,
+          "distance": 2139
+        }
+      }
+    },
+    {
+      "id": "airport",
+      "group": "further",
+      "when": "06:00",
+      "label": "Flight home",
+      "kind": "Airport",
+      "title": "Dublin Airport",
+      "candidates": [
+        "Dublin Airport"
+      ],
+      "note": "The trip you and your parents will make most.",
+      "category": "Getting away",
+      "day": "friday",
+      "resolved": {
+        "at": "2026-12-30T14:04:23.180Z",
+        "dest": {
+          "name": "Dublin Airport",
+          "address": "Dublin",
+          "uri": "https://maps.google.com/?cid=6129992510080414549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=en&gl=ie&source=apiv3",
+          "rating": 4.1,
+          "ratings": 43868,
+          "lat": 53.425632,
+          "lng": -6.257375499999999,
+          "how": "named",
+          "photo": "https://places.googleapis.com/v1/places/ChIJLxmTab4RZ0gRVfMlt7UbElU/photos/Af18TIoky0WMEpG-CJSf6hCCaotZFV7bEDXLkKl0lKK3eSmiJuEmvcGEj2DMcUlHCnFF16u6bZSqnaI57Y8OZ8p3QfNnSzQinw-F8LTgRc3tx7kHIPYdjslzsa-wgd4iW1_TAwthaUe_V1Mk-ZGS3SiZ7melH1sOyCgyTbnHESB9bG4hUHsT2N2b3EHAF_mjilhfk3FP0AdnpSCDP56mY9xQYNxdGUTJoA1EoBC7Usdwh8Fbz33jM1H5FSb2GsUtBWaB7k7baWEhpSVvuvqKXUyfd3WvIMUExFdUna1hloKPaElM6rEr2chUoiaWiTXH-tsv17EdN2xC-lF4Rc-YZmwxYgROoUWe3MDc2kFEXb-sjsVpkIJpRj1mzeQqPd_lPw_qgtJ4Tz_uZs9ili0kq_IB0lGnj3SKO4M/media?maxWidthPx=900&key=AIzaSyBGv21ZNfgsnUrVDjwuefd9YiZRBr_6HBM",
+          "credit": {
+            "name": "Stephen Cassidy",
+            "uri": "https://maps.google.com/maps/contrib/114013528308167523915"
+          },
+          "q": "Dublin Airport"
+        },
+        "duration": 4425,
+        "distance": 94269,
+        "alts": [],
+        "walk": null,
+        "bike": null
+      }
+    }
+  ],
+  "categories": [
+    "Schools",
+    "Groceries",
+    "Eating out",
+    "Health",
+    "Towns and cities",
+    "Getting away"
+  ]
+}

@@ -966,3 +966,13 @@ Append-only. One entry per daily sweep; see `SWEEP.md` for the procedure. Newest
 - New on Daft: Ballytarsna, Abbeyleix €80k (6749552; semi-detached vacant renovation, 0.6 ac, outside the village — 2.0); 4 Pinewood, Athlone (6749562 — 1.0); 7 Coastguard Cove, Arthurstown (6749551; out of area — 1.5); 20 Dreenane Park, Derrinturn re-dated (6717838 — 2.0).
 - Added: none. Archived: none.
 - Shortlist now 20 (unchanged).
+
+## 2026-12-30 sweep (scheduled Routine, 13:53 UTC)
+- Bar: 3.0 (Field View Lodge, Leavalley, Sea View Lodge, Ballinkillen at 3.0; Genista pinned). Sources: core five Daft all-property pp1–2, houses pp1–2, sites p1; Daft Kildare/Meath/Louth/Laois + Wexford p1; Skerries/Balbriggan p1, Rush/Lusk/Donabate both pages; Wexford fringe; all 20 charm searches; Newbridge/Drogheda cross-checks. WebFetch only. Daft 429s all fine on retry.
+- MISSED (third day): all of MyHome.ie — now "HTTP 503 Service Unavailable. Retry-After: 86400" (28–29 Dec it showed "temporarily unavailable"). Not checked: MyHome recent pages for all nine counties; Genista on MyHome (still live on Daft at €590k), Slaney Vista, Posey Cottage, Main Street Stoneyford, Rathmoley MyHome. MyHome catch-up since 25 Dec carried forward. Not read: row 21 of Meath cottage, pages 2+ of Dublin cottage/period and Wicklow cottage searches.
+- Human ratings: 90, unchanged. No trips due for re-bake (Field View, due ~4 Jan, now archived).
+- Rechecks: no price or status changes on Daft. Ballytarsney still "coming soon"; Ridge Road still €725k.
+- Added: Glenlahan, Portlaoise (Daft 6749888, PRICE ON APPLICATION; page priced at an estimated €700k, range €625–775k from Portlaoise comparables). 238 m² period-style 4-bed, all en-suite (5 baths), ground-floor en-suite bedroom beside a home office and guest WC; almost an acre of mature garden down a tree-lined drive off the Stradbally Road; ED, schools, station and town all ~1.3–1.6 km on footpaths. AI 3.0 (sweep agent 3.5; page agent 3.0 for unknown price likely over €650k, enclave neighbours 35–45 m, stream with a mapped flood zone at the garden foot; 3.5 if it comes in ≤€650k). Baked 13/13; retitled school → Portlaoise Educate Together NS, shop → Mulhall's SuperValu, dinner → Kelly's Steakhouse, city → Carlow (resolved there). Walk/bike rated from Street View.
+- Archived: Field View Lodge, Castlebellingham (tie at 3.0, new finds win; longest current tenure among tied houses, live since 10 Dec; rated by George 3). Still for sale at €575k; recheck true.
+- Other new: Mendips Cottage, Coolrain €299k (6750048; 3 bed/2 bath, no details yet — 2.0–2.5, watch); Castlelea Portarlington new-home semi (2.0); Fairways Two Killenard site (2.0); Castledaly Moate site (2.0); assorted old north-Dublin rows (1.0–1.5).
+- Shortlist now 20.
