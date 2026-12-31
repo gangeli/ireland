@@ -976,3 +976,11 @@ Append-only. One entry per daily sweep; see `SWEEP.md` for the procedure. Newest
 - Archived: Field View Lodge, Castlebellingham (tie at 3.0, new finds win; longest current tenure among tied houses, live since 10 Dec; rated by George 3). Still for sale at €575k; recheck true.
 - Other new: Mendips Cottage, Coolrain €299k (6750048; 3 bed/2 bath, no details yet — 2.0–2.5, watch); Castlelea Portarlington new-home semi (2.0); Fairways Two Killenard site (2.0); Castledaly Moate site (2.0); assorted old north-Dublin rows (1.0–1.5).
 - Shortlist now 20.
+
+## 2026-12-31 sweep (scheduled Routine, 13:53 UTC)
+- Bar: 3.0 (Leavalley, Sea View Lodge, Ballinkillen at 3.0; Genista pinned). Sources: core five Daft all-property pp1–2, houses pp1–2, sites p1; Daft Kildare/Meath/Louth/Laois + Wexford p1; north-Dublin towns p1 (all rows); Wexford fringe; all 20 charm searches incl. Dublin cottage/period p2 and Wicklow cottage p2, Meath cottage row 21 (yesterday's gaps). WebFetch only. Daft 429s (~19) all fine on retry. Note: Daft &page=2 works; &from= returns page 1.
+- MISSED (fourth day): all of MyHome.ie — "HTTP 503 Service Unavailable. Retry-After: 86400" on every call. Not checked: MyHome recent pages for all nine counties; Genista on MyHome (still live on Daft at €590k), Slaney Vista, Posey Cottage, Main Street Stoneyford, Rathmoley MyHome. Orchestrator did not retry further, honouring Retry-After. MyHome catch-up since 25 Dec carried forward.
+- Human ratings: 91 (+1: Gabor rated Glenlahan 5 → score 4.0). No trips due for re-bake.
+- Rechecks: no price or status changes on Daft. Glenlahan still Price on Application. Killimy viewings from 4 Jan; open viewings Sat 9 Jan at Tankardstown (10:30) and Alta Villa (11:30). Ballytarsney and Mendips Cottage still have no details. Ridge Road still €725k.
+- New: 10 Monread Gardens Naas €475k (6750163, estate semi — 1.5–2.0); 112 Abbyfield Ballitore €265k (6750326 — 1.5); 36 Ossory Court Borris-in-Ossory €215k (6750497 — 1.5); older first-seen: Wellwood Cottage Kilquiggan €240k (2.0), Glen Road Aughrim 63 m² (1.5), 10 Ballynakelly Cottages Newcastle 80 m² (2.0).
+- Added: none. Archived: none. Shortlist now 20.
