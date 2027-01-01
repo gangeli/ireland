@@ -984,3 +984,11 @@ Append-only. One entry per daily sweep; see `SWEEP.md` for the procedure. Newest
 - Rechecks: no price or status changes on Daft. Glenlahan still Price on Application. Killimy viewings from 4 Jan; open viewings Sat 9 Jan at Tankardstown (10:30) and Alta Villa (11:30). Ballytarsney and Mendips Cottage still have no details. Ridge Road still €725k.
 - New: 10 Monread Gardens Naas €475k (6750163, estate semi — 1.5–2.0); 112 Abbyfield Ballitore €265k (6750326 — 1.5); 36 Ossory Court Borris-in-Ossory €215k (6750497 — 1.5); older first-seen: Wellwood Cottage Kilquiggan €240k (2.0), Glen Road Aughrim 63 m² (1.5), 10 Ballynakelly Cottages Newcastle 80 m² (2.0).
 - Added: none. Archived: none. Shortlist now 20.
+
+## 2027-01-01 sweep (scheduled Routine, 13:53 UTC)
+- Bar: 3.0 (Leavalley, Sea View Lodge, Ballinkillen at 3.0; Genista pinned). Sources: core five Daft all-property pp1–2, houses pp1–2, sites p1; Daft Kildare/Meath/Louth/Laois + Wexford p1; north-Dublin towns p1 (all rows); Wexford fringe; all 20 charm searches + Dublin/Wicklow cottage p2; Drogheda and Enfield cross-checks. WebFetch only. Daft 429s (~24) all fine on retry.
+- MISSED (fifth day): all of MyHome.ie — "HTTP 503 Service Unavailable. Retry-After: 86400". Not checked: MyHome recent pages for all nine counties; Genista on MyHome (still live on Daft at €590k), Slaney Vista, Posey Cottage, Main Street Stoneyford, Rathmoley MyHome. MyHome catch-up since 25 Dec carried forward.
+- Human ratings: 92 (+1: George rated Glenlahan 4 — "large enough house with nice grounds… great character… probably more expensive than what we want… vegetation does a decent job of separation. Too much stairs". Score 4.0). No new rubric pattern (stairs and price already weighted). No trips due for re-bake.
+- Rechecks: no price or status changes on Daft. Killimy's listing now shows floor plans (not yet read; would settle how separate the ground-floor master suite is). Glenlahan still Price on Application. Open viewings Sat 9 Jan: Tankardstown 10:30, Alta Villa 11:30 (both archived).
+- New: 7 Avondale Drive Athy €250k (6750591, estate semi — 1.5); 15 The Garden Village Portlaoise €325k (6750593, 134 m² estate — 2.0); older first-seen Dublin city cottages/terraces and Enfield-area estate houses (1.0–2.0).
+- Added: none. Archived: none. Shortlist now 20.
